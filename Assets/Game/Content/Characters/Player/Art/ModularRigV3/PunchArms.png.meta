@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 36961d1a42013b44392a1461639a8957
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5154289752459320815
+    second: PunchArms_0
+  - first:
+      213: 8475119180274619077
+    second: PunchArms_1
+  - first:
+      213: -4609999493518594845
+    second: PunchArms_2
+  - first:
+      213: 1995233208957974297
+    second: PunchArms_3
+  - first:
+      213: 5292424620775997430
+    second: PunchArms_4
+  - first:
+      213: -1750560237628788841
+    second: PunchArms_5
+  - first:
+      213: 9009100613036715920
+    second: PunchArms_6
+  - first:
+      213: -8468206589731721280
+    second: PunchArms_7
+  - first:
+      213: 6884842624493469750
+    second: PunchArms_8
+  - first:
+      213: -4217060769203892430
+    second: PunchArms_9
+  - first:
+      213: -63757459700062670
+    second: PunchArms_10
+  - first:
+      213: 3799164235291354489
+    second: PunchArms_11
+  - first:
+      213: -7305523919896094639
+    second: PunchArms_12
+  - first:
+      213: -8434446412307403237
+    second: PunchArms_13
+  - first:
+      213: 5976367202789558218
+    second: PunchArms_14
+  - first:
+      213: 7276491232130253678
+    second: PunchArms_15
+  - first:
+      213: -7548458546551235883
+    second: PunchArms_16
+  - first:
+      213: -8680525844313686266
+    second: PunchArms_17
+  - first:
+      213: -1572056128724755668
+    second: PunchArms_18
+  - first:
+      213: 2698861753319869040
+    second: PunchArms_19
+  - first:
+      213: -9021637156610702902
+    second: PunchArms_20
+  - first:
+      213: -1080567467171862572
+    second: PunchArms_21
+  - first:
+      213: 4516045477318152847
+    second: PunchArms_22
+  - first:
+      213: 8073715103147866110
+    second: PunchArms_23
+  - first:
+      213: 5171003669968383059
+    second: PunchArms_24
+  - first:
+      213: 6738380424527128743
+    second: PunchArms_25
+  - first:
+      213: 1606176429958998036
+    second: PunchArms_26
+  - first:
+      213: 2521366794700372251
+    second: PunchArms_27
+  - first:
+      213: 6003978599982628477
+    second: PunchArms_28
+  - first:
+      213: 5529848432392490906
+    second: PunchArms_29
+  - first:
+      213: 3561961357398533175
+    second: PunchArms_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Punch_0_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 641
+        width: 122
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5319514, y: 0.9118968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89eb2d8e0735c284d875c1a5c075d3e4
+      internalID: 401821165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_0_1
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 638
+        width: 157
+        height: 188
+      alignment: 9
+      pivot: {x: 0.49161443, y: 0.91066116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9263a4d64bc413c4c8c1a6f9c70843fe
+      internalID: -904710703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_0_2
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 629
+        width: 117
+        height: 205
+      alignment: 9
+      pivot: {x: 0.49982536, y: 0.91124827}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2edf79c2b4b247d4b883f078dc350eb3
+      internalID: 265333299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_0_3
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 609
+        width: 110
+        height: 225
+      alignment: 9
+      pivot: {x: 0.42601058, y: 0.9114426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fd41b4589974f04281ee4c0faa05514
+      internalID: 875653267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_0_4
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 632
+        width: 149
+        height: 195
+      alignment: 9
+      pivot: {x: 0.44597924, y: 0.9094632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1d563660b15c74486827b3edcd993d
+      internalID: 260831478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_0_5
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 641
+        width: 122
+        height: 193
+      alignment: 9
+      pivot: {x: 0.4761209, y: 0.91167986}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d76f6f1d857c124ab5085ea43eda52e
+      internalID: 1633295059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 306
+        width: 121
+        height: 194
+      alignment: 9
+      pivot: {x: 0.5683174, y: 0.086193345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 508c2ce9bdc37b244a3b6123add823a9
+      internalID: -1228327772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 306
+        width: 131
+        height: 218
+      alignment: 9
+      pivot: {x: 0.6171062, y: 0.08759658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe3db67add20914d807b0a0388df98e
+      internalID: -1795007173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_2
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 306
+        width: 115
+        height: 234
+      alignment: 9
+      pivot: {x: 0.55963796, y: 0.08611786}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bbaa7bf90f7c904391a2f46a23c1e65
+      internalID: 1952781217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_3
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 306
+        width: 119
+        height: 259
+      alignment: 9
+      pivot: {x: 0.4377887, y: 0.08656128}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0d394790dd8a54aa9124833ae4be8b
+      internalID: -833618626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_4
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 306
+        width: 131
+        height: 208
+      alignment: 9
+      pivot: {x: 0.38461593, y: 0.086188324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9578b98d87d5bc747a740d9f66db7599
+      internalID: 627848192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_1_5
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 306
+        width: 121
+        height: 194
+      alignment: 9
+      pivot: {x: 0.4303523, y: 0.08596838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14159c3f365882489fbd82eb6dbdccb
+      internalID: 836754675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 70
+        width: 191
+        height: 162
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec95a995cf7c8e429a9605e6c8d612c
+      internalID: 518283411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 76
+        width: 187
+        height: 156
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6f2493da75cbe45a46a3a823422230
+      internalID: 86768294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_2
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 103
+        width: 240
+        height: 115
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b8715e465de5c43ba8ce8610edf27b
+      internalID: 1222166218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_3
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 111
+        width: 278
+        height: 105
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364c901a3981ba1409304b24fde1a258
+      internalID: 1867440731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_4
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 76
+        width: 279
+        height: 147
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf23edab12c90441bb865c500de4fa5
+      internalID: 914925803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Punch_2_5
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 69
+        width: 180
+        height: 162
+      alignment: 9
+      pivot: {x: 0.12, y: 0.65}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a13e47643e79e49807dee4fdada3ac
+      internalID: 224888672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 482af76bc8e3fcc4890f19dd28d56dba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Punch_0_0: 401821165
+      Punch_0_1: -904710703
+      Punch_0_2: 265333299
+      Punch_0_3: 875653267
+      Punch_0_4: 260831478
+      Punch_0_5: 1633295059
+      Punch_1_0: -1228327772
+      Punch_1_1: -1795007173
+      Punch_1_2: 1952781217
+      Punch_1_3: -833618626
+      Punch_1_4: 627848192
+      Punch_1_5: 836754675
+      Punch_2_0: 518283411
+      Punch_2_1: 86768294
+      Punch_2_2: 1222166218
+      Punch_2_3: 1867440731
+      Punch_2_4: 914925803
+      Punch_2_5: 224888672
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

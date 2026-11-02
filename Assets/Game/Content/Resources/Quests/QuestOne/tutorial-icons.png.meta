@@ -1,0 +1,2678 @@
+fileFormatVersion: 2
+guid: 1265a29df385fe4409883bbf4c9d7354
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5271064992368169365
+    second: tutorial-icons_0
+  - first:
+      213: 1450930762865717197
+    second: tutorial-icons_1
+  - first:
+      213: 3223125089939890154
+    second: tutorial-icons_2
+  - first:
+      213: -1490715372893201562
+    second: tutorial-icons_3
+  - first:
+      213: -4572031852531270367
+    second: tutorial-icons_4
+  - first:
+      213: -731142882341248363
+    second: tutorial-icons_5
+  - first:
+      213: 762168059395877797
+    second: tutorial-icons_6
+  - first:
+      213: -3244572182517381426
+    second: tutorial-icons_7
+  - first:
+      213: -5816162087087970818
+    second: tutorial-icons_8
+  - first:
+      213: 1782353736528803009
+    second: tutorial-icons_9
+  - first:
+      213: -5412156617487445670
+    second: tutorial-icons_10
+  - first:
+      213: -4957148031515801649
+    second: tutorial-icons_11
+  - first:
+      213: -8451851609101032492
+    second: tutorial-icons_12
+  - first:
+      213: -268407762955214619
+    second: tutorial-icons_13
+  - first:
+      213: -5014110955596842265
+    second: tutorial-icons_14
+  - first:
+      213: 1326240249382013590
+    second: tutorial-icons_15
+  - first:
+      213: 1782157897107481475
+    second: tutorial-icons_16
+  - first:
+      213: -6757937595447448605
+    second: tutorial-icons_17
+  - first:
+      213: -8099085401506421822
+    second: tutorial-icons_18
+  - first:
+      213: 7024120465785690128
+    second: tutorial-icons_19
+  - first:
+      213: -4616021185968884183
+    second: tutorial-icons_20
+  - first:
+      213: 8767486389567612651
+    second: tutorial-icons_21
+  - first:
+      213: -2486600848920945474
+    second: tutorial-icons_22
+  - first:
+      213: -2793728344832401212
+    second: tutorial-icons_23
+  - first:
+      213: -5932784699659116631
+    second: tutorial-icons_24
+  - first:
+      213: 2063700183106395702
+    second: tutorial-icons_25
+  - first:
+      213: -6252394847663172201
+    second: tutorial-icons_26
+  - first:
+      213: -8596152577063771297
+    second: tutorial-icons_27
+  - first:
+      213: -2495369802753945534
+    second: tutorial-icons_28
+  - first:
+      213: -6324385703609329784
+    second: tutorial-icons_29
+  - first:
+      213: -7116018558339058217
+    second: tutorial-icons_30
+  - first:
+      213: -9146761261932546573
+    second: tutorial-icons_31
+  - first:
+      213: 871141883094403358
+    second: tutorial-icons_32
+  - first:
+      213: -6900308060601998069
+    second: tutorial-icons_33
+  - first:
+      213: -6613036033966683809
+    second: tutorial-icons_34
+  - first:
+      213: 1607014047491970225
+    second: tutorial-icons_35
+  - first:
+      213: -6505427061502960212
+    second: tutorial-icons_36
+  - first:
+      213: 7471749787914254786
+    second: tutorial-icons_37
+  - first:
+      213: 6133094854162198300
+    second: tutorial-icons_38
+  - first:
+      213: 2787598860306107996
+    second: tutorial-icons_39
+  - first:
+      213: 8420228889537689280
+    second: tutorial-icons_40
+  - first:
+      213: 8659657576429122341
+    second: tutorial-icons_41
+  - first:
+      213: 4168178042053950684
+    second: tutorial-icons_42
+  - first:
+      213: 4384312983533648100
+    second: tutorial-icons_43
+  - first:
+      213: -473378439197845962
+    second: tutorial-icons_44
+  - first:
+      213: -6617897941769356458
+    second: tutorial-icons_45
+  - first:
+      213: -7117265124426677001
+    second: tutorial-icons_46
+  - first:
+      213: 4144347196468272098
+    second: tutorial-icons_47
+  - first:
+      213: 2921279235814242822
+    second: tutorial-icons_48
+  - first:
+      213: 6997844856676904934
+    second: tutorial-icons_49
+  - first:
+      213: -8581058409772505133
+    second: tutorial-icons_50
+  - first:
+      213: -3562136244093602090
+    second: tutorial-icons_51
+  - first:
+      213: 8394928883111825999
+    second: tutorial-icons_52
+  - first:
+      213: -5355418884326743521
+    second: tutorial-icons_53
+  - first:
+      213: -1910429938913153636
+    second: tutorial-icons_54
+  - first:
+      213: 3350321633450355071
+    second: tutorial-icons_55
+  - first:
+      213: 3351441526872857463
+    second: tutorial-icons_56
+  - first:
+      213: 8833260487000074170
+    second: tutorial-icons_57
+  - first:
+      213: 3935540534676053755
+    second: tutorial-icons_58
+  - first:
+      213: 6110649358224809081
+    second: tutorial-icons_59
+  - first:
+      213: -7593373995987099685
+    second: tutorial-icons_60
+  - first:
+      213: 2923975768141054795
+    second: tutorial-icons_61
+  - first:
+      213: 8615029142939834229
+    second: tutorial-icons_62
+  - first:
+      213: -4778759111657508454
+    second: tutorial-icons_63
+  - first:
+      213: -8586951502756568775
+    second: tutorial-icons_64
+  - first:
+      213: -7902608845569599763
+    second: tutorial-icons_65
+  - first:
+      213: -5667925980814850598
+    second: tutorial-icons_66
+  - first:
+      213: -3383836156432875380
+    second: tutorial-icons_67
+  - first:
+      213: -8054591457020486609
+    second: tutorial-icons_68
+  - first:
+      213: 5043997642756347178
+    second: tutorial-icons_69
+  - first:
+      213: 3308411401507764673
+    second: tutorial-icons_70
+  - first:
+      213: -697300467345321006
+    second: tutorial-icons_71
+  - first:
+      213: -2049822925430743079
+    second: tutorial-icons_72
+  - first:
+      213: 6559020200315324441
+    second: tutorial-icons_73
+  - first:
+      213: -7747777913629782345
+    second: tutorial-icons_74
+  - first:
+      213: -8656956795059347805
+    second: tutorial-icons_75
+  - first:
+      213: -1449633756559398379
+    second: tutorial-icons_76
+  - first:
+      213: 7083525211362951950
+    second: tutorial-icons_77
+  - first:
+      213: -5199688158209062713
+    second: tutorial-icons_78
+  - first:
+      213: -2038346039819733023
+    second: tutorial-icons_79
+  - first:
+      213: -660780121282850432
+    second: tutorial-icons_80
+  - first:
+      213: -5647533548166510032
+    second: tutorial-icons_81
+  - first:
+      213: -8177550616658787566
+    second: tutorial-icons_82
+  - first:
+      213: 5670378459961584832
+    second: tutorial-icons_83
+  - first:
+      213: 4571044717799066534
+    second: tutorial-icons_84
+  - first:
+      213: 2705436224301959881
+    second: tutorial-icons_85
+  - first:
+      213: -734681828629233532
+    second: tutorial-icons_86
+  - first:
+      213: -1586448454861085102
+    second: tutorial-icons_87
+  - first:
+      213: -2938451443320926998
+    second: tutorial-icons_88
+  - first:
+      213: -1797816780604479558
+    second: tutorial-icons_89
+  - first:
+      213: -1076516031837476903
+    second: tutorial-icons_90
+  - first:
+      213: -5712696123550719739
+    second: tutorial-icons_91
+  - first:
+      213: -4983260237874076116
+    second: tutorial-icons_92
+  - first:
+      213: -231182889358030445
+    second: tutorial-icons_93
+  - first:
+      213: 5017722926048328109
+    second: tutorial-icons_94
+  - first:
+      213: -3279651496431376763
+    second: tutorial-icons_95
+  - first:
+      213: 1945739045403022315
+    second: tutorial-icons_96
+  - first:
+      213: 1875376116093897280
+    second: tutorial-icons_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tutorial-icons_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 862
+        width: 65
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5911a1aeea5962940800000000000000
+      internalID: 5271064992368169365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 860
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf2c4a67ddb22410800000000000000
+      internalID: 1450930762865717197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_2
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 845
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef14844137dabc20800000000000000
+      internalID: 3223125089939890154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_3
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 825
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b9c79344aef4be0800000000000000
+      internalID: -1490715372893201562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_4
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 815
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d3a18f041ec80c0800000000000000
+      internalID: -4572031852531270367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_5
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 840
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592aef91c657ad5f0800000000000000
+      internalID: -731142882341248363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_6
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 781
+        width: 119
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aba077dfc3c39a00800000000000000
+      internalID: 762168059395877797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_7
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 848
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec600fc5ac6f8f2d0800000000000000
+      internalID: -3244572182517381426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 346
+        width: 451
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5e60ba567d84fa0800000000000000
+      internalID: -5816162087087970818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_9
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 820
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4b3e1b7413cb810800000000000000
+      internalID: 1782353736528803009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 813
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5191e13b3824e4b0800000000000000
+      internalID: -5412156617487445670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_11
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 790
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc74972212ca43bb0800000000000000
+      internalID: -4957148031515801649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_12
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 813
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d32839cdbdf4ba80800000000000000
+      internalID: -8451851609101032492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 790
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0e81acf8c664cf0800000000000000
+      internalID: -268407762955214619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_14
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 811
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea714bd6ac4a6ab0800000000000000
+      internalID: -5014110955596842265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_15
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 797
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a8d37ea70c76210800000000000000
+      internalID: 1326240249382013590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_16
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 424
+        width: 402
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383afb64a2f7bb810800000000000000
+      internalID: 1782157897107481475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_17
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 805
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebe811ef8bf632a0800000000000000
+      internalID: -6757937595447448605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_18
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 426
+        width: 360
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c368a5fcb44a9f80800000000000000
+      internalID: -8099085401506421822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_19
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 804
+        width: 63
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01815b62950ba7160800000000000000
+      internalID: 7024120465785690128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_20
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 814
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926b5a6203990ffb0800000000000000
+      internalID: -4616021185968884183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_21
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 668
+        width: 33
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6ef3f4b6e5ca970800000000000000
+      internalID: 8767486389567612651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_22
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 773
+        width: 60
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcd1e5d3b1dd7dd0800000000000000
+      internalID: -2486600848920945474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 723
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c023574fdeaa39d0800000000000000
+      internalID: -2793728344832401212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_24
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 684
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af12f7bfb38aada0800000000000000
+      internalID: -5932784699659116631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_25
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 704
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e17f0f16cb3ac10800000000000000
+      internalID: 2063700183106395702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_26
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 696
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795dd8d33080b39a0800000000000000
+      internalID: -6252394847663172201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_27
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 698
+        width: 86
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f532e0986c454b880800000000000000
+      internalID: -8596152577063771297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_28
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 731
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2405d9ba26aae5dd0800000000000000
+      internalID: -2495369802753945534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_29
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 696
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8879ec9e5b44b38a0800000000000000
+      internalID: -6324385703609329784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_30
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 666
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5fc1fc2d2de3d90800000000000000
+      internalID: -7116018558339058217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_31
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 715
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5f439081d201180800000000000000
+      internalID: -9146761261932546573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_32
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 699
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e198eca5deae61c00800000000000000
+      internalID: 871141883094403358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_33
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 747
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05ad07d06e2d30a0800000000000000
+      internalID: -6900308060601998069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_34
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 733
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59ce84b3c6c934a0800000000000000
+      internalID: -6613036033966683809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_35
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 660
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b452d903c24d4610800000000000000
+      internalID: 1607014047491970225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_36
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 340
+        width: 408
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad17e60e8418b5a0800000000000000
+      internalID: -6505427061502960212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_37
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 668
+        width: 76
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9ba3758dcf0b760800000000000000
+      internalID: 7471749787914254786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_38
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 622
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f2d1c76412d1550800000000000000
+      internalID: 6133094854162198300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_39
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 616
+        width: 37
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e44d4e46a8fa620800000000000000
+      internalID: 2787598860306107996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_40
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 652
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c630601099aad470800000000000000
+      internalID: 8420228889537689280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_41
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 602
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523f3975fa84d2870800000000000000
+      internalID: 8659657576429122341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_42
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 654
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc753568d758d930800000000000000
+      internalID: 4168178042053950684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_43
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 642
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8f7afed6538dc30800000000000000
+      internalID: 4384312983533648100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_44
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 612
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636984f41d83e69f0800000000000000
+      internalID: -473378439197845962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_45
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 533
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b7c0592e08824a0800000000000000
+      internalID: -6617897941769356458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_46
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 514
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4854604156a3d90800000000000000
+      internalID: -7117265124426677001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_47
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 507
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb906741dda38930800000000000000
+      internalID: 4144347196468272098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_48
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 529
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60abe64ccf77a8820800000000000000
+      internalID: 2921279235814242822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_49
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 533
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef658b22d65d1160800000000000000
+      internalID: 6997844856676904934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_50
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 568
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7a1a837d4f9e880800000000000000
+      internalID: -8581058409772505133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_51
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 596
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6b14185ffb09ec0800000000000000
+      internalID: -3562136244093602090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_52
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 582
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f421c884757c08470800000000000000
+      internalID: 8394928883111825999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_53
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 584
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12294026eabda5b0800000000000000
+      internalID: -5355418884326743521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_54
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 513
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d6fcaa71acc75e0800000000000000
+      internalID: -1910429938913153636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_55
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 608
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f796d1d56cbbe7e20800000000000000
+      internalID: 3350321633450355071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_56
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 493
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bdfbedf46b28e20800000000000000
+      internalID: 3351441526872857463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_57
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 505
+        width: 62
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab72220cc9b069a70800000000000000
+      internalID: 8833260487000074170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_58
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 600
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe5480d349dd9630800000000000000
+      internalID: 3935540534676053755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_59
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 523
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c55f737336dc450800000000000000
+      internalID: 6110649358224809081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_60
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 588
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf1082059aee9690800000000000000
+      internalID: -7593373995987099685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_61
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 586
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43c5ef187c049820800000000000000
+      internalID: 2923975768141054795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_62
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 492
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57711927c5bbe8770800000000000000
+      internalID: 8615029142939834229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_63
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 487
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a913e7a28ef6eadb0800000000000000
+      internalID: -4778759111657508454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_64
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 485
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93120b69a1505d880800000000000000
+      internalID: -8586951502756568775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_65
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 490
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6d6f0ff1b445290800000000000000
+      internalID: -7902608845569599763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_66
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 489
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5c254b95b7751b0800000000000000
+      internalID: -5667925980814850598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_67
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 466
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8002bda1f23a01d0800000000000000
+      internalID: -3383836156432875380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_68
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 471
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cd561beb7583090800000000000000
+      internalID: -8054591457020486609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_69
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 453
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a255660c121eff540800000000000000
+      internalID: 5043997642756347178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_70
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 457
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9f8b514a6d9ed20800000000000000
+      internalID: 3308411401507764673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_71
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 450
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d31b2e5be0b256f0800000000000000
+      internalID: -697300467345321006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_72
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 450
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df9f35e8e09d83e0800000000000000
+      internalID: -2049822925430743079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_73
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 452
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918086afe12560b50800000000000000
+      internalID: 6559020200315324441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_74
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 452
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7beca7b790d5a7490800000000000000
+      internalID: -7747777913629782345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 410
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae559259af4cd780800000000000000
+      internalID: -8656956795059347805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_76
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 402
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aacd567cdd1ebe0800000000000000
+      internalID: -1449633756559398379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_77
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 420
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0300dc46acbd4260800000000000000
+      internalID: 7083525211362951950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_78
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 418
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8c4235b2ff6d7b0800000000000000
+      internalID: -5199688158209062713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_79
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 418
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7783f831756b3e0800000000000000
+      internalID: -2038346039819733023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_80
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 0
+        width: 461
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081db4c0bff64d6f0800000000000000
+      internalID: -660780121282850432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_81
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 0
+        width: 396
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a0f6ce82eef91b0800000000000000
+      internalID: -5647533548166510032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_82
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 401
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213c6496a01838e80800000000000000
+      internalID: -8177550616658787566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_83
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 400
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc69089a2b31be40800000000000000
+      internalID: 5670378459961584832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_84
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 18
+        width: 414
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abc6d0d3fc9f6f30800000000000000
+      internalID: 4571044717799066534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_85
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 375
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca0ef779e3ab8520800000000000000
+      internalID: 2705436224301959881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_86
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 392
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480ce95f4c2edc5f0800000000000000
+      internalID: -734681828629233532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_87
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 277
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a981298dcbf9e0800000000000000
+      internalID: -1586448454861085102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_88
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 184
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec4f1b1bf58837d0800000000000000
+      internalID: -2938451443320926998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_89
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 167
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab765dcc92fdc07e0800000000000000
+      internalID: -1797816780604479558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_90
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 146
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d760576f527f01f0800000000000000
+      internalID: -1076516031837476903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_91
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 31
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501220e842d68b0b0800000000000000
+      internalID: -5712696123550719739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_92
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26ef225737e7dab0800000000000000
+      internalID: -4983260237874076116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_93
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 30
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3998aa1136caaccf0800000000000000
+      internalID: -231182889358030445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_94
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 33
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9b17c8a6882a540800000000000000
+      internalID: 5017722926048328109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_95
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 31
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586212027565c72d0800000000000000
+      internalID: -3279651496431376763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_96
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 15
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3dad25a57a00b10800000000000000
+      internalID: 1945739045403022315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial-icons_97
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 15
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a470434aca60a10800000000000000
+      internalID: 1875376116093897280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tutorial-icons_0: 5271064992368169365
+      tutorial-icons_1: 1450930762865717197
+      tutorial-icons_10: -5412156617487445670
+      tutorial-icons_11: -4957148031515801649
+      tutorial-icons_12: -8451851609101032492
+      tutorial-icons_13: -268407762955214619
+      tutorial-icons_14: -5014110955596842265
+      tutorial-icons_15: 1326240249382013590
+      tutorial-icons_16: 1782157897107481475
+      tutorial-icons_17: -6757937595447448605
+      tutorial-icons_18: -8099085401506421822
+      tutorial-icons_19: 7024120465785690128
+      tutorial-icons_2: 3223125089939890154
+      tutorial-icons_20: -4616021185968884183
+      tutorial-icons_21: 8767486389567612651
+      tutorial-icons_22: -2486600848920945474
+      tutorial-icons_23: -2793728344832401212
+      tutorial-icons_24: -5932784699659116631
+      tutorial-icons_25: 2063700183106395702
+      tutorial-icons_26: -6252394847663172201
+      tutorial-icons_27: -8596152577063771297
+      tutorial-icons_28: -2495369802753945534
+      tutorial-icons_29: -6324385703609329784
+      tutorial-icons_3: -1490715372893201562
+      tutorial-icons_30: -7116018558339058217
+      tutorial-icons_31: -9146761261932546573
+      tutorial-icons_32: 871141883094403358
+      tutorial-icons_33: -6900308060601998069
+      tutorial-icons_34: -6613036033966683809
+      tutorial-icons_35: 1607014047491970225
+      tutorial-icons_36: -6505427061502960212
+      tutorial-icons_37: 7471749787914254786
+      tutorial-icons_38: 6133094854162198300
+      tutorial-icons_39: 2787598860306107996
+      tutorial-icons_4: -4572031852531270367
+      tutorial-icons_40: 8420228889537689280
+      tutorial-icons_41: 8659657576429122341
+      tutorial-icons_42: 4168178042053950684
+      tutorial-icons_43: 4384312983533648100
+      tutorial-icons_44: -473378439197845962
+      tutorial-icons_45: -6617897941769356458
+      tutorial-icons_46: -7117265124426677001
+      tutorial-icons_47: 4144347196468272098
+      tutorial-icons_48: 2921279235814242822
+      tutorial-icons_49: 6997844856676904934
+      tutorial-icons_5: -731142882341248363
+      tutorial-icons_50: -8581058409772505133
+      tutorial-icons_51: -3562136244093602090
+      tutorial-icons_52: 8394928883111825999
+      tutorial-icons_53: -5355418884326743521
+      tutorial-icons_54: -1910429938913153636
+      tutorial-icons_55: 3350321633450355071
+      tutorial-icons_56: 3351441526872857463
+      tutorial-icons_57: 8833260487000074170
+      tutorial-icons_58: 3935540534676053755
+      tutorial-icons_59: 6110649358224809081
+      tutorial-icons_6: 762168059395877797
+      tutorial-icons_60: -7593373995987099685
+      tutorial-icons_61: 2923975768141054795
+      tutorial-icons_62: 8615029142939834229
+      tutorial-icons_63: -4778759111657508454
+      tutorial-icons_64: -8586951502756568775
+      tutorial-icons_65: -7902608845569599763
+      tutorial-icons_66: -5667925980814850598
+      tutorial-icons_67: -3383836156432875380
+      tutorial-icons_68: -8054591457020486609
+      tutorial-icons_69: 5043997642756347178
+      tutorial-icons_7: -3244572182517381426
+      tutorial-icons_70: 3308411401507764673
+      tutorial-icons_71: -697300467345321006
+      tutorial-icons_72: -2049822925430743079
+      tutorial-icons_73: 6559020200315324441
+      tutorial-icons_74: -7747777913629782345
+      tutorial-icons_75: -8656956795059347805
+      tutorial-icons_76: -1449633756559398379
+      tutorial-icons_77: 7083525211362951950
+      tutorial-icons_78: -5199688158209062713
+      tutorial-icons_79: -2038346039819733023
+      tutorial-icons_8: -5816162087087970818
+      tutorial-icons_80: -660780121282850432
+      tutorial-icons_81: -5647533548166510032
+      tutorial-icons_82: -8177550616658787566
+      tutorial-icons_83: 5670378459961584832
+      tutorial-icons_84: 4571044717799066534
+      tutorial-icons_85: 2705436224301959881
+      tutorial-icons_86: -734681828629233532
+      tutorial-icons_87: -1586448454861085102
+      tutorial-icons_88: -2938451443320926998
+      tutorial-icons_89: -1797816780604479558
+      tutorial-icons_9: 1782353736528803009
+      tutorial-icons_90: -1076516031837476903
+      tutorial-icons_91: -5712696123550719739
+      tutorial-icons_92: -4983260237874076116
+      tutorial-icons_93: -231182889358030445
+      tutorial-icons_94: 5017722926048328109
+      tutorial-icons_95: -3279651496431376763
+      tutorial-icons_96: 1945739045403022315
+      tutorial-icons_97: 1875376116093897280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

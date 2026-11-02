@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 38d61c58437fb9a4990d64018bfeee25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4992931097294988015
+    second: BagMonster-Up-v1_0
+  - first:
+      213: 359660118462179253
+    second: BagMonster-Up-v1_1
+  - first:
+      213: 3528552468340507924
+    second: BagMonster-Up-v1_2
+  - first:
+      213: -1195395861931697431
+    second: BagMonster-Up-v1_3
+  - first:
+      213: -5760233521121430780
+    second: BagMonster-Up-v1_4
+  - first:
+      213: 7425546393806996426
+    second: BagMonster-Up-v1_5
+  - first:
+      213: 2556090912929352981
+    second: BagMonster-Up-v1_6
+  - first:
+      213: 1037617066995344072
+    second: BagMonster-Up-v1_7
+  - first:
+      213: 228059406319935865
+    second: BagMonster-Up-v1_8
+  - first:
+      213: 1619842446161803071
+    second: BagMonster-Up-v1_9
+  - first:
+      213: -5224567034544128412
+    second: BagMonster-Up-v1_10
+  - first:
+      213: -7268522264579064910
+    second: BagMonster-Up-v1_11
+  - first:
+      213: 733891744410317818
+    second: BagMonster-Up-v1_12
+  - first:
+      213: -8667856781213825383
+    second: BagMonster-Up-v1_13
+  - first:
+      213: -3313039804623867915
+    second: BagMonster-Up-v1_14
+  - first:
+      213: -312759185582410726
+    second: BagMonster-Up-v1_15
+  - first:
+      213: 5506708623906037288
+    second: BagMonster-Up-v1_16
+  - first:
+      213: -5843047138720040175
+    second: BagMonster-Up-v1_17
+  - first:
+      213: -4435673662926868474
+    second: BagMonster-Up-v1_18
+  - first:
+      213: -596144295116455937
+    second: BagMonster-Up-v1_19
+  - first:
+      213: -6062927029695768997
+    second: BagMonster-Up-v1_20
+  - first:
+      213: 4627316410544877961
+    second: BagMonster-Up-v1_21
+  - first:
+      213: 8281779166169635004
+    second: BagMonster-Up-v1_22
+  - first:
+      213: -8590030215031304726
+    second: BagMonster-Up-v1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 775
+        width: 228
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2e44a11647a4540800000000000000
+      internalID: 4992931097294988015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_1
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1014
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b720d0e8f4cdf400800000000000000
+      internalID: 359660118462179253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 767
+        width: 241
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41583ce56cfe7f030800000000000000
+      internalID: 3528552468340507924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 777
+        width: 227
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ead69b0cc9196fe0800000000000000
+      internalID: -1195395861931697431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_4
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 775
+        width: 223
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403724ea12a8f00b0800000000000000
+      internalID: -5760233521121430780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_5
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 769
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac38c0a5a17dc0760800000000000000
+      internalID: 7425546393806996426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 769
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d02ce742f097320800000000000000
+      internalID: 2556090912929352981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 775
+        width: 235
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2e323993b566e00800000000000000
+      internalID: 1037617066995344072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_8
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 761
+        width: 247
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971e26d52da3a2300800000000000000
+      internalID: 228059406319935865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 255
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37f29b5f16da7610800000000000000
+      internalID: 1619842446161803071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_10
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 527
+        width: 231
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ef7c886fb9e77b0800000000000000
+      internalID: -5224567034544128412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_11
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 209
+        width: 279
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb3fb9b285012b90800000000000000
+      internalID: -7268522264579064910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_12
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 522
+        width: 221
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af33b2937ae4f2a00800000000000000
+      internalID: 733891744410317818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 527
+        width: 221
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9960ac78e2695b780800000000000000
+      internalID: -8667856781213825383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 521
+        width: 245
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff2aa6d9d7b502d0800000000000000
+      internalID: -3313039804623867915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_15
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 261
+        width: 225
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14be138d2bd8abf0800000000000000
+      internalID: -312759185582410726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_16
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 239
+        width: 231
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82edf715152cb6c40800000000000000
+      internalID: 5506708623906037288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_17
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 199
+        width: 263
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bbabac59359eea0800000000000000
+      internalID: -5843047138720040175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 257
+        width: 231
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60030b50e425172c0800000000000000
+      internalID: -4435673662926868474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 231
+        width: 223
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff35be0ce11ab7f0800000000000000
+      internalID: -596144295116455937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 15
+        width: 225
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b569edf3df72cdba0800000000000000
+      internalID: -6062927029695768997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_21
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 15
+        width: 228
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981fcd142c7873040800000000000000
+      internalID: 4627316410544877961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_22
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 15
+        width: 233
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb895cbd54acee270800000000000000
+      internalID: 8281779166169635004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BagMonster-Up-v1_23
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 0
+        width: 758
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedcf2708051ac880800000000000000
+      internalID: -8590030215031304726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BagMonster-Up-v1_0: 4992931097294988015
+      BagMonster-Up-v1_1: 359660118462179253
+      BagMonster-Up-v1_10: -5224567034544128412
+      BagMonster-Up-v1_11: -7268522264579064910
+      BagMonster-Up-v1_12: 733891744410317818
+      BagMonster-Up-v1_13: -8667856781213825383
+      BagMonster-Up-v1_14: -3313039804623867915
+      BagMonster-Up-v1_15: -312759185582410726
+      BagMonster-Up-v1_16: 5506708623906037288
+      BagMonster-Up-v1_17: -5843047138720040175
+      BagMonster-Up-v1_18: -4435673662926868474
+      BagMonster-Up-v1_19: -596144295116455937
+      BagMonster-Up-v1_2: 3528552468340507924
+      BagMonster-Up-v1_20: -6062927029695768997
+      BagMonster-Up-v1_21: 4627316410544877961
+      BagMonster-Up-v1_22: 8281779166169635004
+      BagMonster-Up-v1_23: -8590030215031304726
+      BagMonster-Up-v1_3: -1195395861931697431
+      BagMonster-Up-v1_4: -5760233521121430780
+      BagMonster-Up-v1_5: 7425546393806996426
+      BagMonster-Up-v1_6: 2556090912929352981
+      BagMonster-Up-v1_7: 1037617066995344072
+      BagMonster-Up-v1_8: 228059406319935865
+      BagMonster-Up-v1_9: 1619842446161803071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

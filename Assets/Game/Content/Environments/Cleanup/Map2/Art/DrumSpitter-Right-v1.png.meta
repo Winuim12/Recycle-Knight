@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 764587932ef87e8408efda6266f44032
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7383597964045071916
+    second: DrumSpitter-Right-v1_0
+  - first:
+      213: -5926985231836193973
+    second: DrumSpitter-Right-v1_1
+  - first:
+      213: -526557999824264934
+    second: DrumSpitter-Right-v1_2
+  - first:
+      213: 5021407021267921399
+    second: DrumSpitter-Right-v1_3
+  - first:
+      213: -3217239311333576503
+    second: DrumSpitter-Right-v1_4
+  - first:
+      213: 7231012758292285785
+    second: DrumSpitter-Right-v1_5
+  - first:
+      213: 7423290202864290309
+    second: DrumSpitter-Right-v1_6
+  - first:
+      213: 5122816437512046825
+    second: DrumSpitter-Right-v1_7
+  - first:
+      213: 5592271286656752601
+    second: DrumSpitter-Right-v1_8
+  - first:
+      213: 6676688849624173573
+    second: DrumSpitter-Right-v1_9
+  - first:
+      213: -5609736756853543501
+    second: DrumSpitter-Right-v1_10
+  - first:
+      213: -6107290884206628152
+    second: DrumSpitter-Right-v1_11
+  - first:
+      213: -6676506702205979373
+    second: DrumSpitter-Right-v1_12
+  - first:
+      213: -8957132099967216994
+    second: DrumSpitter-Right-v1_13
+  - first:
+      213: 7523327499415133197
+    second: DrumSpitter-Right-v1_14
+  - first:
+      213: 6807570066424527179
+    second: DrumSpitter-Right-v1_15
+  - first:
+      213: 5827247651654008067
+    second: DrumSpitter-Right-v1_16
+  - first:
+      213: 6335040167912180171
+    second: DrumSpitter-Right-v1_17
+  - first:
+      213: 7780527124895655399
+    second: DrumSpitter-Right-v1_18
+  - first:
+      213: -5491525623964013740
+    second: DrumSpitter-Right-v1_19
+  - first:
+      213: 9146789296190536576
+    second: DrumSpitter-Right-v1_20
+  - first:
+      213: 5105045912041097651
+    second: DrumSpitter-Right-v1_21
+  - first:
+      213: -1353065799782460971
+    second: DrumSpitter-Right-v1_22
+  - first:
+      213: 85084424339913565
+    second: DrumSpitter-Right-v1_23
+  - first:
+      213: -4017776258262783253
+    second: DrumSpitter-Right-v1_24
+  - first:
+      213: -742915618367790592
+    second: DrumSpitter-Right-v1_25
+  - first:
+      213: -8285340987666886801
+    second: DrumSpitter-Right-v1_26
+  - first:
+      213: 3210258798619492305
+    second: DrumSpitter-Right-v1_27
+  - first:
+      213: 1350135374870806421
+    second: DrumSpitter-Right-v1_28
+  - first:
+      213: 8583400723393659054
+    second: DrumSpitter-Right-v1_29
+  - first:
+      213: 5025278845565463664
+    second: DrumSpitter-Right-v1_30
+  - first:
+      213: 3409277149216361154
+    second: DrumSpitter-Right-v1_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 781
+        width: 205
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2634337a3fc77660800000000000000
+      internalID: 7383597964045071916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 751
+        width: 239
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bda6b855e1fbda0800000000000000
+      internalID: -5926985231836193973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 940
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11a5daf94a41b8f0800000000000000
+      internalID: -526557999824264934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_3
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 780
+        width: 235
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9a35fc41f9fa540800000000000000
+      internalID: 5021407021267921399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_4
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 781
+        width: 188
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c03a8a54e11a53d0800000000000000
+      internalID: -3217239311333576503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 782
+        width: 245
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9594458cac7b95460800000000000000
+      internalID: 7231012758292285785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 773
+        width: 193
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a0d56fb13d40760800000000000000
+      internalID: 7423290202864290309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_7
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 903
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e800777866e71740800000000000000
+      internalID: 5122816437512046825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 799
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbdac82b1dbb9d40800000000000000
+      internalID: 5592271286656752601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 791
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c09a5522d58ac50800000000000000
+      internalID: 6676688849624173573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 237
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdea4c24263622b0800000000000000
+      internalID: -5609736756853543501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_11
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 511
+        width: 222
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f1e27c4b8e3ba0800000000000000
+      internalID: -6107290884206628152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 724
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3157f7a27884853a0800000000000000
+      internalID: -6676506702205979373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_13
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 513
+        width: 263
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92943fdfcfd1b380800000000000000
+      internalID: -8957132099967216994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_14
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 519
+        width: 275
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c119b108a386860800000000000000
+      internalID: 7523327499415133197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 525
+        width: 209
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49f0d848e8597e50800000000000000
+      internalID: 6807570066424527179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 529
+        width: 229
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30df0177dda8ed050800000000000000
+      internalID: 5827247651654008067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 703
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc98c3ed7759ae750800000000000000
+      internalID: 6335040167912180171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_18
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 548
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e562b4723cf9fb60800000000000000
+      internalID: 7780527124895655399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 277
+        width: 247
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b6ba45a8e2ac3b0800000000000000
+      internalID: -5491525623964013740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_20
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 257
+        width: 235
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b38c2376cefee70800000000000000
+      internalID: 9146789296190536576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_21
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 320
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b905459534c8d640800000000000000
+      internalID: 5105045912041097651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_22
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 239
+        width: 263
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d19c3ee2d1f83de0800000000000000
+      internalID: -1353065799782460971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_23
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 229
+        width: 267
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bf2b845d74e2100800000000000000
+      internalID: 85084424339913565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 231
+        width: 195
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaaf3bb7cdfd38c0800000000000000
+      internalID: -4017776258262783253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 201
+        width: 228
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00229156e22a0b5f0800000000000000
+      internalID: -742915618367790592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_26
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 29
+        width: 200
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f8123f44e840d80800000000000000
+      internalID: -8285340987666886801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_27
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 29
+        width: 220
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df79c06e512d8c20800000000000000
+      internalID: 3210258798619492305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_28
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 29
+        width: 229
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ffcd958f4acb210800000000000000
+      internalID: 1350135374870806421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_29
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 29
+        width: 233
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0c5ba2b7d5e1770800000000000000
+      internalID: 8583400723393659054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_30
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 30
+        width: 252
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ce6372c706db540800000000000000
+      internalID: 5025278845565463664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Right-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 29
+        width: 239
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cac5eb018f205f20800000000000000
+      internalID: 3409277149216361154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DrumSpitter-Right-v1_0: 7383597964045071916
+      DrumSpitter-Right-v1_1: -5926985231836193973
+      DrumSpitter-Right-v1_10: -5609736756853543501
+      DrumSpitter-Right-v1_11: -6107290884206628152
+      DrumSpitter-Right-v1_12: -6676506702205979373
+      DrumSpitter-Right-v1_13: -8957132099967216994
+      DrumSpitter-Right-v1_14: 7523327499415133197
+      DrumSpitter-Right-v1_15: 6807570066424527179
+      DrumSpitter-Right-v1_16: 5827247651654008067
+      DrumSpitter-Right-v1_17: 6335040167912180171
+      DrumSpitter-Right-v1_18: 7780527124895655399
+      DrumSpitter-Right-v1_19: -5491525623964013740
+      DrumSpitter-Right-v1_2: -526557999824264934
+      DrumSpitter-Right-v1_20: 9146789296190536576
+      DrumSpitter-Right-v1_21: 5105045912041097651
+      DrumSpitter-Right-v1_22: -1353065799782460971
+      DrumSpitter-Right-v1_23: 85084424339913565
+      DrumSpitter-Right-v1_24: -4017776258262783253
+      DrumSpitter-Right-v1_25: -742915618367790592
+      DrumSpitter-Right-v1_26: -8285340987666886801
+      DrumSpitter-Right-v1_27: 3210258798619492305
+      DrumSpitter-Right-v1_28: 1350135374870806421
+      DrumSpitter-Right-v1_29: 8583400723393659054
+      DrumSpitter-Right-v1_3: 5021407021267921399
+      DrumSpitter-Right-v1_30: 5025278845565463664
+      DrumSpitter-Right-v1_31: 3409277149216361154
+      DrumSpitter-Right-v1_4: -3217239311333576503
+      DrumSpitter-Right-v1_5: 7231012758292285785
+      DrumSpitter-Right-v1_6: 7423290202864290309
+      DrumSpitter-Right-v1_7: 5122816437512046825
+      DrumSpitter-Right-v1_8: 5592271286656752601
+      DrumSpitter-Right-v1_9: 6676688849624173573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

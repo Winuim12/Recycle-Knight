@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 5707ebf88a5bfe746abc12eb227486d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7883309408321270126
+    second: DrumSpitter-Up-v1_0
+  - first:
+      213: 165641369286106954
+    second: DrumSpitter-Up-v1_1
+  - first:
+      213: 1500202320334687008
+    second: DrumSpitter-Up-v1_2
+  - first:
+      213: 7762457922385781550
+    second: DrumSpitter-Up-v1_3
+  - first:
+      213: 8362216262612578494
+    second: DrumSpitter-Up-v1_4
+  - first:
+      213: -4800311145206737655
+    second: DrumSpitter-Up-v1_5
+  - first:
+      213: -7133173193902591202
+    second: DrumSpitter-Up-v1_6
+  - first:
+      213: 2046036571070550077
+    second: DrumSpitter-Up-v1_7
+  - first:
+      213: -6934434875340731776
+    second: DrumSpitter-Up-v1_8
+  - first:
+      213: -8003591610095368764
+    second: DrumSpitter-Up-v1_9
+  - first:
+      213: 4466770018310101842
+    second: DrumSpitter-Up-v1_10
+  - first:
+      213: -7747069495496035310
+    second: DrumSpitter-Up-v1_11
+  - first:
+      213: -3169199346518390925
+    second: DrumSpitter-Up-v1_12
+  - first:
+      213: -6982647395691924409
+    second: DrumSpitter-Up-v1_13
+  - first:
+      213: 8811169232383054216
+    second: DrumSpitter-Up-v1_14
+  - first:
+      213: -4360223555457422392
+    second: DrumSpitter-Up-v1_15
+  - first:
+      213: 8199568584328134648
+    second: DrumSpitter-Up-v1_16
+  - first:
+      213: -501935690341671255
+    second: DrumSpitter-Up-v1_17
+  - first:
+      213: 1184412194227255994
+    second: DrumSpitter-Up-v1_18
+  - first:
+      213: -6022435560275188124
+    second: DrumSpitter-Up-v1_19
+  - first:
+      213: -1571500595744646631
+    second: DrumSpitter-Up-v1_20
+  - first:
+      213: -6350504603809862159
+    second: DrumSpitter-Up-v1_21
+  - first:
+      213: -406662361882182353
+    second: DrumSpitter-Up-v1_22
+  - first:
+      213: 5104446336479179931
+    second: DrumSpitter-Up-v1_23
+  - first:
+      213: -7622975988496970009
+    second: DrumSpitter-Up-v1_24
+  - first:
+      213: 4910841991578915404
+    second: DrumSpitter-Up-v1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 757
+        width: 267
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e04865cdbd89290800000000000000
+      internalID: -7883309408321270126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 779
+        width: 196
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f5860a2f97c4200800000000000000
+      internalID: 165641369286106954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_2
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 779
+        width: 170
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b04cadf0ac1d410800000000000000
+      internalID: 1500202320334687008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 775
+        width: 196
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23a8b76a5ac9bb60800000000000000
+      internalID: 7762457922385781550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 779
+        width: 198
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0740cc26f8c0470800000000000000
+      internalID: 8362216262612578494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 753
+        width: 221
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9059a92527ed16db0800000000000000
+      internalID: -4800311145206737655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_6
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 527
+        width: 175
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13f818f5c0e10d90800000000000000
+      internalID: -7133173193902591202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_7
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 487
+        width: 219
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d305e18cb6bf46c10800000000000000
+      internalID: 2046036571070550077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_8
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 525
+        width: 263
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a4c399830f3cf90800000000000000
+      internalID: -6934434875340731776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_9
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 739
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c508f0e5d78de090800000000000000
+      internalID: -8003591610095368764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_10
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 531
+        width: 226
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b1dba6aa72dfd30800000000000000
+      internalID: 4466770018310101842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 441
+        width: 281
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214b1bee651ec7490800000000000000
+      internalID: -7747069495496035310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 527
+        width: 170
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3770f584cfdb404d0800000000000000
+      internalID: -3169199346518390925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 268
+        width: 257
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f9f37037a81f90800000000000000
+      internalID: -6982647395691924409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 44
+        width: 194
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8811b08bbbf874a70800000000000000
+      internalID: 8811169232383054216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_15
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 231
+        width: 251
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb6bab17cf5d73c0800000000000000
+      internalID: -4360223555457422392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_16
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 283
+        width: 259
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffb45c2f28bac170800000000000000
+      internalID: 8199568584328134648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_17
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 239
+        width: 193
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae18152624c809f0800000000000000
+      internalID: -501935690341671255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 193
+        width: 249
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba7e888d90ef6010800000000000000
+      internalID: 1184412194227255994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 247
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466ed1324c20c6ca0800000000000000
+      internalID: -6022435560275188124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 231
+        width: 239
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a535ac888e03ae0800000000000000
+      internalID: -1571500595744646631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_21
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 44
+        width: 227
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd2e6195b97ed7a0800000000000000
+      internalID: -6350504603809862159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_22
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 23
+        width: 233
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dbd788cbe3b5af0800000000000000
+      internalID: -406662361882182353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 23
+        width: 243
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b2e406e2a6d640800000000000000
+      internalID: 5104446336479179931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 43
+        width: 228
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee4e4a0abfb53690800000000000000
+      internalID: -7622975988496970009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrumSpitter-Up-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 31
+        width: 236
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c421228c5c0d62440800000000000000
+      internalID: 4910841991578915404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DrumSpitter-Up-v1_0: -7883309408321270126
+      DrumSpitter-Up-v1_1: 165641369286106954
+      DrumSpitter-Up-v1_10: 4466770018310101842
+      DrumSpitter-Up-v1_11: -7747069495496035310
+      DrumSpitter-Up-v1_12: -3169199346518390925
+      DrumSpitter-Up-v1_13: -6982647395691924409
+      DrumSpitter-Up-v1_14: 8811169232383054216
+      DrumSpitter-Up-v1_15: -4360223555457422392
+      DrumSpitter-Up-v1_16: 8199568584328134648
+      DrumSpitter-Up-v1_17: -501935690341671255
+      DrumSpitter-Up-v1_18: 1184412194227255994
+      DrumSpitter-Up-v1_19: -6022435560275188124
+      DrumSpitter-Up-v1_2: 1500202320334687008
+      DrumSpitter-Up-v1_20: -1571500595744646631
+      DrumSpitter-Up-v1_21: -6350504603809862159
+      DrumSpitter-Up-v1_22: -406662361882182353
+      DrumSpitter-Up-v1_23: 5104446336479179931
+      DrumSpitter-Up-v1_24: -7622975988496970009
+      DrumSpitter-Up-v1_25: 4910841991578915404
+      DrumSpitter-Up-v1_3: 7762457922385781550
+      DrumSpitter-Up-v1_4: 8362216262612578494
+      DrumSpitter-Up-v1_5: -4800311145206737655
+      DrumSpitter-Up-v1_6: -7133173193902591202
+      DrumSpitter-Up-v1_7: 2046036571070550077
+      DrumSpitter-Up-v1_8: -6934434875340731776
+      DrumSpitter-Up-v1_9: -8003591610095368764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

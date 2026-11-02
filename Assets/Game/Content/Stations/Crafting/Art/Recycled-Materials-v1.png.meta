@@ -1,0 +1,4680 @@
+fileFormatVersion: 2
+guid: 862d6cb411847ba4797b1bdd7b3f9665
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2407910653360131142
+    second: Recycled-Materials-v1_0
+  - first:
+      213: 8192412821831288267
+    second: Recycled-Materials-v1_1
+  - first:
+      213: 2601656045746609963
+    second: Recycled-Materials-v1_2
+  - first:
+      213: 1384836283887530891
+    second: Recycled-Materials-v1_3
+  - first:
+      213: 1055053141746596602
+    second: Recycled-Materials-v1_4
+  - first:
+      213: -8575926205440062094
+    second: Recycled-Materials-v1_5
+  - first:
+      213: -1235802176908862586
+    second: Recycled-Materials-v1_6
+  - first:
+      213: 8468889263533024078
+    second: Recycled-Materials-v1_7
+  - first:
+      213: 178296282618587298
+    second: Recycled-Materials-v1_8
+  - first:
+      213: -1854311032740612890
+    second: Recycled-Materials-v1_9
+  - first:
+      213: 2439687887930205997
+    second: Recycled-Materials-v1_10
+  - first:
+      213: 6982400185675305966
+    second: Recycled-Materials-v1_11
+  - first:
+      213: -5721814479220131699
+    second: Recycled-Materials-v1_12
+  - first:
+      213: -4092479373469449479
+    second: Recycled-Materials-v1_13
+  - first:
+      213: -4138593393167159855
+    second: Recycled-Materials-v1_14
+  - first:
+      213: -1191004580223639284
+    second: Recycled-Materials-v1_15
+  - first:
+      213: -3369427157132380378
+    second: Recycled-Materials-v1_16
+  - first:
+      213: -3299679933215268185
+    second: Recycled-Materials-v1_17
+  - first:
+      213: 4426968749453894979
+    second: Recycled-Materials-v1_18
+  - first:
+      213: -9007144307601410344
+    second: Recycled-Materials-v1_19
+  - first:
+      213: -3439437332561354522
+    second: Recycled-Materials-v1_20
+  - first:
+      213: -4804932561736901562
+    second: Recycled-Materials-v1_21
+  - first:
+      213: 8902049964470803524
+    second: Recycled-Materials-v1_22
+  - first:
+      213: 694143104864151694
+    second: Recycled-Materials-v1_23
+  - first:
+      213: -4776374837477994839
+    second: Recycled-Materials-v1_24
+  - first:
+      213: 2708126193841449077
+    second: Recycled-Materials-v1_25
+  - first:
+      213: -8117869839308402494
+    second: Recycled-Materials-v1_26
+  - first:
+      213: -4138439506550825866
+    second: Recycled-Materials-v1_27
+  - first:
+      213: -7891805651846092833
+    second: Recycled-Materials-v1_28
+  - first:
+      213: -6351500644818594689
+    second: Recycled-Materials-v1_29
+  - first:
+      213: 1464173245971834393
+    second: Recycled-Materials-v1_30
+  - first:
+      213: -4116670520070158311
+    second: Recycled-Materials-v1_31
+  - first:
+      213: -19505859243801505
+    second: Recycled-Materials-v1_32
+  - first:
+      213: -993173068581245980
+    second: Recycled-Materials-v1_33
+  - first:
+      213: 8413940202396924955
+    second: Recycled-Materials-v1_34
+  - first:
+      213: 6152030485909962507
+    second: Recycled-Materials-v1_35
+  - first:
+      213: 223630102140815849
+    second: Recycled-Materials-v1_36
+  - first:
+      213: -5848262006522383432
+    second: Recycled-Materials-v1_37
+  - first:
+      213: -6161493702381234870
+    second: Recycled-Materials-v1_38
+  - first:
+      213: -5247928186958347194
+    second: Recycled-Materials-v1_39
+  - first:
+      213: 9148277699159079467
+    second: Recycled-Materials-v1_40
+  - first:
+      213: -872699969164133622
+    second: Recycled-Materials-v1_41
+  - first:
+      213: -7170937601162805894
+    second: Recycled-Materials-v1_42
+  - first:
+      213: -8172444425394306770
+    second: Recycled-Materials-v1_43
+  - first:
+      213: -5011417962124907732
+    second: Recycled-Materials-v1_44
+  - first:
+      213: -8873626335227418201
+    second: Recycled-Materials-v1_45
+  - first:
+      213: 7792326495563336696
+    second: Recycled-Materials-v1_46
+  - first:
+      213: 6998478127415623714
+    second: Recycled-Materials-v1_47
+  - first:
+      213: -1855038407582965327
+    second: Recycled-Materials-v1_48
+  - first:
+      213: -5048344733606757397
+    second: Recycled-Materials-v1_49
+  - first:
+      213: 9163561562746860643
+    second: Recycled-Materials-v1_50
+  - first:
+      213: 4528719739799755634
+    second: Recycled-Materials-v1_51
+  - first:
+      213: -3350054620721942747
+    second: Recycled-Materials-v1_52
+  - first:
+      213: -5420805867680561723
+    second: Recycled-Materials-v1_53
+  - first:
+      213: -458967565567237939
+    second: Recycled-Materials-v1_54
+  - first:
+      213: -8731609076004147791
+    second: Recycled-Materials-v1_55
+  - first:
+      213: 4426874452107744592
+    second: Recycled-Materials-v1_56
+  - first:
+      213: 5769093073243305703
+    second: Recycled-Materials-v1_57
+  - first:
+      213: -2289798051377615883
+    second: Recycled-Materials-v1_58
+  - first:
+      213: 485414072180741166
+    second: Recycled-Materials-v1_59
+  - first:
+      213: 9177724052788180957
+    second: Recycled-Materials-v1_60
+  - first:
+      213: 2144454741285226590
+    second: Recycled-Materials-v1_61
+  - first:
+      213: 6375366015572149015
+    second: Recycled-Materials-v1_62
+  - first:
+      213: 4044045480424927255
+    second: Recycled-Materials-v1_63
+  - first:
+      213: 2395667443395027717
+    second: Recycled-Materials-v1_64
+  - first:
+      213: -8516387560704155175
+    second: Recycled-Materials-v1_65
+  - first:
+      213: -671408538041756833
+    second: Recycled-Materials-v1_66
+  - first:
+      213: -3855161584028940930
+    second: Recycled-Materials-v1_67
+  - first:
+      213: 2512114390384513515
+    second: Recycled-Materials-v1_68
+  - first:
+      213: -282617992710950340
+    second: Recycled-Materials-v1_69
+  - first:
+      213: 4794824747691896387
+    second: Recycled-Materials-v1_70
+  - first:
+      213: 21748750738306033
+    second: Recycled-Materials-v1_71
+  - first:
+      213: 7461269751527007297
+    second: Recycled-Materials-v1_72
+  - first:
+      213: 905469155103205140
+    second: Recycled-Materials-v1_73
+  - first:
+      213: -4896921452982747208
+    second: Recycled-Materials-v1_74
+  - first:
+      213: -4930774588475394236
+    second: Recycled-Materials-v1_75
+  - first:
+      213: 4698864367755032737
+    second: Recycled-Materials-v1_76
+  - first:
+      213: -4539594618236587537
+    second: Recycled-Materials-v1_77
+  - first:
+      213: -4526214289499648403
+    second: Recycled-Materials-v1_78
+  - first:
+      213: 6223628397790859140
+    second: Recycled-Materials-v1_79
+  - first:
+      213: 7422909341157196819
+    second: Recycled-Materials-v1_80
+  - first:
+      213: -4657211849873370855
+    second: Recycled-Materials-v1_81
+  - first:
+      213: -3432207715268607354
+    second: Recycled-Materials-v1_82
+  - first:
+      213: 4552278340371486705
+    second: Recycled-Materials-v1_83
+  - first:
+      213: 7051180396684994259
+    second: Recycled-Materials-v1_84
+  - first:
+      213: 3901886122667671069
+    second: Recycled-Materials-v1_85
+  - first:
+      213: -5191346221412078361
+    second: Recycled-Materials-v1_86
+  - first:
+      213: 3667017947018409398
+    second: Recycled-Materials-v1_87
+  - first:
+      213: -30497697879243738
+    second: Recycled-Materials-v1_88
+  - first:
+      213: -9133183700262581202
+    second: Recycled-Materials-v1_89
+  - first:
+      213: -1302100391910518603
+    second: Recycled-Materials-v1_90
+  - first:
+      213: 2214098542850219866
+    second: Recycled-Materials-v1_91
+  - first:
+      213: 7724301291241723182
+    second: Recycled-Materials-v1_92
+  - first:
+      213: -752783513853470967
+    second: Recycled-Materials-v1_93
+  - first:
+      213: 1364980422784325986
+    second: Recycled-Materials-v1_94
+  - first:
+      213: -7438293975706449282
+    second: Recycled-Materials-v1_95
+  - first:
+      213: 3343779699681483236
+    second: Recycled-Materials-v1_96
+  - first:
+      213: 5877231422021280185
+    second: Recycled-Materials-v1_97
+  - first:
+      213: 9100833075737665552
+    second: Recycled-Materials-v1_98
+  - first:
+      213: -4773910195526596679
+    second: Recycled-Materials-v1_99
+  - first:
+      213: -9077243193029279892
+    second: Recycled-Materials-v1_100
+  - first:
+      213: -823223935669105780
+    second: Recycled-Materials-v1_101
+  - first:
+      213: -5091479168682226709
+    second: Recycled-Materials-v1_102
+  - first:
+      213: -7441013175921492260
+    second: Recycled-Materials-v1_103
+  - first:
+      213: -6462642343166481124
+    second: Recycled-Materials-v1_104
+  - first:
+      213: 409787886141312654
+    second: Recycled-Materials-v1_105
+  - first:
+      213: 7707408085231419782
+    second: Recycled-Materials-v1_106
+  - first:
+      213: -1356842863449883213
+    second: Recycled-Materials-v1_107
+  - first:
+      213: -8675912222995028938
+    second: Recycled-Materials-v1_108
+  - first:
+      213: 4594444804713689226
+    second: Recycled-Materials-v1_109
+  - first:
+      213: -7827323623423581785
+    second: Recycled-Materials-v1_110
+  - first:
+      213: 1502927584231850950
+    second: Recycled-Materials-v1_111
+  - first:
+      213: -1433702759572906412
+    second: Recycled-Materials-v1_112
+  - first:
+      213: 4571155487020672246
+    second: Recycled-Materials-v1_113
+  - first:
+      213: 1916960445966026087
+    second: Recycled-Materials-v1_114
+  - first:
+      213: 3104055474160794765
+    second: Recycled-Materials-v1_115
+  - first:
+      213: -2907276189925138065
+    second: Recycled-Materials-v1_116
+  - first:
+      213: -556113948184944410
+    second: Recycled-Materials-v1_117
+  - first:
+      213: 2086625186634499098
+    second: Recycled-Materials-v1_118
+  - first:
+      213: 2890191377589251387
+    second: Recycled-Materials-v1_119
+  - first:
+      213: 2654032088357965746
+    second: Recycled-Materials-v1_120
+  - first:
+      213: 6799517321588647171
+    second: Recycled-Materials-v1_121
+  - first:
+      213: -6344007048291725781
+    second: Recycled-Materials-v1_122
+  - first:
+      213: 2815203788091772368
+    second: Recycled-Materials-v1_123
+  - first:
+      213: 2114049285288017272
+    second: Recycled-Materials-v1_124
+  - first:
+      213: 4256469382414317876
+    second: Recycled-Materials-v1_125
+  - first:
+      213: 4433093899396481102
+    second: Recycled-Materials-v1_126
+  - first:
+      213: -6661757819435916537
+    second: Recycled-Materials-v1_127
+  - first:
+      213: 7588247720798522633
+    second: Recycled-Materials-v1_128
+  - first:
+      213: 5469016614167430205
+    second: Recycled-Materials-v1_129
+  - first:
+      213: 2523839619051114965
+    second: Recycled-Materials-v1_130
+  - first:
+      213: -1052275903897543294
+    second: Recycled-Materials-v1_131
+  - first:
+      213: -6489385854032153338
+    second: Recycled-Materials-v1_132
+  - first:
+      213: 1861641008213620376
+    second: Recycled-Materials-v1_133
+  - first:
+      213: -1884772179988571645
+    second: Recycled-Materials-v1_134
+  - first:
+      213: 8939220335127469997
+    second: Recycled-Materials-v1_135
+  - first:
+      213: -7133966058050427587
+    second: Recycled-Materials-v1_136
+  - first:
+      213: -4289584233188464945
+    second: Recycled-Materials-v1_137
+  - first:
+      213: 82349831143226663
+    second: Recycled-Materials-v1_138
+  - first:
+      213: -3266229752030435743
+    second: Recycled-Materials-v1_139
+  - first:
+      213: 2655050303092381748
+    second: Recycled-Materials-v1_140
+  - first:
+      213: 7494053319809200319
+    second: Recycled-Materials-v1_141
+  - first:
+      213: -122446641228941238
+    second: Recycled-Materials-v1_142
+  - first:
+      213: -1424786351310296560
+    second: Recycled-Materials-v1_143
+  - first:
+      213: 1135860518334185097
+    second: Recycled-Materials-v1_144
+  - first:
+      213: -1568336213764279064
+    second: Recycled-Materials-v1_145
+  - first:
+      213: -4918961642905763002
+    second: Recycled-Materials-v1_146
+  - first:
+      213: -6933760035711255530
+    second: Recycled-Materials-v1_147
+  - first:
+      213: -5371332239925729113
+    second: Recycled-Materials-v1_148
+  - first:
+      213: 9055665610943855796
+    second: Recycled-Materials-v1_149
+  - first:
+      213: 4164339508950207786
+    second: Recycled-Materials-v1_150
+  - first:
+      213: 7230334885714134570
+    second: Recycled-Materials-v1_151
+  - first:
+      213: -5659655850602326428
+    second: Recycled-Materials-v1_152
+  - first:
+      213: 8324951902387661926
+    second: Recycled-Materials-v1_153
+  - first:
+      213: -7267889004470397438
+    second: Recycled-Materials-v1_154
+  - first:
+      213: 2005186358245516791
+    second: Recycled-Materials-v1_155
+  - first:
+      213: -6247482078501731280
+    second: Recycled-Materials-v1_156
+  - first:
+      213: -3823913697554886407
+    second: Recycled-Materials-v1_157
+  - first:
+      213: -2278439385904751856
+    second: Recycled-Materials-v1_158
+  - first:
+      213: -5831379293557473224
+    second: Recycled-Materials-v1_159
+  - first:
+      213: -6202023094216618488
+    second: Recycled-Materials-v1_160
+  - first:
+      213: -8384092319803405563
+    second: Recycled-Materials-v1_161
+  - first:
+      213: 6942665409553302764
+    second: Recycled-Materials-v1_162
+  - first:
+      213: -5984854359275151493
+    second: Recycled-Materials-v1_163
+  - first:
+      213: 4019902331994847607
+    second: Recycled-Materials-v1_164
+  - first:
+      213: 6670683957695871
+    second: Recycled-Materials-v1_165
+  - first:
+      213: 6593579111987172699
+    second: Recycled-Materials-v1_166
+  - first:
+      213: 7418040547449320846
+    second: Recycled-Materials-v1_167
+  - first:
+      213: -5038178605579978183
+    second: Recycled-Materials-v1_168
+  - first:
+      213: -8693222938801455066
+    second: Recycled-Materials-v1_169
+  - first:
+      213: -9084854432213623321
+    second: Recycled-Materials-v1_170
+  - first:
+      213: 8548181267483830784
+    second: Recycled-Materials-v1_171
+  - first:
+      213: 50933319634996923
+    second: Recycled-Materials-v1_172
+  - first:
+      213: 8869145480976073514
+    second: Recycled-Materials-v1_173
+  - first:
+      213: 5692848421329060184
+    second: Recycled-Materials-v1_174
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_0
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1046
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab33797b402659ed0800000000000000
+      internalID: -2407910653360131142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_1
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1085
+        width: 69
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc50c926e0c41b170800000000000000
+      internalID: 8192412821831288267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_2
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1108
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f5972b360fa1420800000000000000
+      internalID: 2601656045746609963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_3
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1024
+        width: 123
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b833035534de73310800000000000000
+      internalID: 1384836283887530891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1062
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa37f41e3d44ae00800000000000000
+      internalID: 1055053141746596602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1112
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d08c8ad803cf880800000000000000
+      internalID: -8575926205440062094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_6
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1062
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b51b8b77c89dee0800000000000000
+      internalID: -1235802176908862586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1037
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4361034ae9878570800000000000000
+      internalID: 8468889263533024078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_8
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1061
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8e04e368f697200800000000000000
+      internalID: 178296282618587298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_9
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1053
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e47866b0f92446e0800000000000000
+      internalID: -1854311032740612890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_10
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1039
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2727e245338bd120800000000000000
+      internalID: 2439687887930205997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_11
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1021
+        width: 76
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee35cca79f776e060800000000000000
+      internalID: 6982400185675305966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_12
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1085
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88b56feb080890b0800000000000000
+      internalID: -5721814479220131699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_13
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1046
+        width: 66
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f28db551b79437c0800000000000000
+      internalID: -4092479373469449479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1081
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd2e727c33c096c0800000000000000
+      internalID: -4138593393167159855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1063
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0128edf4a3b87fe0800000000000000
+      internalID: -1191004580223639284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1079
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627f1924ad36d31d0800000000000000
+      internalID: -3369427157132380378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1029
+        width: 63
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2283c459e2532d0800000000000000
+      internalID: -3299679933215268185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_18
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1071
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34564fe5f90cf6d30800000000000000
+      internalID: 4426968749453894979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1050
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d67cb069f1300380800000000000000
+      internalID: -9007144307601410344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1063
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0a67d08f9a440d0800000000000000
+      internalID: -3439437332561354522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1065
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cd6ffea43715db0800000000000000
+      internalID: -4804932561736901562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1069
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c9f01174f6a8b70800000000000000
+      internalID: 8902049964470803524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_23
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 971
+        width: 80
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88e6b4e97712a900800000000000000
+      internalID: 694143104864151694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1018
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae82024468e6bdb0800000000000000
+      internalID: -4776374837477994839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_25
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1053
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578a9decc62359520800000000000000
+      internalID: 2708126193841449077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_26
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1051
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c05a273468875f80800000000000000
+      internalID: -8117869839308402494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_27
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1031
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c5897f13f4196c0800000000000000
+      internalID: -4138439506550825866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_28
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1050
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd72b4d729caa7290800000000000000
+      internalID: -7891805651846092833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_29
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1031
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f745ce2b0dfead7a0800000000000000
+      internalID: -6351500644818594689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_30
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1055
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91628c74fc9c15410800000000000000
+      internalID: 1464173245971834393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 735
+        height: 1040
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91845e919f5aed6c0800000000000000
+      internalID: -4116670520070158311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_32
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1023
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f540cbc3683babff0800000000000000
+      internalID: -19505859243801505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_33
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1033
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebeabe2b5a8732f0800000000000000
+      internalID: -993173068581245980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_34
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1031
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c3f3df80254c470800000000000000
+      internalID: 8413940202396924955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_35
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1023
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f7900d127606550800000000000000
+      internalID: 6152030485909962507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_36
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 1031
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9003f946e7a1300800000000000000
+      internalID: 223630102140815849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_37
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1031
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3f1d3c0bcc6dea0800000000000000
+      internalID: -5848262006522383432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_38
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1037
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4592c76f1afd7aa0800000000000000
+      internalID: -6161493702381234870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_39
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1003
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64486916e1d9b27b0800000000000000
+      internalID: -5247928186958347194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_40
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1005
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a3105091635fe70800000000000000
+      internalID: 9148277699159079467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_41
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1001
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b3a76700c83e3f0800000000000000
+      internalID: -872699969164133622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_42
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1001
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7df238be36bb7c90800000000000000
+      internalID: -7170937601162805894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_43
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 507
+        width: 612
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2140c53815a59e80800000000000000
+      internalID: -8172444425394306770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_44
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1011
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b68824aedd37ab0800000000000000
+      internalID: -5011417962124907732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_45
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1001
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9e733dcdb8ad480800000000000000
+      internalID: -8873626335227418201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_46
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1015
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbcae589a7e32c60800000000000000
+      internalID: 7792326495563336696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_47
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 975
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22003f007c69f1160800000000000000
+      internalID: 6998478127415623714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 967
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1af4f85649146e0800000000000000
+      internalID: -1855038407582965327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_49
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 973
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebb7a9463da0f9b0800000000000000
+      internalID: -5048344733606757397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_50
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 892
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36433f0d0b28b2f70800000000000000
+      internalID: 9163561562746860643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_51
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 983
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b5012fb9e39de30800000000000000
+      internalID: 4528719739799755634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_52
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 925
+        width: 58
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f66b162173281d0800000000000000
+      internalID: -3350054620721942747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_53
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 920
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c50c84b8cd65c4b0800000000000000
+      internalID: -5420805867680561723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_54
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 936
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc060fa4e6b61a9f0800000000000000
+      internalID: -458967565567237939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_55
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 940
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd2233bec713d680800000000000000
+      internalID: -8731609076004147791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055522f0cda6f6d30800000000000000
+      internalID: 4426874452107744592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_57
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 860
+        width: 30
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e675da859fef0050800000000000000
+      internalID: 5769093073243305703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_58
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 870
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb614cddc00930e0800000000000000
+      internalID: -2289798051377615883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_59
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 845
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e241f4dd6898cb600800000000000000
+      internalID: 485414072180741166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_60
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 886
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd77ffc7663dd5f70800000000000000
+      internalID: 9177724052788180957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_61
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 890
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e584533b932a2cd10800000000000000
+      internalID: 2144454741285226590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_62
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 811
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713864fec99d97850800000000000000
+      internalID: 6375366015572149015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_63
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 821
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710704c20f55f1830800000000000000
+      internalID: 4044045480424927255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_64
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 821
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5036783d8de1f3120800000000000000
+      internalID: 2395667443395027717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_65
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 795
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d16ca2a2a6bfc980800000000000000
+      internalID: -8516387560704155175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_66
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 783
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f535bdeed7daea6f0800000000000000
+      internalID: -671408538041756833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_67
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 807
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75093007f6bf7ac0800000000000000
+      internalID: -3855161584028940930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_68
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 711
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be114027ab2dcd220800000000000000
+      internalID: 2512114390384513515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_69
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 698
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c327459de60f31cf0800000000000000
+      internalID: -282617992710950340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_70
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 666
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e6d6634b3aa8240800000000000000
+      internalID: 4794824747691896387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_71
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 664
+        width: 56
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3b012af544d4000800000000000000
+      internalID: 21748750738306033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_72
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 652
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1446229be41cb8760800000000000000
+      internalID: 7461269751527007297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_73
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 676
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417eff0366fd09c00800000000000000
+      internalID: 905469155103205140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_74
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 660
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf39fd22e3aa0cb0800000000000000
+      internalID: -4896921452982747208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_75
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 596
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447b66ad2ae529bb0800000000000000
+      internalID: -4930774588475394236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_76
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 652
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a877cf2f38b53140800000000000000
+      internalID: 4698864367755032737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_77
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 646
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1bbbb1fbe1001c0800000000000000
+      internalID: -4539594618236587537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_78
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 634
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e8319a518af21c0800000000000000
+      internalID: -4526214289499648403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_79
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 642
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f8b58bd05ce5650800000000000000
+      internalID: 6223628397790859140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_80
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 620
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3148a9fa7b8730760800000000000000
+      internalID: 7422909341157196819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_81
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 634
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911de8c5f724e5fb0800000000000000
+      internalID: -4657211849873370855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_82
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 557
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6824f0084495e50d0800000000000000
+      internalID: -3432207715268607354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_83
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 598
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f71c841801fc2f30800000000000000
+      internalID: 4552278340371486705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_84
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 563
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d66b974633dad160800000000000000
+      internalID: 7051180396684994259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_85
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 590
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ef1a761c8462630800000000000000
+      internalID: 3901886122667671069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_86
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 575
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecaaa6dd12a4f7b0800000000000000
+      internalID: -5191346221412078361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_87
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 567
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5b305e46dd3e230800000000000000
+      internalID: 3667017947018409398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_88
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 544
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624c07f5186a39ff0800000000000000
+      internalID: -30497697879243738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_89
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 537
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c067570d9604180800000000000000
+      internalID: -9133183700262581202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_90
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 531
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0d646a7920eede0800000000000000
+      internalID: -1302100391910518603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_91
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 507
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f1c48d4ee0abe10800000000000000
+      internalID: 2214098542850219866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_92
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 62
+        width: 327
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25dd8a691b323b60800000000000000
+      internalID: 7724301291241723182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_93
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 0
+        width: 489
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9075effe1639d85f0800000000000000
+      internalID: -752783513853470967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_94
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 520
+        width: 62
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2691c69667261f210800000000000000
+      internalID: 1364980422784325986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_95
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 508
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ac613f90fd5c890800000000000000
+      internalID: -7438293975706449282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_96
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 513
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e95da6bbed776e20800000000000000
+      internalID: 3343779699681483236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_97
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 511
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1a754e6de109150800000000000000
+      internalID: 5877231422021280185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_98
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 481
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010287fc677ac4e70800000000000000
+      internalID: 9100833075737665552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_99
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 483
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7850e68f9afbdb0800000000000000
+      internalID: -4773910195526596679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_100
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 475
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f38a3c867270280800000000000000
+      internalID: -9077243193029279892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_101
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 473
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b08df21325394f0800000000000000
+      internalID: -823223935669105780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_102
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 479
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb05610cae6759b0800000000000000
+      internalID: -5091479168682226709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_103
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 475
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeb230d0f53cb890800000000000000
+      internalID: -7441013175921492260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_104
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 489
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1de92987051056a0800000000000000
+      internalID: -6462642343166481124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_105
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 467
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e06ba49ebdfa500800000000000000
+      internalID: 409787886141312654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_106
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 459
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681413361d636fa60800000000000000
+      internalID: 7707408085231419782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_107
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 457
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdbb04ca968b2de0800000000000000
+      internalID: -1356842863449883213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_108
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 436
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63469e5dcc7f89780800000000000000
+      internalID: -8675912222995028938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_109
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 418
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80391d153fb2cf30800000000000000
+      internalID: 4594444804713689226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_110
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 432
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a160dba2a2cf5390800000000000000
+      internalID: -7827323623423581785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_111
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 454
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3864dcca87bd410800000000000000
+      internalID: 1502927584231850950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_112
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 416
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ed82eafe67a1ce0800000000000000
+      internalID: -1433702759572906412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_113
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 422
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4e1f842b1007f30800000000000000
+      internalID: 4571155487020672246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_114
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 378
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765874e7e596a9a10800000000000000
+      internalID: 1916960445966026087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_115
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 390
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cf57cf102d31b20800000000000000
+      internalID: 3104055474160794765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_116
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 372
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61af8b65b747a7d0800000000000000
+      internalID: -2907276189925138065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_117
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 378
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ebcf7f494848f0800000000000000
+      internalID: -556113948184944410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_118
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 325
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a148bb44d8e25fc10800000000000000
+      internalID: 2086625186634499098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_119
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 361
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3daa1abeb50c1820800000000000000
+      internalID: 2890191377589251387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_120
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 350
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf80196f1405d420800000000000000
+      internalID: 2654032088357965746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_121
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 306
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30528658afcbc5e50800000000000000
+      internalID: 6799517321588647171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_122
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 346
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e4ff9933f85f7a0800000000000000
+      internalID: -6344007048291725781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_123
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 304
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd4b8ffdec911720800000000000000
+      internalID: 2815203788091772368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_124
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 307
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87db24fcf9c965d10800000000000000
+      internalID: 2114049285288017272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_125
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 267
+        width: 14
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439b1200a54021b30800000000000000
+      internalID: 4256469382414317876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_126
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 309
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e408a79f963858d30800000000000000
+      internalID: 4433093899396481102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_127
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 297
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70367d80f8eac83a0800000000000000
+      internalID: -6661757819435916537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_128
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 292
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d0dd9091fde4960800000000000000
+      internalID: 7588247720798522633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_129
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 263
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34c82e62a9d5eb40800000000000000
+      internalID: 5469016614167430205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_130
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 257
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1599bf2ca760320800000000000000
+      internalID: 2523839619051114965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_131
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 71
+        width: 76
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ddb7ef3a09561f0800000000000000
+      internalID: -1052275903897543294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_132
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 216
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605f7ffa2f111f5a0800000000000000
+      internalID: -6489385854032153338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_133
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 247
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8967fd132a0e5d910800000000000000
+      internalID: 1861641008213620376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_134
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 209
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1e3130b1f7d5e0800000000000000
+      internalID: -1884772179988571645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_135
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 195
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf9834688d7e0c70800000000000000
+      internalID: 8939220335127469997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_136
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 211
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35e536eaaf0ffc90800000000000000
+      internalID: -7133966058050427587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_137
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 211
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc66faafdd55874c0800000000000000
+      internalID: -4289584233188464945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_138
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 143
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72dfa903cb0942100800000000000000
+      internalID: 82349831143226663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_139
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 193
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166e96388550ca2d0800000000000000
+      internalID: -3266229752030435743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_140
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 184
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4385d900f22a8d420800000000000000
+      internalID: 2655050303092381748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_141
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 162
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb070170ac9300860800000000000000
+      internalID: 7494053319809200319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_142
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 160
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48fb95bd6bfc4ef0800000000000000
+      internalID: -122446641228941238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_143
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 166
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a2351cc542a3ce0800000000000000
+      internalID: -1424786351310296560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_144
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e33b59f1363cf00800000000000000
+      internalID: 1135860518334185097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_145
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 142
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4f232e5862c3ae0800000000000000
+      internalID: -1568336213764279064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_146
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 144
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64384d292765cbbb0800000000000000
+      internalID: -4918961642905763002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_147
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 148
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c71a1fbf556cf90800000000000000
+      internalID: -6933760035711255530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_148
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 132
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8af9c49c13575b0800000000000000
+      internalID: -5371332239925729113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_149
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 129
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc7709e4ef2cad70800000000000000
+      internalID: 9055665610943855796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_150
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 113
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d0a1348b4bac930800000000000000
+      internalID: 4164339508950207786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_151
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 94
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a260b16454f475460800000000000000
+      internalID: 7230334885714134570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_152
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46613e17dfcd471b0800000000000000
+      internalID: -5659655850602326428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_153
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 99
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c6702d5ab288370800000000000000
+      internalID: 8324951902387661926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_154
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 88
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20613951575432b90800000000000000
+      internalID: -7267889004470397438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_155
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 90
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5eeaf6e5ad3db10800000000000000
+      internalID: 2005186358245516791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_156
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 76
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0340942762c7c49a0800000000000000
+      internalID: -6247482078501731280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_157
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 61
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f09d7580cabeeac0800000000000000
+      internalID: -3823913697554886407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_158
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 71
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b53e0437b5160e0800000000000000
+      internalID: -2278439385904751856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_159
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 63
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83040f0bd67c21fa0800000000000000
+      internalID: -5831379293557473224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_160
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 49
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e03740bdcfde9a0800000000000000
+      internalID: -6202023094216618488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_161
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b890ab478b5ab80800000000000000
+      internalID: -8384092319803405563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_162
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 49
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce401daf76d495060800000000000000
+      internalID: 6942665409553302764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_163
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fd4fa5ba681fca0800000000000000
+      internalID: -5984854359275151493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_164
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 66
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77931526fdf89c730800000000000000
+      internalID: 4019902331994847607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_165
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 45
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7515b3a3f2b71000800000000000000
+      internalID: 6670683957695871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_166
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 55
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b555e60a449118b50800000000000000
+      internalID: 6593579111987172699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_167
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 34
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e853920539c22f660800000000000000
+      internalID: 7418040547449320846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_168
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93abe6b604bc41ab0800000000000000
+      internalID: -5038178605579978183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_169
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 20
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620467bbbc77b5780800000000000000
+      internalID: -8693222938801455066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_170
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 7
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed16cb070d1ce180800000000000000
+      internalID: -9084854432213623321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_171
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aa504929d31a670800000000000000
+      internalID: 8548181267483830784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_172
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 9
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe43189593f4b000800000000000000
+      internalID: 50933319634996923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_173
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 19
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2307def2d8851b70800000000000000
+      internalID: 8869145480976073514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recycled-Materials-v1_174
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 18
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85146792a7f010f40800000000000000
+      internalID: 5692848421329060184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Recycled-Materials-v1_0: -2407910653360131142
+      Recycled-Materials-v1_1: 8192412821831288267
+      Recycled-Materials-v1_10: 2439687887930205997
+      Recycled-Materials-v1_100: -9077243193029279892
+      Recycled-Materials-v1_101: -823223935669105780
+      Recycled-Materials-v1_102: -5091479168682226709
+      Recycled-Materials-v1_103: -7441013175921492260
+      Recycled-Materials-v1_104: -6462642343166481124
+      Recycled-Materials-v1_105: 409787886141312654
+      Recycled-Materials-v1_106: 7707408085231419782
+      Recycled-Materials-v1_107: -1356842863449883213
+      Recycled-Materials-v1_108: -8675912222995028938
+      Recycled-Materials-v1_109: 4594444804713689226
+      Recycled-Materials-v1_11: 6982400185675305966
+      Recycled-Materials-v1_110: -7827323623423581785
+      Recycled-Materials-v1_111: 1502927584231850950
+      Recycled-Materials-v1_112: -1433702759572906412
+      Recycled-Materials-v1_113: 4571155487020672246
+      Recycled-Materials-v1_114: 1916960445966026087
+      Recycled-Materials-v1_115: 3104055474160794765
+      Recycled-Materials-v1_116: -2907276189925138065
+      Recycled-Materials-v1_117: -556113948184944410
+      Recycled-Materials-v1_118: 2086625186634499098
+      Recycled-Materials-v1_119: 2890191377589251387
+      Recycled-Materials-v1_12: -5721814479220131699
+      Recycled-Materials-v1_120: 2654032088357965746
+      Recycled-Materials-v1_121: 6799517321588647171
+      Recycled-Materials-v1_122: -6344007048291725781
+      Recycled-Materials-v1_123: 2815203788091772368
+      Recycled-Materials-v1_124: 2114049285288017272
+      Recycled-Materials-v1_125: 4256469382414317876
+      Recycled-Materials-v1_126: 4433093899396481102
+      Recycled-Materials-v1_127: -6661757819435916537
+      Recycled-Materials-v1_128: 7588247720798522633
+      Recycled-Materials-v1_129: 5469016614167430205
+      Recycled-Materials-v1_13: -4092479373469449479
+      Recycled-Materials-v1_130: 2523839619051114965
+      Recycled-Materials-v1_131: -1052275903897543294
+      Recycled-Materials-v1_132: -6489385854032153338
+      Recycled-Materials-v1_133: 1861641008213620376
+      Recycled-Materials-v1_134: -1884772179988571645
+      Recycled-Materials-v1_135: 8939220335127469997
+      Recycled-Materials-v1_136: -7133966058050427587
+      Recycled-Materials-v1_137: -4289584233188464945
+      Recycled-Materials-v1_138: 82349831143226663
+      Recycled-Materials-v1_139: -3266229752030435743
+      Recycled-Materials-v1_14: -4138593393167159855
+      Recycled-Materials-v1_140: 2655050303092381748
+      Recycled-Materials-v1_141: 7494053319809200319
+      Recycled-Materials-v1_142: -122446641228941238
+      Recycled-Materials-v1_143: -1424786351310296560
+      Recycled-Materials-v1_144: 1135860518334185097
+      Recycled-Materials-v1_145: -1568336213764279064
+      Recycled-Materials-v1_146: -4918961642905763002
+      Recycled-Materials-v1_147: -6933760035711255530
+      Recycled-Materials-v1_148: -5371332239925729113
+      Recycled-Materials-v1_149: 9055665610943855796
+      Recycled-Materials-v1_15: -1191004580223639284
+      Recycled-Materials-v1_150: 4164339508950207786
+      Recycled-Materials-v1_151: 7230334885714134570
+      Recycled-Materials-v1_152: -5659655850602326428
+      Recycled-Materials-v1_153: 8324951902387661926
+      Recycled-Materials-v1_154: -7267889004470397438
+      Recycled-Materials-v1_155: 2005186358245516791
+      Recycled-Materials-v1_156: -6247482078501731280
+      Recycled-Materials-v1_157: -3823913697554886407
+      Recycled-Materials-v1_158: -2278439385904751856
+      Recycled-Materials-v1_159: -5831379293557473224
+      Recycled-Materials-v1_16: -3369427157132380378
+      Recycled-Materials-v1_160: -6202023094216618488
+      Recycled-Materials-v1_161: -8384092319803405563
+      Recycled-Materials-v1_162: 6942665409553302764
+      Recycled-Materials-v1_163: -5984854359275151493
+      Recycled-Materials-v1_164: 4019902331994847607
+      Recycled-Materials-v1_165: 6670683957695871
+      Recycled-Materials-v1_166: 6593579111987172699
+      Recycled-Materials-v1_167: 7418040547449320846
+      Recycled-Materials-v1_168: -5038178605579978183
+      Recycled-Materials-v1_169: -8693222938801455066
+      Recycled-Materials-v1_17: -3299679933215268185
+      Recycled-Materials-v1_170: -9084854432213623321
+      Recycled-Materials-v1_171: 8548181267483830784
+      Recycled-Materials-v1_172: 50933319634996923
+      Recycled-Materials-v1_173: 8869145480976073514
+      Recycled-Materials-v1_174: 5692848421329060184
+      Recycled-Materials-v1_18: 4426968749453894979
+      Recycled-Materials-v1_19: -9007144307601410344
+      Recycled-Materials-v1_2: 2601656045746609963
+      Recycled-Materials-v1_20: -3439437332561354522
+      Recycled-Materials-v1_21: -4804932561736901562
+      Recycled-Materials-v1_22: 8902049964470803524
+      Recycled-Materials-v1_23: 694143104864151694
+      Recycled-Materials-v1_24: -4776374837477994839
+      Recycled-Materials-v1_25: 2708126193841449077
+      Recycled-Materials-v1_26: -8117869839308402494
+      Recycled-Materials-v1_27: -4138439506550825866
+      Recycled-Materials-v1_28: -7891805651846092833
+      Recycled-Materials-v1_29: -6351500644818594689
+      Recycled-Materials-v1_3: 1384836283887530891
+      Recycled-Materials-v1_30: 1464173245971834393
+      Recycled-Materials-v1_31: -4116670520070158311
+      Recycled-Materials-v1_32: -19505859243801505
+      Recycled-Materials-v1_33: -993173068581245980
+      Recycled-Materials-v1_34: 8413940202396924955
+      Recycled-Materials-v1_35: 6152030485909962507
+      Recycled-Materials-v1_36: 223630102140815849
+      Recycled-Materials-v1_37: -5848262006522383432
+      Recycled-Materials-v1_38: -6161493702381234870
+      Recycled-Materials-v1_39: -5247928186958347194
+      Recycled-Materials-v1_4: 1055053141746596602
+      Recycled-Materials-v1_40: 9148277699159079467
+      Recycled-Materials-v1_41: -872699969164133622
+      Recycled-Materials-v1_42: -7170937601162805894
+      Recycled-Materials-v1_43: -8172444425394306770
+      Recycled-Materials-v1_44: -5011417962124907732
+      Recycled-Materials-v1_45: -8873626335227418201
+      Recycled-Materials-v1_46: 7792326495563336696
+      Recycled-Materials-v1_47: 6998478127415623714
+      Recycled-Materials-v1_48: -1855038407582965327
+      Recycled-Materials-v1_49: -5048344733606757397
+      Recycled-Materials-v1_5: -8575926205440062094
+      Recycled-Materials-v1_50: 9163561562746860643
+      Recycled-Materials-v1_51: 4528719739799755634
+      Recycled-Materials-v1_52: -3350054620721942747
+      Recycled-Materials-v1_53: -5420805867680561723
+      Recycled-Materials-v1_54: -458967565567237939
+      Recycled-Materials-v1_55: -8731609076004147791
+      Recycled-Materials-v1_56: 4426874452107744592
+      Recycled-Materials-v1_57: 5769093073243305703
+      Recycled-Materials-v1_58: -2289798051377615883
+      Recycled-Materials-v1_59: 485414072180741166
+      Recycled-Materials-v1_6: -1235802176908862586
+      Recycled-Materials-v1_60: 9177724052788180957
+      Recycled-Materials-v1_61: 2144454741285226590
+      Recycled-Materials-v1_62: 6375366015572149015
+      Recycled-Materials-v1_63: 4044045480424927255
+      Recycled-Materials-v1_64: 2395667443395027717
+      Recycled-Materials-v1_65: -8516387560704155175
+      Recycled-Materials-v1_66: -671408538041756833
+      Recycled-Materials-v1_67: -3855161584028940930
+      Recycled-Materials-v1_68: 2512114390384513515
+      Recycled-Materials-v1_69: -282617992710950340
+      Recycled-Materials-v1_7: 8468889263533024078
+      Recycled-Materials-v1_70: 4794824747691896387
+      Recycled-Materials-v1_71: 21748750738306033
+      Recycled-Materials-v1_72: 7461269751527007297
+      Recycled-Materials-v1_73: 905469155103205140
+      Recycled-Materials-v1_74: -4896921452982747208
+      Recycled-Materials-v1_75: -4930774588475394236
+      Recycled-Materials-v1_76: 4698864367755032737
+      Recycled-Materials-v1_77: -4539594618236587537
+      Recycled-Materials-v1_78: -4526214289499648403
+      Recycled-Materials-v1_79: 6223628397790859140
+      Recycled-Materials-v1_8: 178296282618587298
+      Recycled-Materials-v1_80: 7422909341157196819
+      Recycled-Materials-v1_81: -4657211849873370855
+      Recycled-Materials-v1_82: -3432207715268607354
+      Recycled-Materials-v1_83: 4552278340371486705
+      Recycled-Materials-v1_84: 7051180396684994259
+      Recycled-Materials-v1_85: 3901886122667671069
+      Recycled-Materials-v1_86: -5191346221412078361
+      Recycled-Materials-v1_87: 3667017947018409398
+      Recycled-Materials-v1_88: -30497697879243738
+      Recycled-Materials-v1_89: -9133183700262581202
+      Recycled-Materials-v1_9: -1854311032740612890
+      Recycled-Materials-v1_90: -1302100391910518603
+      Recycled-Materials-v1_91: 2214098542850219866
+      Recycled-Materials-v1_92: 7724301291241723182
+      Recycled-Materials-v1_93: -752783513853470967
+      Recycled-Materials-v1_94: 1364980422784325986
+      Recycled-Materials-v1_95: -7438293975706449282
+      Recycled-Materials-v1_96: 3343779699681483236
+      Recycled-Materials-v1_97: 5877231422021280185
+      Recycled-Materials-v1_98: 9100833075737665552
+      Recycled-Materials-v1_99: -4773910195526596679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

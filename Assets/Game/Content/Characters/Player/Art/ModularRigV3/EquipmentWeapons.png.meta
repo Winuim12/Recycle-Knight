@@ -1,0 +1,511 @@
+fileFormatVersion: 2
+guid: 3fc985cd54f0aa94e884073b58b13131
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3796521119329042912
+    second: EquipmentWeapons_0
+  - first:
+      213: 5146688573145062949
+    second: EquipmentWeapons_1
+  - first:
+      213: -1962594650151225713
+    second: EquipmentWeapons_2
+  - first:
+      213: 4721323862357556828
+    second: EquipmentWeapons_3
+  - first:
+      213: -6620026230084808407
+    second: EquipmentWeapons_4
+  - first:
+      213: 3440176794100311725
+    second: EquipmentWeapons_5
+  - first:
+      213: 7217979032169333092
+    second: EquipmentWeapons_6
+  - first:
+      213: -267479910428743229
+    second: EquipmentWeapons_7
+  - first:
+      213: 4142344798892559271
+    second: EquipmentWeapons_8
+  - first:
+      213: 270659841634829045
+    second: EquipmentWeapons_9
+  - first:
+      213: -3552730499462319233
+    second: EquipmentWeapons_10
+  - first:
+      213: -6978386138892626021
+    second: EquipmentWeapons_11
+  - first:
+      213: 8297576495621418486
+    second: EquipmentWeapons_12
+  - first:
+      213: -4540169182984846764
+    second: EquipmentWeapons_13
+  - first:
+      213: -1699717083167443022
+    second: EquipmentWeapons_14
+  - first:
+      213: 8639090730345196798
+    second: EquipmentWeapons_15
+  - first:
+      213: 2407457510177126579
+    second: EquipmentWeapons_16
+  - first:
+      213: 3855441350065990962
+    second: EquipmentWeapons_17
+  - first:
+      213: 8059263021261659349
+    second: EquipmentWeapons_18
+  - first:
+      213: -5297153662530820677
+    second: EquipmentWeapons_19
+  - first:
+      213: -8316594924925763339
+    second: EquipmentWeapons_20
+  - first:
+      213: 2990836363387410605
+    second: EquipmentWeapons_21
+  - first:
+      213: -8999939424154676697
+    second: EquipmentWeapons_22
+  - first:
+      213: 4955083693072234039
+    second: EquipmentWeapons_23
+  - first:
+      213: 5641606870202635663
+    second: EquipmentWeapons_24
+  - first:
+      213: -5032680262870841516
+    second: EquipmentWeapons_25
+  - first:
+      213: -3550327263393799902
+    second: EquipmentWeapons_26
+  - first:
+      213: 4029633130445795643
+    second: EquipmentWeapons_27
+  - first:
+      213: -2675134843522953374
+    second: EquipmentWeapons_28
+  - first:
+      213: -6129944877985431593
+    second: EquipmentWeapons_29
+  - first:
+      213: -1177611965612728678
+    second: EquipmentWeapons_30
+  - first:
+      213: 6428626091104374267
+    second: EquipmentWeapons_31
+  - first:
+      213: -7665656159990889637
+    second: EquipmentWeapons_32
+  - first:
+      213: -3299412016259948277
+    second: EquipmentWeapons_33
+  - first:
+      213: 5942561273798918079
+    second: EquipmentWeapons_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Weapon_0_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1152
+        width: 77
+        height: 357
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6e26ea01bb15174dbe554d2943cc3cc
+      internalID: 1470492685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_0_1
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1152
+        width: 76
+        height: 357
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c91b29d651e77c94ba15999e10be5b05
+      internalID: -1205639113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_0_2
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1152
+        width: 69
+        height: 357
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875828f3da574b54bbbb1b030fd91abb
+      internalID: 527801714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_1_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 788
+        width: 219
+        height: 364
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b935c3fd7c2efd488b4c9a2648bfda9
+      internalID: 1694740142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_1_1
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 787
+        width: 223
+        height: 365
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a0724212e75e244187330518afa7927
+      internalID: -633323621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_1_2
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 787
+        width: 148
+        height: 365
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff801c8160d5fe40ae8766bd6a97d9b
+      internalID: -234403215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_2_0
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 384
+        width: 149
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7c9bdeef5f2f54cbb2f6ca47056983
+      internalID: 1635903218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_2_1
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 388
+        width: 150
+        height: 372
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6af3ce3ccc85583449960e4625bbe313
+      internalID: -1438537596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_2_2
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 384
+        width: 92
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0.83}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84e8ebf7042edc44bf943b9fe26c304
+      internalID: 1049932355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_3_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 41
+        width: 191
+        height: 319
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3623b138f81d2f4ea26026872a87118
+      internalID: 633698917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_3_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 41
+        width: 189
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cd9a0871a1ff348b874c87cc1a06a1
+      internalID: 1766319233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapon_3_2
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 53
+        width: 284
+        height: 331
+      alignment: 9
+      pivot: {x: 0.25, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e3e3e87fe289f488c8816db8d9e97a
+      internalID: 196556975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 169e6fbad2f1de64e88edb49dddd1f55
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Weapon_0_0: 1470492685
+      Weapon_0_1: -1205639113
+      Weapon_0_2: 527801714
+      Weapon_1_0: 1694740142
+      Weapon_1_1: -633323621
+      Weapon_1_2: -234403215
+      Weapon_2_0: 1635903218
+      Weapon_2_1: -1438537596
+      Weapon_2_2: 1049932355
+      Weapon_3_0: 633698917
+      Weapon_3_1: 1766319233
+      Weapon_3_2: 196556975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

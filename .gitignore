@@ -1,0 +1,39 @@
+# Unity regenerates these directories.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local exports, snapshots and retired-file review (not deletion permission).
+/[Bb]uild/
+/[Bb]uilds/
+/Backups/
+/ReviewForDeletion/
+/tmp/
+
+# IDE-generated state/project files.
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+
+# Machine-local files.
+.DS_Store
+Thumbs.db
+sysinfo.txt
+debug.log
+crashlytics-build.properties
+
+# Retain Assets/Packages/ProjectSettings and all production .meta files.
+# docs/art and docs/reports require explicit archive review, not blanket ignoring.

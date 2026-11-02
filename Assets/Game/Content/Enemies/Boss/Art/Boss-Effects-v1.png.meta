@@ -1,0 +1,3562 @@
+fileFormatVersion: 2
+guid: 8016668278c2bba44a2645e6a19d9752
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6629555213588007653
+    second: Boss-Effects-v1_0
+  - first:
+      213: 5807040202975282431
+    second: Boss-Effects-v1_1
+  - first:
+      213: 3136049079557831813
+    second: Boss-Effects-v1_2
+  - first:
+      213: 1808372603196872211
+    second: Boss-Effects-v1_3
+  - first:
+      213: 4572660267312151285
+    second: Boss-Effects-v1_4
+  - first:
+      213: 2952783603703759816
+    second: Boss-Effects-v1_5
+  - first:
+      213: 2421771713578701036
+    second: Boss-Effects-v1_6
+  - first:
+      213: -7809427354562279755
+    second: Boss-Effects-v1_7
+  - first:
+      213: -8503692902773842992
+    second: Boss-Effects-v1_8
+  - first:
+      213: 6136462543529351481
+    second: Boss-Effects-v1_9
+  - first:
+      213: -345373958965552992
+    second: Boss-Effects-v1_10
+  - first:
+      213: 1542878977368077580
+    second: Boss-Effects-v1_11
+  - first:
+      213: -2003116840847691851
+    second: Boss-Effects-v1_12
+  - first:
+      213: -3805683992142018731
+    second: Boss-Effects-v1_13
+  - first:
+      213: -7929144194164867931
+    second: Boss-Effects-v1_14
+  - first:
+      213: 3558165108457669417
+    second: Boss-Effects-v1_15
+  - first:
+      213: -9050761971076049660
+    second: Boss-Effects-v1_16
+  - first:
+      213: -938162051710418401
+    second: Boss-Effects-v1_17
+  - first:
+      213: -4174856423722890601
+    second: Boss-Effects-v1_18
+  - first:
+      213: -3508610027555347649
+    second: Boss-Effects-v1_19
+  - first:
+      213: -3794918171786018855
+    second: Boss-Effects-v1_20
+  - first:
+      213: 8217151196392693830
+    second: Boss-Effects-v1_21
+  - first:
+      213: -8845704361444023017
+    second: Boss-Effects-v1_22
+  - first:
+      213: 7642747394424409007
+    second: Boss-Effects-v1_23
+  - first:
+      213: -8118544130725640305
+    second: Boss-Effects-v1_24
+  - first:
+      213: 4275124884810239100
+    second: Boss-Effects-v1_25
+  - first:
+      213: -2754053321016645640
+    second: Boss-Effects-v1_26
+  - first:
+      213: -2877683171931971593
+    second: Boss-Effects-v1_27
+  - first:
+      213: 6386821449194675755
+    second: Boss-Effects-v1_28
+  - first:
+      213: 3205414661042634972
+    second: Boss-Effects-v1_29
+  - first:
+      213: 5632376040244552562
+    second: Boss-Effects-v1_30
+  - first:
+      213: 5241389486363925944
+    second: Boss-Effects-v1_31
+  - first:
+      213: 9196135467115048766
+    second: Boss-Effects-v1_32
+  - first:
+      213: -1141675227100689635
+    second: Boss-Effects-v1_33
+  - first:
+      213: 5156699319021273413
+    second: Boss-Effects-v1_34
+  - first:
+      213: 5197667746436390270
+    second: Boss-Effects-v1_35
+  - first:
+      213: -8494015718756660362
+    second: Boss-Effects-v1_36
+  - first:
+      213: -7480972394748272794
+    second: Boss-Effects-v1_37
+  - first:
+      213: -2820700459391477620
+    second: Boss-Effects-v1_38
+  - first:
+      213: 3976618744469417456
+    second: Boss-Effects-v1_39
+  - first:
+      213: 6851343641044315178
+    second: Boss-Effects-v1_40
+  - first:
+      213: 8162283360348238580
+    second: Boss-Effects-v1_41
+  - first:
+      213: 1870779760837405231
+    second: Boss-Effects-v1_42
+  - first:
+      213: -3469614509734614938
+    second: Boss-Effects-v1_43
+  - first:
+      213: -354044314208523302
+    second: Boss-Effects-v1_44
+  - first:
+      213: -8447651395760469713
+    second: Boss-Effects-v1_45
+  - first:
+      213: 8940840051466818952
+    second: Boss-Effects-v1_46
+  - first:
+      213: -4574999507125412842
+    second: Boss-Effects-v1_47
+  - first:
+      213: -8184135106404996338
+    second: Boss-Effects-v1_48
+  - first:
+      213: -3210706846901972872
+    second: Boss-Effects-v1_49
+  - first:
+      213: -6495970010362817515
+    second: Boss-Effects-v1_50
+  - first:
+      213: 5749944278046222995
+    second: Boss-Effects-v1_51
+  - first:
+      213: 3772372159202149672
+    second: Boss-Effects-v1_52
+  - first:
+      213: -5011064373199911282
+    second: Boss-Effects-v1_53
+  - first:
+      213: 5117262778131387507
+    second: Boss-Effects-v1_54
+  - first:
+      213: 462315146485933641
+    second: Boss-Effects-v1_55
+  - first:
+      213: 687783548028922722
+    second: Boss-Effects-v1_56
+  - first:
+      213: 2387561038887220402
+    second: Boss-Effects-v1_57
+  - first:
+      213: -5615531189784129519
+    second: Boss-Effects-v1_58
+  - first:
+      213: 7167687415304021179
+    second: Boss-Effects-v1_59
+  - first:
+      213: 3710983005422469218
+    second: Boss-Effects-v1_60
+  - first:
+      213: 1810286407279002976
+    second: Boss-Effects-v1_61
+  - first:
+      213: -1725689087429821468
+    second: Boss-Effects-v1_62
+  - first:
+      213: -108285756696936998
+    second: Boss-Effects-v1_63
+  - first:
+      213: -1060554416213354462
+    second: Boss-Effects-v1_64
+  - first:
+      213: -5835177256883552064
+    second: Boss-Effects-v1_65
+  - first:
+      213: 2412842310988323755
+    second: Boss-Effects-v1_66
+  - first:
+      213: -6217716609907912425
+    second: Boss-Effects-v1_67
+  - first:
+      213: 9061468933568332261
+    second: Boss-Effects-v1_68
+  - first:
+      213: 5362622468973005359
+    second: Boss-Effects-v1_69
+  - first:
+      213: -7464713226746944713
+    second: Boss-Effects-v1_70
+  - first:
+      213: 5294722270149981586
+    second: Boss-Effects-v1_71
+  - first:
+      213: 9220843135912660907
+    second: Boss-Effects-v1_72
+  - first:
+      213: 561712870627618415
+    second: Boss-Effects-v1_73
+  - first:
+      213: -1438419583500016916
+    second: Boss-Effects-v1_74
+  - first:
+      213: 1800893140204724239
+    second: Boss-Effects-v1_75
+  - first:
+      213: -1274772159997428116
+    second: Boss-Effects-v1_76
+  - first:
+      213: 6941519938750830967
+    second: Boss-Effects-v1_77
+  - first:
+      213: 4595938614161368597
+    second: Boss-Effects-v1_78
+  - first:
+      213: -8805290106120970736
+    second: Boss-Effects-v1_79
+  - first:
+      213: -5211283631395532410
+    second: Boss-Effects-v1_80
+  - first:
+      213: 2088869820102795051
+    second: Boss-Effects-v1_81
+  - first:
+      213: -5612947689850203305
+    second: Boss-Effects-v1_82
+  - first:
+      213: -1646866021305147020
+    second: Boss-Effects-v1_83
+  - first:
+      213: -2497096714058564465
+    second: Boss-Effects-v1_84
+  - first:
+      213: 4397100451407688281
+    second: Boss-Effects-v1_85
+  - first:
+      213: 6405561893525963177
+    second: Boss-Effects-v1_86
+  - first:
+      213: 1174368385663693198
+    second: Boss-Effects-v1_87
+  - first:
+      213: 1463551345507693863
+    second: Boss-Effects-v1_88
+  - first:
+      213: 5797500960595229777
+    second: Boss-Effects-v1_89
+  - first:
+      213: 4417444273692999118
+    second: Boss-Effects-v1_90
+  - first:
+      213: 4539380597803687478
+    second: Boss-Effects-v1_91
+  - first:
+      213: -7574410074096608934
+    second: Boss-Effects-v1_92
+  - first:
+      213: -688926716006833837
+    second: Boss-Effects-v1_93
+  - first:
+      213: 3185928601478070740
+    second: Boss-Effects-v1_94
+  - first:
+      213: 1713661953591258508
+    second: Boss-Effects-v1_95
+  - first:
+      213: -6888244346140824216
+    second: Boss-Effects-v1_96
+  - first:
+      213: -4025474039298306077
+    second: Boss-Effects-v1_97
+  - first:
+      213: -242524730658890546
+    second: Boss-Effects-v1_98
+  - first:
+      213: 2750348313929857589
+    second: Boss-Effects-v1_99
+  - first:
+      213: 6485825258305061709
+    second: Boss-Effects-v1_100
+  - first:
+      213: 559420971987408176
+    second: Boss-Effects-v1_101
+  - first:
+      213: -4456673722362886033
+    second: Boss-Effects-v1_102
+  - first:
+      213: -468742271235308034
+    second: Boss-Effects-v1_103
+  - first:
+      213: -581319696616387434
+    second: Boss-Effects-v1_104
+  - first:
+      213: 6112757704405834991
+    second: Boss-Effects-v1_105
+  - first:
+      213: -6099031578806943764
+    second: Boss-Effects-v1_106
+  - first:
+      213: 4095782121001646024
+    second: Boss-Effects-v1_107
+  - first:
+      213: 1656421306273825714
+    second: Boss-Effects-v1_108
+  - first:
+      213: 4399360755120378728
+    second: Boss-Effects-v1_109
+  - first:
+      213: 1189673073279949216
+    second: Boss-Effects-v1_110
+  - first:
+      213: 7949604002831306313
+    second: Boss-Effects-v1_111
+  - first:
+      213: 4322262823999923116
+    second: Boss-Effects-v1_112
+  - first:
+      213: 2865255132496970789
+    second: Boss-Effects-v1_113
+  - first:
+      213: 7755449298023603043
+    second: Boss-Effects-v1_114
+  - first:
+      213: 3948026813755901929
+    second: Boss-Effects-v1_115
+  - first:
+      213: -4332230290946479234
+    second: Boss-Effects-v1_116
+  - first:
+      213: -7545141847129781257
+    second: Boss-Effects-v1_117
+  - first:
+      213: -6817457400600637255
+    second: Boss-Effects-v1_118
+  - first:
+      213: 8405252280451488993
+    second: Boss-Effects-v1_119
+  - first:
+      213: 9208481238058932148
+    second: Boss-Effects-v1_120
+  - first:
+      213: -8197300407776772696
+    second: Boss-Effects-v1_121
+  - first:
+      213: -9092351839066825392
+    second: Boss-Effects-v1_122
+  - first:
+      213: 3165161849289401422
+    second: Boss-Effects-v1_123
+  - first:
+      213: -8987368993228738219
+    second: Boss-Effects-v1_124
+  - first:
+      213: 8813043303677225362
+    second: Boss-Effects-v1_125
+  - first:
+      213: -7587392677353152877
+    second: Boss-Effects-v1_126
+  - first:
+      213: -6495361724377575129
+    second: Boss-Effects-v1_127
+  - first:
+      213: -5655221278986140872
+    second: Boss-Effects-v1_128
+  - first:
+      213: 4293428038118950343
+    second: Boss-Effects-v1_129
+  - first:
+      213: 8208740417422840691
+    second: Boss-Effects-v1_130
+  - first:
+      213: -4597013276774636125
+    second: Boss-Effects-v1_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss-Effects-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 895
+        width: 85
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b157f3b78a61ff3a0800000000000000
+      internalID: -6629555213588007653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 943
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff401ce2c40c69050800000000000000
+      internalID: 5807040202975282431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1008
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c3c39b50c758b20800000000000000
+      internalID: 3136049079557831813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_3
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 981
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316191b2d41a81910800000000000000
+      internalID: 1808372603196872211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_4
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 923
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fafeaf394a557f30800000000000000
+      internalID: 4572660267312151285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 989
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c34c550b056af820800000000000000
+      internalID: 2952783603703759816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 997
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce092fada8cdb9120800000000000000
+      internalID: 2421771713578701036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_7
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 867
+        width: 77
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6c81872375f9390800000000000000
+      internalID: -7809427354562279755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_8
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1003
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db97230c50dcf980800000000000000
+      internalID: -8503692902773842992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_9
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 977
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9399e84cb28192550800000000000000
+      internalID: 6136462543529351481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_10
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 991
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a81035d63cf43bf0800000000000000
+      internalID: -345373958965552992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 991
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0531716148696510800000000000000
+      internalID: 1542878977368077580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_12
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 635
+        width: 821
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfaba1a8df7334e0800000000000000
+      internalID: -2003116840847691851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_13
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 926
+        width: 155
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5570cf0929e7f2bc0800000000000000
+      internalID: -3805683992142018731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_14
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1010
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acb3f5ad5506f190800000000000000
+      internalID: -7929144194164867931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_15
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 983
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9230fcd6054216130800000000000000
+      internalID: 3558165108457669417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_16
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 950
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405d567b0fb356280800000000000000
+      internalID: -9050761971076049660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_17
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 951
+        width: 59
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f128c06a59afaf2f0800000000000000
+      internalID: -938162051710418401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_18
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 957
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a4db3b33eef06c0800000000000000
+      internalID: -4174856423722890601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_19
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 883
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33a034f4c9ee4fc0800000000000000
+      internalID: -3508610027555347649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_20
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 981
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dff403770eb55bc0800000000000000
+      internalID: -3794918171786018855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_21
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 939
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640a9ae0a7f290270800000000000000
+      internalID: 8217151196392693830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_22
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 957
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7156104ffbebd3580800000000000000
+      internalID: -8845704361444023017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_23
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 959
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab85b0234e701a60800000000000000
+      internalID: 7642747394424409007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_24
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 931
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8704c28023255f80800000000000000
+      internalID: -8118544130725640305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_25
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 924
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c0c81ae6b445b30800000000000000
+      internalID: 4275124884810239100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_26
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 963
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7615c9813a7c9d0800000000000000
+      internalID: -2754053321016645640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_27
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 965
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff10e8d66a6018d0800000000000000
+      internalID: -2877683171931971593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_28
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 949
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e181be44c82a850800000000000000
+      internalID: 6386821449194675755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_29
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 951
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd08645b6abeb7c20800000000000000
+      internalID: 3205414661042634972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_30
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 961
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273a230ca283a2e40800000000000000
+      internalID: 5632376040244552562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_31
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 901
+        width: 67
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd5030c7f72db840800000000000000
+      internalID: 5241389486363925944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_32
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 949
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f63cfeb7c3f9f70800000000000000
+      internalID: 9196135467115048766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_33
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 949
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bccc70e64f720f0800000000000000
+      internalID: -1141675227100689635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_34
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 950
+        width: 109
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54103c395b6409740800000000000000
+      internalID: 5156699319021273413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 933
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d98d6e643d12840800000000000000
+      internalID: 5197667746436390270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_36
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 929
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bcceef4b13f1a80800000000000000
+      internalID: -8494015718756660362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_37
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 951
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f968c2e3f3e2890800000000000000
+      internalID: -7480972394748272794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_38
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 973
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88903c70ebdad8d0800000000000000
+      internalID: -2820700459391477620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_39
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 944
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd6247dda9cf2730800000000000000
+      internalID: 3976618744469417456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_40
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 962
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ce396ddbcd41f50800000000000000
+      internalID: 6851343641044315178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_41
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 951
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f273a97871464170800000000000000
+      internalID: 8162283360348238580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_42
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 877
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a24b9d74856f910800000000000000
+      internalID: 1870779760837405231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_43
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 991
+        width: 55
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6682ab77cf379dfc0800000000000000
+      internalID: -3469614509734614938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_44
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 647
+        width: 272
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbaad0729e261bf0800000000000000
+      internalID: -354044314208523302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_45
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 993
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f294d5920d9e3ca80800000000000000
+      internalID: -8447651395760469713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_46
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 959
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885d34df7ae341c70800000000000000
+      internalID: 8940840051466818952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_47
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 999
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cd33a00365280c0800000000000000
+      internalID: -4574999507125412842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_48
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 947
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b2dec6b7c1c6e80800000000000000
+      internalID: -8184135106404996338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_49
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 963
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8705e7042274173d0800000000000000
+      internalID: -3210706846901972872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_50
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 933
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514dbb451bda9d5a0800000000000000
+      internalID: -6495970010362817515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_51
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 991
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a2c3b3bd7ebcf40800000000000000
+      internalID: 5749944278046222995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_52
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 945
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82541dded782a5430800000000000000
+      internalID: 3772372159202149672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_53
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 929
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86cdc8908f157ab0800000000000000
+      internalID: -5011064373199911282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_54
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 934
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37499d0626b240740800000000000000
+      internalID: 5117262778131387507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_55
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 949
+        width: 51
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946a3902d297a6600800000000000000
+      internalID: 462315146485933641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_56
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 915
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b2f9e2e7f7b8900800000000000000
+      internalID: 687783548028922722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_57
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 911
+        width: 67
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b47f627d12522120800000000000000
+      internalID: 2387561038887220402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_58
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 955
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1105acf9220a112b0800000000000000
+      internalID: -5615531189784129519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_59
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 971
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4eb3a6abdb87360800000000000000
+      internalID: 7167687415304021179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_60
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1009
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260c7bdb16f008330800000000000000
+      internalID: 3710983005422469218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_61
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 935
+        width: 59
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065459765ed6f1910800000000000000
+      internalID: 1810286407279002976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_62
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 940
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb3af60bee1d08e0800000000000000
+      internalID: -1725689087429821468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_63
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 959
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add38d19daa4f7ef0800000000000000
+      internalID: -108285756696936998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_64
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 967
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22891a4a0672841f0800000000000000
+      internalID: -1060554416213354462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_65
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 937
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c084027339450fa0800000000000000
+      internalID: -5835177256883552064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_66
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 909
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babdd7d4c432c7120800000000000000
+      internalID: 2412842310988323755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_67
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 943
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7119468afab36b9a0800000000000000
+      internalID: -6217716609907912425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 911
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e104904cfdc0cd70800000000000000
+      internalID: 9061468933568332261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_69
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 909
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a0aaf19bcdb6a40800000000000000
+      internalID: 5362622468973005359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_70
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 909
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a699bed2086890800000000000000
+      internalID: -7464713226746944713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_71
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 907
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295b3a02ad1aa7940800000000000000
+      internalID: 5294722270149981586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_72
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 882
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf4cad5af307ff70800000000000000
+      internalID: 9220843135912660907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_73
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 885
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e268731ea9bc700800000000000000
+      internalID: 561712870627618415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_74
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 905
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce224878205b90ce0800000000000000
+      internalID: -1438419583500016916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_75
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 909
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00275cf4ce0ef810800000000000000
+      internalID: 1800893140204724239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_76
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 903
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ebbc979791f4ee0800000000000000
+      internalID: -1274772159997428116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_77
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 887
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779d8864b9b355060800000000000000
+      internalID: 6941519938750830967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_78
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 875
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516e69ab1dd08cf30800000000000000
+      internalID: 4595938614161368597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_79
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 877
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ed5680d435dc580800000000000000
+      internalID: -8805290106120970736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_80
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 881
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6819cd6d52dcda7b0800000000000000
+      internalID: -5211283631395532410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_81
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 869
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fd249b8082dfc10800000000000000
+      internalID: 2088869820102795051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_82
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 871
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75311a390ddca12b0800000000000000
+      internalID: -5612947689850203305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_83
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 871
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471227f34182529e0800000000000000
+      internalID: -1646866021305147020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_84
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 871
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c7ebcc4c7885dd0800000000000000
+      internalID: -2497096714058564465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_85
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 647
+        width: 205
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9527ddf4093a50d30800000000000000
+      internalID: 4397100451407688281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 607
+        width: 217
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1c462aa9025e850800000000000000
+      internalID: 6405561893525963177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_87
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 861
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81feee13d13c4010800000000000000
+      internalID: 1174368385663693198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_88
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 823
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725f78bc1349f4410800000000000000
+      internalID: 1463551345507693863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_89
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 847
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cb34d386cd47050800000000000000
+      internalID: 5797500960595229777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_90
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 801
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdfd8c892aed4d30800000000000000
+      internalID: 4417444273692999118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_91
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 789
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e93606a9e1ffe30800000000000000
+      internalID: 4539380597803687478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_92
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 793
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59d4562b2a42e690800000000000000
+      internalID: -7574410074096608934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_93
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 742
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351e2284dc07076f0800000000000000
+      internalID: -688926716006833837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_94
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 695
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d18bdaee21b63c20800000000000000
+      internalID: 3185928601478070740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_95
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 687
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8da8e8a77628c710800000000000000
+      internalID: 1713661953591258508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_96
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 663
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dee2e334a0860a0800000000000000
+      internalID: -6888244346140824216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_97
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 621
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef411b60b4a228c0800000000000000
+      internalID: -4025474039298306077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_98
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 665
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc54dbda0162acf0800000000000000
+      internalID: -242524730658890546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_99
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 647
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a326438333b2620800000000000000
+      internalID: 2750348313929857589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_100
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 628
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43878485b7420a50800000000000000
+      internalID: 6485825258305061709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_101
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 665
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035963bf86673c700800000000000000
+      internalID: 559420971987408176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_102
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 647
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f680ebaacd6b622c0800000000000000
+      internalID: -4456673722362886033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_103
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 628
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef54fc74361be79f0800000000000000
+      internalID: -468742271235308034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_104
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 1313
+        height: 658
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c0e3ed0dcbee7f0800000000000000
+      internalID: -581319696616387434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_105
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 615
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec5421deb0e4d450800000000000000
+      internalID: 6112757704405834991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_106
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 635
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef7257d713eb5ba0800000000000000
+      internalID: -6099031578806943764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_107
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 641
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7f2bf732427d830800000000000000
+      internalID: 4095782121001646024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 215
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b307d6e66accf610800000000000000
+      internalID: 1656421306273825714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_109
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 583
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8639eb74c4bad0d30800000000000000
+      internalID: 4399360755120378728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_110
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 553
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9d2b36b51928010800000000000000
+      internalID: 1189673073279949216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_111
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 475
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e88c5c8baa25e60800000000000000
+      internalID: 7949604002831306313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_112
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 447
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3646a5323cbfb30800000000000000
+      internalID: 4322262823999923116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_113
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 421
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524c85bbc5e63c720800000000000000
+      internalID: 2865255132496970789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_114
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 435
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bdf32eb04e0ab60800000000000000
+      internalID: 7755449298023603043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_115
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 421
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e743a538753ac630800000000000000
+      internalID: 3948026813755901929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_116
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 425
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ba2f6e083d0e3c0800000000000000
+      internalID: -4332230290946479234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_117
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 431
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb05e547754a4790800000000000000
+      internalID: -7545141847129781257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_118
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 417
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b057d55d968361a0800000000000000
+      internalID: -6817457400600637255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_119
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 211
+        width: 255
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec5ad78a6475a470800000000000000
+      internalID: 8405252280451488993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_120
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 417
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b71a5bb5e81bcf70800000000000000
+      internalID: 9208481238058932148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_121
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 413
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adfc45d5b65d3e80800000000000000
+      internalID: -8197300407776772696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_122
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 301
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d5d8bfc2a71d180800000000000000
+      internalID: -9092351839066825392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_123
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 311
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e446383aee9eceb20800000000000000
+      internalID: 3165161849289401422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_124
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 212
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551bd3d8483764380800000000000000
+      internalID: -8987368993228738219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_125
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 208
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299e0d1f0383e4a70800000000000000
+      internalID: 8813043303677225362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_126
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 204
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e17f64f8a24b690800000000000000
+      internalID: -7587392677353152877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_127
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 222
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7215ec2fce6dbd5a0800000000000000
+      internalID: -6495361724377575129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_128
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 219
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8330dcb953e9481b0800000000000000
+      internalID: -5655221278986140872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_129
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 231
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c548c89d02559b30800000000000000
+      internalID: 4293428038118950343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_130
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 143
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37351e9faed4be170800000000000000
+      internalID: 8208740417422840691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss-Effects-v1_131
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 5
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5e712e7c02430c0800000000000000
+      internalID: -4597013276774636125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss-Effects-v1_0: -6629555213588007653
+      Boss-Effects-v1_1: 5807040202975282431
+      Boss-Effects-v1_10: -345373958965552992
+      Boss-Effects-v1_100: 6485825258305061709
+      Boss-Effects-v1_101: 559420971987408176
+      Boss-Effects-v1_102: -4456673722362886033
+      Boss-Effects-v1_103: -468742271235308034
+      Boss-Effects-v1_104: -581319696616387434
+      Boss-Effects-v1_105: 6112757704405834991
+      Boss-Effects-v1_106: -6099031578806943764
+      Boss-Effects-v1_107: 4095782121001646024
+      Boss-Effects-v1_108: 1656421306273825714
+      Boss-Effects-v1_109: 4399360755120378728
+      Boss-Effects-v1_11: 1542878977368077580
+      Boss-Effects-v1_110: 1189673073279949216
+      Boss-Effects-v1_111: 7949604002831306313
+      Boss-Effects-v1_112: 4322262823999923116
+      Boss-Effects-v1_113: 2865255132496970789
+      Boss-Effects-v1_114: 7755449298023603043
+      Boss-Effects-v1_115: 3948026813755901929
+      Boss-Effects-v1_116: -4332230290946479234
+      Boss-Effects-v1_117: -7545141847129781257
+      Boss-Effects-v1_118: -6817457400600637255
+      Boss-Effects-v1_119: 8405252280451488993
+      Boss-Effects-v1_12: -2003116840847691851
+      Boss-Effects-v1_120: 9208481238058932148
+      Boss-Effects-v1_121: -8197300407776772696
+      Boss-Effects-v1_122: -9092351839066825392
+      Boss-Effects-v1_123: 3165161849289401422
+      Boss-Effects-v1_124: -8987368993228738219
+      Boss-Effects-v1_125: 8813043303677225362
+      Boss-Effects-v1_126: -7587392677353152877
+      Boss-Effects-v1_127: -6495361724377575129
+      Boss-Effects-v1_128: -5655221278986140872
+      Boss-Effects-v1_129: 4293428038118950343
+      Boss-Effects-v1_13: -3805683992142018731
+      Boss-Effects-v1_130: 8208740417422840691
+      Boss-Effects-v1_131: -4597013276774636125
+      Boss-Effects-v1_14: -7929144194164867931
+      Boss-Effects-v1_15: 3558165108457669417
+      Boss-Effects-v1_16: -9050761971076049660
+      Boss-Effects-v1_17: -938162051710418401
+      Boss-Effects-v1_18: -4174856423722890601
+      Boss-Effects-v1_19: -3508610027555347649
+      Boss-Effects-v1_2: 3136049079557831813
+      Boss-Effects-v1_20: -3794918171786018855
+      Boss-Effects-v1_21: 8217151196392693830
+      Boss-Effects-v1_22: -8845704361444023017
+      Boss-Effects-v1_23: 7642747394424409007
+      Boss-Effects-v1_24: -8118544130725640305
+      Boss-Effects-v1_25: 4275124884810239100
+      Boss-Effects-v1_26: -2754053321016645640
+      Boss-Effects-v1_27: -2877683171931971593
+      Boss-Effects-v1_28: 6386821449194675755
+      Boss-Effects-v1_29: 3205414661042634972
+      Boss-Effects-v1_3: 1808372603196872211
+      Boss-Effects-v1_30: 5632376040244552562
+      Boss-Effects-v1_31: 5241389486363925944
+      Boss-Effects-v1_32: 9196135467115048766
+      Boss-Effects-v1_33: -1141675227100689635
+      Boss-Effects-v1_34: 5156699319021273413
+      Boss-Effects-v1_35: 5197667746436390270
+      Boss-Effects-v1_36: -8494015718756660362
+      Boss-Effects-v1_37: -7480972394748272794
+      Boss-Effects-v1_38: -2820700459391477620
+      Boss-Effects-v1_39: 3976618744469417456
+      Boss-Effects-v1_4: 4572660267312151285
+      Boss-Effects-v1_40: 6851343641044315178
+      Boss-Effects-v1_41: 8162283360348238580
+      Boss-Effects-v1_42: 1870779760837405231
+      Boss-Effects-v1_43: -3469614509734614938
+      Boss-Effects-v1_44: -354044314208523302
+      Boss-Effects-v1_45: -8447651395760469713
+      Boss-Effects-v1_46: 8940840051466818952
+      Boss-Effects-v1_47: -4574999507125412842
+      Boss-Effects-v1_48: -8184135106404996338
+      Boss-Effects-v1_49: -3210706846901972872
+      Boss-Effects-v1_5: 2952783603703759816
+      Boss-Effects-v1_50: -6495970010362817515
+      Boss-Effects-v1_51: 5749944278046222995
+      Boss-Effects-v1_52: 3772372159202149672
+      Boss-Effects-v1_53: -5011064373199911282
+      Boss-Effects-v1_54: 5117262778131387507
+      Boss-Effects-v1_55: 462315146485933641
+      Boss-Effects-v1_56: 687783548028922722
+      Boss-Effects-v1_57: 2387561038887220402
+      Boss-Effects-v1_58: -5615531189784129519
+      Boss-Effects-v1_59: 7167687415304021179
+      Boss-Effects-v1_6: 2421771713578701036
+      Boss-Effects-v1_60: 3710983005422469218
+      Boss-Effects-v1_61: 1810286407279002976
+      Boss-Effects-v1_62: -1725689087429821468
+      Boss-Effects-v1_63: -108285756696936998
+      Boss-Effects-v1_64: -1060554416213354462
+      Boss-Effects-v1_65: -5835177256883552064
+      Boss-Effects-v1_66: 2412842310988323755
+      Boss-Effects-v1_67: -6217716609907912425
+      Boss-Effects-v1_68: 9061468933568332261
+      Boss-Effects-v1_69: 5362622468973005359
+      Boss-Effects-v1_7: -7809427354562279755
+      Boss-Effects-v1_70: -7464713226746944713
+      Boss-Effects-v1_71: 5294722270149981586
+      Boss-Effects-v1_72: 9220843135912660907
+      Boss-Effects-v1_73: 561712870627618415
+      Boss-Effects-v1_74: -1438419583500016916
+      Boss-Effects-v1_75: 1800893140204724239
+      Boss-Effects-v1_76: -1274772159997428116
+      Boss-Effects-v1_77: 6941519938750830967
+      Boss-Effects-v1_78: 4595938614161368597
+      Boss-Effects-v1_79: -8805290106120970736
+      Boss-Effects-v1_8: -8503692902773842992
+      Boss-Effects-v1_80: -5211283631395532410
+      Boss-Effects-v1_81: 2088869820102795051
+      Boss-Effects-v1_82: -5612947689850203305
+      Boss-Effects-v1_83: -1646866021305147020
+      Boss-Effects-v1_84: -2497096714058564465
+      Boss-Effects-v1_85: 4397100451407688281
+      Boss-Effects-v1_86: 6405561893525963177
+      Boss-Effects-v1_87: 1174368385663693198
+      Boss-Effects-v1_88: 1463551345507693863
+      Boss-Effects-v1_89: 5797500960595229777
+      Boss-Effects-v1_9: 6136462543529351481
+      Boss-Effects-v1_90: 4417444273692999118
+      Boss-Effects-v1_91: 4539380597803687478
+      Boss-Effects-v1_92: -7574410074096608934
+      Boss-Effects-v1_93: -688926716006833837
+      Boss-Effects-v1_94: 3185928601478070740
+      Boss-Effects-v1_95: 1713661953591258508
+      Boss-Effects-v1_96: -6888244346140824216
+      Boss-Effects-v1_97: -4025474039298306077
+      Boss-Effects-v1_98: -242524730658890546
+      Boss-Effects-v1_99: 2750348313929857589
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

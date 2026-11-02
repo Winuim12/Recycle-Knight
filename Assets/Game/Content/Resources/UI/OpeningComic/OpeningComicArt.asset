@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3eebc14fda3a014fae973a56db1bc17, type: 3}
+  m_Name: OpeningComicArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.OpeningComicArt
+  illustrations:
+  - {fileID: 2800000, guid: 72ac4da80a9a6454d9dcc909230f17ca, type: 3}
+  - {fileID: 2800000, guid: a663604b2a82a1242978897d299f73c2, type: 3}
+  - {fileID: 2800000, guid: 12b8c13465a25324fb235a53e6537067, type: 3}
+  - {fileID: 2800000, guid: 3d17da83de79ec946afb8c46fea7af0b, type: 3}
+  - {fileID: 2800000, guid: de512e7c5d2b92f4c85fc29007f26bad, type: 3}
+  - {fileID: 2800000, guid: 1cc273baa7c33ec468fc810b01c52b99, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: fa555424bc58844479244ef9b97a502f, type: 3}
+  - {fileID: 2800000, guid: fb135a455971f844fa9bbc2de434831d, type: 3}
+  - {fileID: 2800000, guid: 374a89a355f750d47b81a23d2867c669, type: 3}
+  background: {fileID: 2800000, guid: d02abb1fec75d9c4093597fd3761c70c, type: 3}
+  man: {fileID: 2800000, guid: dab7e850ac48e6d45b1f0a33223ee4df, type: 3}
+  monster: {fileID: 2800000, guid: a90dcfff72c7ee64a99b721d63bced8f, type: 3}
+  actorMaterial: {fileID: 2100000, guid: ee1488d3766ce4c4bb71b143cd277c97, type: 2}
+  appearanceSeconds: 2.6
+  swallowSeconds: 1.5

@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 65e9d53f032dc0945b0338d6df792183
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6252147233235787285
+    second: Platform-SteamClaw-v1_0
+  - first:
+      213: -2747359707035519279
+    second: Platform-SteamClaw-v1_1
+  - first:
+      213: -6338490363528760259
+    second: Platform-SteamClaw-v1_2
+  - first:
+      213: -5522113248368480634
+    second: Platform-SteamClaw-v1_3
+  - first:
+      213: -3542910382306997701
+    second: Platform-SteamClaw-v1_4
+  - first:
+      213: 6335142208536567026
+    second: Platform-SteamClaw-v1_5
+  - first:
+      213: 8078165424799436086
+    second: Platform-SteamClaw-v1_6
+  - first:
+      213: 5841621905369849521
+    second: Platform-SteamClaw-v1_7
+  - first:
+      213: -5836613154222990331
+    second: Platform-SteamClaw-v1_8
+  - first:
+      213: -2856815565677289929
+    second: Platform-SteamClaw-v1_9
+  - first:
+      213: -5791496339417460378
+    second: Platform-SteamClaw-v1_10
+  - first:
+      213: -7000117356189036728
+    second: Platform-SteamClaw-v1_11
+  - first:
+      213: -3264503046702080648
+    second: Platform-SteamClaw-v1_12
+  - first:
+      213: -5447333080476516287
+    second: Platform-SteamClaw-v1_13
+  - first:
+      213: 3294649052466124481
+    second: Platform-SteamClaw-v1_14
+  - first:
+      213: -7917247130465146045
+    second: Platform-SteamClaw-v1_15
+  - first:
+      213: 2996894413456367866
+    second: Platform-SteamClaw-v1_16
+  - first:
+      213: -6544695399152787835
+    second: Platform-SteamClaw-v1_17
+  - first:
+      213: 7413506565067311886
+    second: Platform-SteamClaw-v1_18
+  - first:
+      213: 1294694578668311343
+    second: Platform-SteamClaw-v1_19
+  - first:
+      213: -221050616949176523
+    second: Platform-SteamClaw-v1_20
+  - first:
+      213: 6771590436779476938
+    second: Platform-SteamClaw-v1_21
+  - first:
+      213: 3650785287084681155
+    second: Platform-SteamClaw-v1_22
+  - first:
+      213: -127120942585838679
+    second: Platform-SteamClaw-v1_23
+  - first:
+      213: 7197924436165643549
+    second: Platform-SteamClaw-v1_24
+  - first:
+      213: 2977240475641971704
+    second: Platform-SteamClaw-v1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_0
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 834
+        width: 136
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ed57888c614c650800000000000000
+      internalID: 6252147233235787285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 856
+        height: 810
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d63def07ea6fd9d0800000000000000
+      internalID: -2747359707035519279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_2
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 0
+        width: 914
+        height: 810
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34b1add8982908a0800000000000000
+      internalID: -6338490363528760259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 795
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ea48d02438d53b0800000000000000
+      internalID: -5522113248368480634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 759
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a4c8747cd05dec0800000000000000
+      internalID: -3542910382306997701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 741
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcd76d0642fae750800000000000000
+      internalID: 6335142208536567026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 630
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d430667a86b1070800000000000000
+      internalID: 8078165424799436086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 370
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bed5b53c2c911150800000000000000
+      internalID: 5841621905369849521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_8
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 354
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c9a2b824f200fa0800000000000000
+      internalID: -5836613154222990331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_9
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 338
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e9ffa016d8a58d0800000000000000
+      internalID: -2856815565677289929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 344
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6611c0393c870afa0800000000000000
+      internalID: -5791496339417460378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_11
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 309
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f4e4e4a569ade90800000000000000
+      internalID: -7000117356189036728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_12
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 320
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d542d66c722b2d0800000000000000
+      internalID: -3264503046702080648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_13
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 309
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14086fcac6f2764b0800000000000000
+      internalID: -5447333080476516287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_14
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 257
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c612df7bd1f8bd20800000000000000
+      internalID: 3294649052466124481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_15
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 225
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34be4a5aea9402290800000000000000
+      internalID: -7917247130465146045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_16
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 233
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af06b6f379b179920800000000000000
+      internalID: 2996894413456367866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e5d52b5329c25a0800000000000000
+      internalID: -6544695399152787835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 178
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b0dd641f012e660800000000000000
+      internalID: 7413506565067311886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 136
+        width: 6
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2316261cdda7f110800000000000000
+      internalID: 1294694578668311343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_20
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 69
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5370d5392abaeecf0800000000000000
+      internalID: -221050616949176523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_21
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 86
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac74ca4ff9589fd50800000000000000
+      internalID: 6771590436779476938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7a7eb30e13aa230800000000000000
+      internalID: 3650785287084681155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_23
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 16
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a388ad1d206c3ef0800000000000000
+      internalID: -127120942585838679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dc1c1732a24e360800000000000000
+      internalID: 7197924436165643549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform-SteamClaw-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 19
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f30e814078415920800000000000000
+      internalID: 2977240475641971704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Platform-SteamClaw-v1_0: 6252147233235787285
+      Platform-SteamClaw-v1_1: -2747359707035519279
+      Platform-SteamClaw-v1_10: -5791496339417460378
+      Platform-SteamClaw-v1_11: -7000117356189036728
+      Platform-SteamClaw-v1_12: -3264503046702080648
+      Platform-SteamClaw-v1_13: -5447333080476516287
+      Platform-SteamClaw-v1_14: 3294649052466124481
+      Platform-SteamClaw-v1_15: -7917247130465146045
+      Platform-SteamClaw-v1_16: 2996894413456367866
+      Platform-SteamClaw-v1_17: -6544695399152787835
+      Platform-SteamClaw-v1_18: 7413506565067311886
+      Platform-SteamClaw-v1_19: 1294694578668311343
+      Platform-SteamClaw-v1_2: -6338490363528760259
+      Platform-SteamClaw-v1_20: -221050616949176523
+      Platform-SteamClaw-v1_21: 6771590436779476938
+      Platform-SteamClaw-v1_22: 3650785287084681155
+      Platform-SteamClaw-v1_23: -127120942585838679
+      Platform-SteamClaw-v1_24: 7197924436165643549
+      Platform-SteamClaw-v1_25: 2977240475641971704
+      Platform-SteamClaw-v1_3: -5522113248368480634
+      Platform-SteamClaw-v1_4: -3542910382306997701
+      Platform-SteamClaw-v1_5: 6335142208536567026
+      Platform-SteamClaw-v1_6: 8078165424799436086
+      Platform-SteamClaw-v1_7: 5841621905369849521
+      Platform-SteamClaw-v1_8: -5836613154222990331
+      Platform-SteamClaw-v1_9: -2856815565677289929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

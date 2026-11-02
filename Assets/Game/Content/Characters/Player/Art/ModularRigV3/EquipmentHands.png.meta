@@ -1,0 +1,526 @@
+fileFormatVersion: 2
+guid: 639ea021e00f8634d82059c29c5c4525
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5229652831689858483
+    second: EquipmentHands_0
+  - first:
+      213: -5660009861228705597
+    second: EquipmentHands_1
+  - first:
+      213: 123467204977327180
+    second: EquipmentHands_2
+  - first:
+      213: -7520879351405624805
+    second: EquipmentHands_3
+  - first:
+      213: 308634097252221637
+    second: EquipmentHands_4
+  - first:
+      213: -1440000387857863423
+    second: EquipmentHands_5
+  - first:
+      213: 9216260482964741449
+    second: EquipmentHands_6
+  - first:
+      213: -549805059704489091
+    second: EquipmentHands_7
+  - first:
+      213: -1612333579334913518
+    second: EquipmentHands_8
+  - first:
+      213: 9094456230917311274
+    second: EquipmentHands_9
+  - first:
+      213: 1470709415463557265
+    second: EquipmentHands_10
+  - first:
+      213: 9083247168226235857
+    second: EquipmentHands_11
+  - first:
+      213: 4390923393466323163
+    second: EquipmentHands_12
+  - first:
+      213: 9076891234425230317
+    second: EquipmentHands_13
+  - first:
+      213: 4427980121711675725
+    second: EquipmentHands_14
+  - first:
+      213: -378462223241497596
+    second: EquipmentHands_15
+  - first:
+      213: 2716489031828423255
+    second: EquipmentHands_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EquipmentHand_0_0
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1277
+        width: 117
+        height: 245
+      alignment: 9
+      pivot: {x: 0.3812086, y: 0.912471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34725304f37c91740bfcf6757152f646
+      internalID: -1111659841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_0_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1051
+        width: 193
+        height: 201
+      alignment: 9
+      pivot: {x: 0.2488713, y: 0.91319245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd933ff064ed9543a24b6f14900d4a3
+      internalID: 4016226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_0_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 772
+        width: 104
+        height: 279
+      alignment: 9
+      pivot: {x: 0.4619378, y: 0.08724086}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d94f24f9db5dd4f8d737eb34f6a25e
+      internalID: -823838417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_0_3
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 518
+        width: 204
+        height: 231
+      alignment: 9
+      pivot: {x: 0.263497, y: 0.91194874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72aa1f8405e844b4a9d7792aa698d024
+      internalID: -1791640485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_0_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 329
+        width: 165
+        height: 167
+      alignment: 9
+      pivot: {x: 0.3304329, y: 0.9118244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7794c7fb1e94b65418a6e5521d337aba
+      internalID: -2032469546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_1_0
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1273
+        width: 114
+        height: 249
+      alignment: 9
+      pivot: {x: 0.40718645, y: 0.9138758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91985438dd1509448d4f671f2b516f4
+      internalID: -1137575494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_1_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1051
+        width: 218
+        height: 201
+      alignment: 9
+      pivot: {x: 0.23131412, y: 0.9129274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c26e7373a58aa7499d78afdb2d00053
+      internalID: -1949263173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_1_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 769
+        width: 117
+        height: 282
+      alignment: 9
+      pivot: {x: 0.41971803, y: 0.08658141}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7049aa386f9fcf4c9e033a4f6f58250
+      internalID: -1060111399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_1_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 513
+        width: 202
+        height: 233
+      alignment: 9
+      pivot: {x: 0.2723773, y: 0.91245866}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d17edf6470dd13c448647bdca85bfe8d
+      internalID: -2123758224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_1_4
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 346
+        width: 197
+        height: 150
+      alignment: 9
+      pivot: {x: 0.26640487, y: 0.9134681}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516d0bdaac7c3054fa8d8046819bd864
+      internalID: 2056752104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_2_0
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1275
+        width: 158
+        height: 247
+      alignment: 9
+      pivot: {x: 0.31931677, y: 0.9128592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4f8b10caf686345a636c151abd28f0
+      internalID: 565103574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_2_1
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1051
+        width: 223
+        height: 203
+      alignment: 9
+      pivot: {x: 0.23049907, y: 0.91336286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1cf6836d03e05945925d2cad2201933
+      internalID: 1204000346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_2_2
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 763
+        width: 162
+        height: 288
+      alignment: 9
+      pivot: {x: 0.32848954, y: 0.08701649}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1ab08faf9136a4e8337eda93f0cd0b
+      internalID: 2016993855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_2_3
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 512
+        width: 255
+        height: 232
+      alignment: 9
+      pivot: {x: 0.20763317, y: 0.9110168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ca227c72e57b94391298ebe9644935
+      internalID: -713608316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EquipmentHand_2_4
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 349
+        width: 260
+        height: 147
+      alignment: 9
+      pivot: {x: 0.19015059, y: 0.9116708}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 668372e3fae49c345b6ecdaf261b62a3
+      internalID: -1905714630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9c9ca568b345cb43a99b810849e5bef
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EquipmentHand_0_0: -1111659841
+      EquipmentHand_0_1: 4016226
+      EquipmentHand_0_2: -823838417
+      EquipmentHand_0_3: -1791640485
+      EquipmentHand_0_4: -2032469546
+      EquipmentHand_1_0: -1137575494
+      EquipmentHand_1_1: -1949263173
+      EquipmentHand_1_2: -1060111399
+      EquipmentHand_1_3: -2123758224
+      EquipmentHand_1_4: 2056752104
+      EquipmentHand_2_0: 565103574
+      EquipmentHand_2_1: 1204000346
+      EquipmentHand_2_2: 2016993855
+      EquipmentHand_2_3: -713608316
+      EquipmentHand_2_4: -1905714630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

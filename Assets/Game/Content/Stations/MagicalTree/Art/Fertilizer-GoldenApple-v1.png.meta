@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: d39d5c04f38bf3a45a56b24bece52995
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7728438188445860678
+    second: Fertilizer-GoldenApple-v1_0
+  - first:
+      213: 8514722941165222500
+    second: Fertilizer-GoldenApple-v1_1
+  - first:
+      213: -721278295565168551
+    second: Fertilizer-GoldenApple-v1_2
+  - first:
+      213: 2930655586559861272
+    second: Fertilizer-GoldenApple-v1_3
+  - first:
+      213: -7970122694406150566
+    second: Fertilizer-GoldenApple-v1_4
+  - first:
+      213: 5460775057744223378
+    second: Fertilizer-GoldenApple-v1_5
+  - first:
+      213: -1522671170687121143
+    second: Fertilizer-GoldenApple-v1_6
+  - first:
+      213: -3823855585186264091
+    second: Fertilizer-GoldenApple-v1_7
+  - first:
+      213: 2071952590550249676
+    second: Fertilizer-GoldenApple-v1_8
+  - first:
+      213: 5822048944516012201
+    second: Fertilizer-GoldenApple-v1_9
+  - first:
+      213: 348407470054649616
+    second: Fertilizer-GoldenApple-v1_10
+  - first:
+      213: -5199967784406609981
+    second: Fertilizer-GoldenApple-v1_11
+  - first:
+      213: 165461337518049005
+    second: Fertilizer-GoldenApple-v1_12
+  - first:
+      213: -695566715634308631
+    second: Fertilizer-GoldenApple-v1_13
+  - first:
+      213: 5056731386214978342
+    second: Fertilizer-GoldenApple-v1_14
+  - first:
+      213: -6193466741664330047
+    second: Fertilizer-GoldenApple-v1_15
+  - first:
+      213: -5358255910200845948
+    second: Fertilizer-GoldenApple-v1_16
+  - first:
+      213: -6220170361858620080
+    second: Fertilizer-GoldenApple-v1_17
+  - first:
+      213: 9024608691975439889
+    second: Fertilizer-GoldenApple-v1_18
+  - first:
+      213: 6298596900142220988
+    second: Fertilizer-GoldenApple-v1_19
+  - first:
+      213: -4491926439326131127
+    second: Fertilizer-GoldenApple-v1_20
+  - first:
+      213: -8454025252185015521
+    second: Fertilizer-GoldenApple-v1_21
+  - first:
+      213: -7260416026370937847
+    second: Fertilizer-GoldenApple-v1_22
+  - first:
+      213: 8890319292935266128
+    second: Fertilizer-GoldenApple-v1_23
+  - first:
+      213: 6733245772404123848
+    second: Fertilizer-GoldenApple-v1_24
+  - first:
+      213: 2060061314837833348
+    second: Fertilizer-GoldenApple-v1_25
+  - first:
+      213: 6164944224695031060
+    second: Fertilizer-GoldenApple-v1_26
+  - first:
+      213: 6535247666921032227
+    second: Fertilizer-GoldenApple-v1_27
+  - first:
+      213: 714077290873550928
+    second: Fertilizer-GoldenApple-v1_28
+  - first:
+      213: -1119154717632576676
+    second: Fertilizer-GoldenApple-v1_29
+  - first:
+      213: 407497377864513945
+    second: Fertilizer-GoldenApple-v1_30
+  - first:
+      213: 2172657475179484236
+    second: Fertilizer-GoldenApple-v1_31
+  - first:
+      213: -5573907840407471148
+    second: Fertilizer-GoldenApple-v1_32
+  - first:
+      213: -9012165683652928234
+    second: Fertilizer-GoldenApple-v1_33
+  - first:
+      213: -8510419436554720646
+    second: Fertilizer-GoldenApple-v1_34
+  - first:
+      213: 7416904698594232685
+    second: Fertilizer-GoldenApple-v1_35
+  - first:
+      213: 5540866003323998400
+    second: Fertilizer-GoldenApple-v1_36
+  - first:
+      213: -3845326272322761139
+    second: Fertilizer-GoldenApple-v1_37
+  - first:
+      213: -6719454690406119476
+    second: Fertilizer-GoldenApple-v1_38
+  - first:
+      213: -4799736440652258290
+    second: Fertilizer-GoldenApple-v1_39
+  - first:
+      213: -7361647853542012165
+    second: Fertilizer-GoldenApple-v1_40
+  - first:
+      213: -3067435068358649528
+    second: Fertilizer-GoldenApple-v1_41
+  - first:
+      213: 8016138852443244305
+    second: Fertilizer-GoldenApple-v1_42
+  - first:
+      213: 2259040280084982985
+    second: Fertilizer-GoldenApple-v1_43
+  - first:
+      213: -1449280871163000472
+    second: Fertilizer-GoldenApple-v1_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 491
+        width: 173
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64301ead59de04b60800000000000000
+      internalID: 7728438188445860678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_1
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 700
+        width: 301
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ab50de66f5a2670800000000000000
+      internalID: 8514722941165222500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_2
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 47
+        width: 721
+        height: 772
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95093a036318df5f0800000000000000
+      internalID: -721278295565168551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 749
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8122aeb8ab7cba820800000000000000
+      internalID: 2930655586559861272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 715
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5664af03af646190800000000000000
+      internalID: -7970122694406150566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 692
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c582b8bf198cb40800000000000000
+      internalID: 5460775057744223378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 733
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909477143a26edae0800000000000000
+      internalID: -1522671170687121143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 725
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb449cda9feeeac0800000000000000
+      internalID: -3823855585186264091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_8
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 773
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0b23747ed01cc10800000000000000
+      internalID: 2071952590550249676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 725
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a890d22ba21cc050800000000000000
+      internalID: 5822048944516012201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 723
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f23b18fbac5d400800000000000000
+      internalID: 348407470054649616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 740
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf08f6c9d006d7b0800000000000000
+      internalID: -5199967784406609981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 725
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de603d6b536db4200800000000000000
+      internalID: 165461337518049005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 747
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92805e1c9d856f0800000000000000
+      internalID: -695566715634308631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 714
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62399ef676e1d2640800000000000000
+      internalID: 5056731386214978342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 749
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cec6e610d26c0aa0800000000000000
+      internalID: -6193466741664330047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 711
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48957d093a6a3a5b0800000000000000
+      internalID: -5358255910200845948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 741
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055010303048da9a0800000000000000
+      internalID: -6220170361858620080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 646
+        width: 221
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116491a7ac9dd3d70800000000000000
+      internalID: 9024608691975439889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_19
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 24
+        width: 665
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb68a50628c196750800000000000000
+      internalID: 6298596900142220988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 648
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cd7c2e3b879a1c0800000000000000
+      internalID: -4491926439326131127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 186
+        width: 189
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b745113d44daa80800000000000000
+      internalID: -8454025252185015521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 604
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c6b926712dd3b90800000000000000
+      internalID: -7260416026370937847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_23
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 579
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f55334b42c06b70800000000000000
+      internalID: 8890319292935266128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 563
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c86c811b5b417d50800000000000000
+      internalID: 6733245772404123848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 579
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486ee66e9dec69c10800000000000000
+      internalID: 2060061314837833348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_26
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 571
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4151b0deb184e8550800000000000000
+      internalID: 6164944224695031060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_27
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 459
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a470ab02dd1ba50800000000000000
+      internalID: 6535247666921032227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_28
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 362
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058f0b04389e8e900800000000000000
+      internalID: 714077290873550928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_29
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 332
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53ceceb6b6f770f0800000000000000
+      internalID: -1119154717632576676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_30
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 108
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9997486c4b8b7a500800000000000000
+      internalID: 407497377864513945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_31
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 104
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c449ba26674d62e10800000000000000
+      internalID: 2172657475179484236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_32
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 114
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db7fb9d95085a2b0800000000000000
+      internalID: -5573907840407471148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_33
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 112
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd6e82f0b5ee280800000000000000
+      internalID: -9012165683652928234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_34
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 92
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a6392dc9ae4e980800000000000000
+      internalID: -8510419436554720646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_35
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 88
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6982a4e6832ee660800000000000000
+      internalID: 7416904698594232685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_36
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c05a24f54c15ec40800000000000000
+      internalID: 5540866003323998400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_37
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 78
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e89b4f028a2aac0800000000000000
+      internalID: -3845326272322761139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_38
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 88
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7c20e6f83bfb2a0800000000000000
+      internalID: -6719454690406119476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_39
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 84
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04ac672329e36db0800000000000000
+      internalID: -4799736440652258290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_40
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 80
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa8c18e74c26d990800000000000000
+      internalID: -7361647853542012165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_41
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 82
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84918eaae084e65d0800000000000000
+      internalID: -3067435068358649528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_42
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1174612a0db0f3f60800000000000000
+      internalID: 8016138852443244305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_43
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 66
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cca3c37a29b95f10800000000000000
+      internalID: 2259040280084982985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fertilizer-GoldenApple-v1_44
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 53
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8698f8ee9be13ebe0800000000000000
+      internalID: -1449280871163000472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fertilizer-GoldenApple-v1_0: 7728438188445860678
+      Fertilizer-GoldenApple-v1_1: 8514722941165222500
+      Fertilizer-GoldenApple-v1_10: 348407470054649616
+      Fertilizer-GoldenApple-v1_11: -5199967784406609981
+      Fertilizer-GoldenApple-v1_12: 165461337518049005
+      Fertilizer-GoldenApple-v1_13: -695566715634308631
+      Fertilizer-GoldenApple-v1_14: 5056731386214978342
+      Fertilizer-GoldenApple-v1_15: -6193466741664330047
+      Fertilizer-GoldenApple-v1_16: -5358255910200845948
+      Fertilizer-GoldenApple-v1_17: -6220170361858620080
+      Fertilizer-GoldenApple-v1_18: 9024608691975439889
+      Fertilizer-GoldenApple-v1_19: 6298596900142220988
+      Fertilizer-GoldenApple-v1_2: -721278295565168551
+      Fertilizer-GoldenApple-v1_20: -4491926439326131127
+      Fertilizer-GoldenApple-v1_21: -8454025252185015521
+      Fertilizer-GoldenApple-v1_22: -7260416026370937847
+      Fertilizer-GoldenApple-v1_23: 8890319292935266128
+      Fertilizer-GoldenApple-v1_24: 6733245772404123848
+      Fertilizer-GoldenApple-v1_25: 2060061314837833348
+      Fertilizer-GoldenApple-v1_26: 6164944224695031060
+      Fertilizer-GoldenApple-v1_27: 6535247666921032227
+      Fertilizer-GoldenApple-v1_28: 714077290873550928
+      Fertilizer-GoldenApple-v1_29: -1119154717632576676
+      Fertilizer-GoldenApple-v1_3: 2930655586559861272
+      Fertilizer-GoldenApple-v1_30: 407497377864513945
+      Fertilizer-GoldenApple-v1_31: 2172657475179484236
+      Fertilizer-GoldenApple-v1_32: -5573907840407471148
+      Fertilizer-GoldenApple-v1_33: -9012165683652928234
+      Fertilizer-GoldenApple-v1_34: -8510419436554720646
+      Fertilizer-GoldenApple-v1_35: 7416904698594232685
+      Fertilizer-GoldenApple-v1_36: 5540866003323998400
+      Fertilizer-GoldenApple-v1_37: -3845326272322761139
+      Fertilizer-GoldenApple-v1_38: -6719454690406119476
+      Fertilizer-GoldenApple-v1_39: -4799736440652258290
+      Fertilizer-GoldenApple-v1_4: -7970122694406150566
+      Fertilizer-GoldenApple-v1_40: -7361647853542012165
+      Fertilizer-GoldenApple-v1_41: -3067435068358649528
+      Fertilizer-GoldenApple-v1_42: 8016138852443244305
+      Fertilizer-GoldenApple-v1_43: 2259040280084982985
+      Fertilizer-GoldenApple-v1_44: -1449280871163000472
+      Fertilizer-GoldenApple-v1_5: 5460775057744223378
+      Fertilizer-GoldenApple-v1_6: -1522671170687121143
+      Fertilizer-GoldenApple-v1_7: -3823855585186264091
+      Fertilizer-GoldenApple-v1_8: 2071952590550249676
+      Fertilizer-GoldenApple-v1_9: 5822048944516012201
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

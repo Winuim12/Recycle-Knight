@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: c45aeed4c0c352e4a93660e4462d9490
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9173886917219104475
+    second: Campus-bins-v1_0
+  - first:
+      213: 7060710207538815992
+    second: Campus-bins-v1_1
+  - first:
+      213: 7771334150581985572
+    second: Campus-bins-v1_2
+  - first:
+      213: 8097113679972605872
+    second: Campus-bins-v1_3
+  - first:
+      213: 8559103369948285954
+    second: Campus-bins-v1_4
+  - first:
+      213: 6103575363111350077
+    second: Campus-bins-v1_5
+  - first:
+      213: -8394826327564537632
+    second: Campus-bins-v1_6
+  - first:
+      213: 5250753885741663549
+    second: Campus-bins-v1_7
+  - first:
+      213: -8439664087773395230
+    second: Campus-bins-v1_8
+  - first:
+      213: -3143251153755555947
+    second: Campus-bins-v1_9
+  - first:
+      213: -8802529275802534997
+    second: Campus-bins-v1_10
+  - first:
+      213: 7421917339540266862
+    second: Campus-bins-v1_11
+  - first:
+      213: 7370497110004914648
+    second: Campus-bins-v1_12
+  - first:
+      213: 660689972517724042
+    second: Campus-bins-v1_13
+  - first:
+      213: -4705164899870196894
+    second: Campus-bins-v1_14
+  - first:
+      213: 812394234556455918
+    second: Campus-bins-v1_15
+  - first:
+      213: -444604044608173477
+    second: Campus-bins-v1_16
+  - first:
+      213: -1563319659970108073
+    second: Campus-bins-v1_17
+  - first:
+      213: -7652805863514686659
+    second: Campus-bins-v1_18
+  - first:
+      213: 8165272676964563628
+    second: Campus-bins-v1_19
+  - first:
+      213: -2515493310406808338
+    second: Campus-bins-v1_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.49945712, y: 0.17330211}
+  spritePixelsToUnits: 684.1666
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Campus-bins-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1829
+        height: 832
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6b27ebb81305f70800000000000000
+      internalID: 9173886917219104475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 57
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f36356468eacf160800000000000000
+      internalID: 7060710207538815992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4212d445c3359db60800000000000000
+      internalID: 7771334150581985572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 63
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf19b8ddf9be5070800000000000000
+      internalID: 8097113679972605872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_4
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 63
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ccd99ba2b08c670800000000000000
+      internalID: 8559103369948285954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_5
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 51
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fe312647144b450800000000000000
+      internalID: 6103575363111350077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_6
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 51
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e03b6acee59f7b80800000000000000
+      internalID: -8394826327564537632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_7
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 53
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3542a2e6dc6ed840800000000000000
+      internalID: 5250753885741663549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_8
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 13
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e645a83a3a40ea80800000000000000
+      internalID: -8439664087773395230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5973094babde064d0800000000000000
+      internalID: -3143251153755555947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 45
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab30dee24227d580800000000000000
+      internalID: -8802529275802534997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 15
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f1c9f4f72fff660800000000000000
+      internalID: 7421917339540266862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9d2eb2214494660800000000000000
+      internalID: 7370497110004914648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 25
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fd49e870e3b2900800000000000000
+      internalID: 660689972517724042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 61
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bb99dd375e3beb0800000000000000
+      internalID: -4705164899870196894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 17
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb10588044364b00800000000000000
+      internalID: 812394234556455918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a8d6f1af274d9f0800000000000000
+      internalID: -444604044608173477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 77
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755e8155d09fd4ae0800000000000000
+      internalID: -1563319659970108073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 15
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3e2a0d95cbc590800000000000000
+      internalID: -7652805863514686659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 21
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caafcacfc30e05170800000000000000
+      internalID: 8165272676964563628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-bins-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 33
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeca45e692c271dd0800000000000000
+      internalID: -2515493310406808338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Campus-bins-v1_0: 9173886917219104475
+      Campus-bins-v1_1: 7060710207538815992
+      Campus-bins-v1_10: -8802529275802534997
+      Campus-bins-v1_11: 7421917339540266862
+      Campus-bins-v1_12: 7370497110004914648
+      Campus-bins-v1_13: 660689972517724042
+      Campus-bins-v1_14: -4705164899870196894
+      Campus-bins-v1_15: 812394234556455918
+      Campus-bins-v1_16: -444604044608173477
+      Campus-bins-v1_17: -1563319659970108073
+      Campus-bins-v1_18: -7652805863514686659
+      Campus-bins-v1_19: 8165272676964563628
+      Campus-bins-v1_2: 7771334150581985572
+      Campus-bins-v1_20: -2515493310406808338
+      Campus-bins-v1_3: 8097113679972605872
+      Campus-bins-v1_4: 8559103369948285954
+      Campus-bins-v1_5: 6103575363111350077
+      Campus-bins-v1_6: -8394826327564537632
+      Campus-bins-v1_7: 5250753885741663549
+      Campus-bins-v1_8: -8439664087773395230
+      Campus-bins-v1_9: -3143251153755555947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

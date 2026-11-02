@@ -1,0 +1,1 @@
+return RefactorContracts.Run();

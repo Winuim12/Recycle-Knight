@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43edb17846427f048ba84972b9a72eb9, type: 3}
+  m_Name: ModularPlayerActionArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.ModularPlayerActionArt
+  views:
+  - pickup:
+    - {fileID: 788630689, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 785115427, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -1404089991, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -558485194, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -1746426451, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 561453035, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    clawTips:
+    - {x: 0.49052137, y: 0.14911781}
+    - {x: 0.7295165, y: 0.1910019}
+    - {x: 0.7817414, y: 0.17281891}
+    - {x: 0.7669678, y: 0.19509163}
+    - {x: 0.7357421, y: 0.20930083}
+    - {x: 0.5135093, y: 0.13715062}
+    bag: {fileID: -7917676483850652005, guid: a4fdbee535f76b1499b77adf61f0134f, type: 3}
+    closedHead: {fileID: 551949109, guid: 1e38828cc6ea98948bcda79ca6250250, type: 3}
+    sleevePixels: 49.874844
+    bagSleevePixels: 113.7706
+    bagMouth: {x: 0.5, y: 0.45}
+    sleeveWidth: 0.14
+  - pickup:
+    - {fileID: 510818496, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 1807527964, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 668924373, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -2118130714, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 886266697, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 178998286, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    clawTips:
+    - {x: 0.49377242, y: 0.8704039}
+    - {x: 0.7895013, y: 0.81516814}
+    - {x: 0.8339847, y: 0.84206253}
+    - {x: 0.8206074, y: 0.81753236}
+    - {x: 0.80674815, y: 0.81512505}
+    - {x: 0.496391, y: 0.8771676}
+    bag: {fileID: 226743861876637058, guid: a4fdbee535f76b1499b77adf61f0134f, type: 3}
+    closedHead: {fileID: 828406560, guid: 1e38828cc6ea98948bcda79ca6250250, type: 3}
+    sleevePixels: 67.788734
+    bagSleevePixels: 122.21268
+    bagMouth: {x: 0.5, y: 0.45}
+    sleeveWidth: 0.14
+  - pickup:
+    - {fileID: 1363532210, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 781241143, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -525713771, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: -603110741, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 850692349, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    - {fileID: 58714690, guid: 98e73844632a36944aa4405fb672ccd2, type: 3}
+    clawTips:
+    - {x: 0.61015815, y: 0.15485169}
+    - {x: 0.7670522, y: 0.18820837}
+    - {x: 0.817087, y: 0.15387115}
+    - {x: 0.7479821, y: 0.18678522}
+    - {x: 0.7874098, y: 0.19257237}
+    - {x: 0.6116688, y: 0.16184492}
+    bag: {fileID: -2353847927346028802, guid: a4fdbee535f76b1499b77adf61f0134f, type: 3}
+    closedHead: {fileID: -2118626348, guid: 1e38828cc6ea98948bcda79ca6250250, type: 3}
+    sleevePixels: 67
+    bagSleevePixels: 123.174164
+    bagMouth: {x: 0.5, y: 0.45}
+    sleeveWidth: 0.14

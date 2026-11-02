@@ -1,0 +1,1534 @@
+fileFormatVersion: 2
+guid: 4a7327498ae32cb488482695cd11d676
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7141829480893018901
+    second: ScrapOverlord-Right-v2_0
+  - first:
+      213: -2039268907316345298
+    second: ScrapOverlord-Right-v2_1
+  - first:
+      213: 989557138519140532
+    second: ScrapOverlord-Right-v2_2
+  - first:
+      213: 9170977214034794568
+    second: ScrapOverlord-Right-v2_3
+  - first:
+      213: -785231617596078994
+    second: ScrapOverlord-Right-v2_4
+  - first:
+      213: 2682257178001870481
+    second: ScrapOverlord-Right-v2_5
+  - first:
+      213: 8642259632794040540
+    second: ScrapOverlord-Right-v2_6
+  - first:
+      213: 92256632964569586
+    second: ScrapOverlord-Right-v2_7
+  - first:
+      213: -4261583155433294277
+    second: ScrapOverlord-Right-v2_8
+  - first:
+      213: -6080152272814802289
+    second: ScrapOverlord-Right-v2_9
+  - first:
+      213: 572146285552875342
+    second: ScrapOverlord-Right-v2_10
+  - first:
+      213: 2358793954158004935
+    second: ScrapOverlord-Right-v2_11
+  - first:
+      213: -6693981485999841259
+    second: ScrapOverlord-Right-v2_12
+  - first:
+      213: -4635082746317607189
+    second: ScrapOverlord-Right-v2_13
+  - first:
+      213: -5469380952594049455
+    second: ScrapOverlord-Right-v2_14
+  - first:
+      213: -2681187995389228618
+    second: ScrapOverlord-Right-v2_15
+  - first:
+      213: -2715663273708979793
+    second: ScrapOverlord-Right-v2_16
+  - first:
+      213: -2555813116563905609
+    second: ScrapOverlord-Right-v2_17
+  - first:
+      213: -9086438465761628471
+    second: ScrapOverlord-Right-v2_18
+  - first:
+      213: -8220435807317485135
+    second: ScrapOverlord-Right-v2_19
+  - first:
+      213: 4202833029410873374
+    second: ScrapOverlord-Right-v2_20
+  - first:
+      213: -793799511627142547
+    second: ScrapOverlord-Right-v2_21
+  - first:
+      213: 3442627414148217216
+    second: ScrapOverlord-Right-v2_22
+  - first:
+      213: 51988137163315792
+    second: ScrapOverlord-Right-v2_23
+  - first:
+      213: -2928638498942522679
+    second: ScrapOverlord-Right-v2_24
+  - first:
+      213: 385337722278162667
+    second: ScrapOverlord-Right-v2_25
+  - first:
+      213: 8611579910037800873
+    second: ScrapOverlord-Right-v2_26
+  - first:
+      213: 8532829046542440530
+    second: ScrapOverlord-Right-v2_27
+  - first:
+      213: 7769778982648470607
+    second: ScrapOverlord-Right-v2_28
+  - first:
+      213: 5285134204105878379
+    second: ScrapOverlord-Right-v2_29
+  - first:
+      213: -6575213422752058042
+    second: ScrapOverlord-Right-v2_30
+  - first:
+      213: -3424604870390560788
+    second: ScrapOverlord-Right-v2_31
+  - first:
+      213: -9008409319517950879
+    second: ScrapOverlord-Right-v2_32
+  - first:
+      213: 5352964436009721115
+    second: ScrapOverlord-Right-v2_33
+  - first:
+      213: 5055202079752448776
+    second: ScrapOverlord-Right-v2_34
+  - first:
+      213: 2272815912999929359
+    second: ScrapOverlord-Right-v2_35
+  - first:
+      213: -1286567714951072549
+    second: ScrapOverlord-Right-v2_36
+  - first:
+      213: -8209488674954184419
+    second: ScrapOverlord-Right-v2_37
+  - first:
+      213: -7344493546208930719
+    second: ScrapOverlord-Right-v2_38
+  - first:
+      213: 6550001061506078326
+    second: ScrapOverlord-Right-v2_39
+  - first:
+      213: -7141121596369411769
+    second: ScrapOverlord-Right-v2_40
+  - first:
+      213: 6258175503774211406
+    second: ScrapOverlord-Right-v2_41
+  - first:
+      213: 1980855876216456045
+    second: ScrapOverlord-Right-v2_42
+  - first:
+      213: 6655728218922300101
+    second: ScrapOverlord-Right-v2_43
+  - first:
+      213: 1762831460217838029
+    second: ScrapOverlord-Right-v2_44
+  - first:
+      213: -2560980836068705058
+    second: ScrapOverlord-Right-v2_45
+  - first:
+      213: 2066660123623751808
+    second: ScrapOverlord-Right-v2_46
+  - first:
+      213: -6127997132346372140
+    second: ScrapOverlord-Right-v2_47
+  - first:
+      213: 4782596058383316368
+    second: ScrapOverlord-Right-v2_48
+  - first:
+      213: 7583551400836152992
+    second: ScrapOverlord-Right-v2_49
+  - first:
+      213: -5718947881593073632
+    second: ScrapOverlord-Right-v2_50
+  - first:
+      213: 2527992652807009268
+    second: ScrapOverlord-Right-v2_51
+  - first:
+      213: 2568882071562217970
+    second: ScrapOverlord-Right-v2_52
+  - first:
+      213: -3872237421820787460
+    second: ScrapOverlord-Right-v2_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1058
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5137a07e210ec1360800000000000000
+      internalID: 7141829480893018901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_1
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1011
+        width: 191
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2609e9bbbf03b3e0800000000000000
+      internalID: -2039268907316345298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1028
+        width: 184
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8a26e79fc9bbd00800000000000000
+      internalID: 989557138519140532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_3
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1057
+        width: 202
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848debdaf2bd54f70800000000000000
+      internalID: 9170977214034794568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1058
+        width: 173
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64c7ce010c4a15f0800000000000000
+      internalID: -785231617596078994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_5
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 999
+        width: 176
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e0b0331ba493520800000000000000
+      internalID: 2682257178001870481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_6
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 811
+        width: 158
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8f26de8597fe770800000000000000
+      internalID: 8642259632794040540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 809
+        width: 172
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9d60c3be2c74100800000000000000
+      internalID: 92256632964569586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_8
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 813
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b363c9fe2b0dbd4c0800000000000000
+      internalID: -4261583155433294277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_9
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 640
+        width: 184
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8af69ec8b5fe9ba0800000000000000
+      internalID: -6080152272814802289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_10
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 853
+        width: 163
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4730fde30ca0f700800000000000000
+      internalID: 572146285552875342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_11
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 852
+        width: 204
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca4de79a9e1cb020800000000000000
+      internalID: 2358793954158004935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_12
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 610
+        width: 198
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51020f10e433a13a0800000000000000
+      internalID: -6693981485999841259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 813
+        width: 184
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee6239ccc0ecafb0800000000000000
+      internalID: -4635082746317607189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_14
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 807
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156185b600bd814b0800000000000000
+      internalID: -5469380952594049455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 851
+        width: 161
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b988c649b18acad0800000000000000
+      internalID: -2681187995389228618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_16
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 587
+        width: 180
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9700904a6005ad0800000000000000
+      internalID: -2715663273708979793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_17
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 797
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3ace2038de78cd0800000000000000
+      internalID: -2555813116563905609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 795
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce25de7b5c76e180800000000000000
+      internalID: -9086438465761628471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_19
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 620
+        width: 164
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b990fddf252bed80800000000000000
+      internalID: -8220435807317485135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_20
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 586
+        width: 216
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1060586f56735a30800000000000000
+      internalID: 4202833029410873374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_21
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 602
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ae596cc8bdbf4f0800000000000000
+      internalID: -793799511627142547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_22
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 638
+        width: 169
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0897352b46ba6cf20800000000000000
+      internalID: 3442627414148217216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_23
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 588
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a57207fe2b8b000800000000000000
+      internalID: 51988137163315792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_24
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 599
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca6ff24dc26b57d0800000000000000
+      internalID: -2928638498942522679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 385
+        width: 166
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0b2f6ed9ef85500800000000000000
+      internalID: 385337722278162667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_26
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 433
+        width: 176
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a781b45d4a728770800000000000000
+      internalID: 8611579910037800873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_27
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 427
+        width: 182
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2581c481fc2ba6670800000000000000
+      internalID: 8532829046542440530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_28
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 399
+        width: 228
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cde0491dcc3db60800000000000000
+      internalID: 7769778982648470607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_29
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 578
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b6ff98e81985940800000000000000
+      internalID: 5285134204105878379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_30
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 421
+        width: 155
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645bb7e9a3620c4a0800000000000000
+      internalID: -6575213422752058042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_31
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 393
+        width: 182
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce74c44c30c5970d0800000000000000
+      internalID: -3424604870390560788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_32
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 425
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c60d6d373bbf280800000000000000
+      internalID: -9008409319517950879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_33
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 194
+        width: 218
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d98a71bcc894a40800000000000000
+      internalID: 5352964436009721115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_34
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 403
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80be577028fa72640800000000000000
+      internalID: 5055202079752448776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 214
+        width: 164
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06473ee70aaa8f10800000000000000
+      internalID: 2272815912999929359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_36
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 226
+        width: 188
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4fad2da71352ee0800000000000000
+      internalID: -1286567714951072549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_37
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 368
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1973cdbb89021e80800000000000000
+      internalID: -8209488674954184419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_38
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 168
+        width: 294
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1645113580e131a90800000000000000
+      internalID: -7344493546208930719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_39
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 236
+        width: 186
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6765085134746ea50800000000000000
+      internalID: 6550001061506078326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_40
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 236
+        width: 170
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741e78e4eb3a5ec90800000000000000
+      internalID: -7141121596369411769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_41
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 329
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d5384a67189d650800000000000000
+      internalID: 6258175503774211406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_42
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 208
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d638025ace96d7b10800000000000000
+      internalID: 1980855876216456045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_43
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 182
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c238623d85ed5c50800000000000000
+      internalID: 6655728218922300101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_44
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 196
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9da298fd5d67810800000000000000
+      internalID: 1762831460217838029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_45
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 180
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcba8d8f71957cd0800000000000000
+      internalID: -2560980836068705058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_46
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 176
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0800f0cce604eac10800000000000000
+      internalID: 2066660123623751808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_47
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 168
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfc1ed531bf4faa0800000000000000
+      internalID: -6127997132346372140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_48
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 35
+        width: 165
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095fe1c96c13f5240800000000000000
+      internalID: 4782596058383316368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_49
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 33
+        width: 201
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae31c6d1df2e3960800000000000000
+      internalID: 7583551400836152992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_50
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 29
+        width: 180
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0201ca4b33732a0b0800000000000000
+      internalID: -5718947881593073632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_51
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 29
+        width: 186
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3fb518ceb351320800000000000000
+      internalID: 2527992652807009268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_52
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 29
+        width: 196
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9e55132a086a320800000000000000
+      internalID: 2568882071562217970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScrapOverlord-Right-v2_53
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 29
+        width: 165
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4c562b49c034ac0800000000000000
+      internalID: -3872237421820787460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ScrapOverlord-Right-v2_0: 7141829480893018901
+      ScrapOverlord-Right-v2_1: -2039268907316345298
+      ScrapOverlord-Right-v2_10: 572146285552875342
+      ScrapOverlord-Right-v2_11: 2358793954158004935
+      ScrapOverlord-Right-v2_12: -6693981485999841259
+      ScrapOverlord-Right-v2_13: -4635082746317607189
+      ScrapOverlord-Right-v2_14: -5469380952594049455
+      ScrapOverlord-Right-v2_15: -2681187995389228618
+      ScrapOverlord-Right-v2_16: -2715663273708979793
+      ScrapOverlord-Right-v2_17: -2555813116563905609
+      ScrapOverlord-Right-v2_18: -9086438465761628471
+      ScrapOverlord-Right-v2_19: -8220435807317485135
+      ScrapOverlord-Right-v2_2: 989557138519140532
+      ScrapOverlord-Right-v2_20: 4202833029410873374
+      ScrapOverlord-Right-v2_21: -793799511627142547
+      ScrapOverlord-Right-v2_22: 3442627414148217216
+      ScrapOverlord-Right-v2_23: 51988137163315792
+      ScrapOverlord-Right-v2_24: -2928638498942522679
+      ScrapOverlord-Right-v2_25: 385337722278162667
+      ScrapOverlord-Right-v2_26: 8611579910037800873
+      ScrapOverlord-Right-v2_27: 8532829046542440530
+      ScrapOverlord-Right-v2_28: 7769778982648470607
+      ScrapOverlord-Right-v2_29: 5285134204105878379
+      ScrapOverlord-Right-v2_3: 9170977214034794568
+      ScrapOverlord-Right-v2_30: -6575213422752058042
+      ScrapOverlord-Right-v2_31: -3424604870390560788
+      ScrapOverlord-Right-v2_32: -9008409319517950879
+      ScrapOverlord-Right-v2_33: 5352964436009721115
+      ScrapOverlord-Right-v2_34: 5055202079752448776
+      ScrapOverlord-Right-v2_35: 2272815912999929359
+      ScrapOverlord-Right-v2_36: -1286567714951072549
+      ScrapOverlord-Right-v2_37: -8209488674954184419
+      ScrapOverlord-Right-v2_38: -7344493546208930719
+      ScrapOverlord-Right-v2_39: 6550001061506078326
+      ScrapOverlord-Right-v2_4: -785231617596078994
+      ScrapOverlord-Right-v2_40: -7141121596369411769
+      ScrapOverlord-Right-v2_41: 6258175503774211406
+      ScrapOverlord-Right-v2_42: 1980855876216456045
+      ScrapOverlord-Right-v2_43: 6655728218922300101
+      ScrapOverlord-Right-v2_44: 1762831460217838029
+      ScrapOverlord-Right-v2_45: -2560980836068705058
+      ScrapOverlord-Right-v2_46: 2066660123623751808
+      ScrapOverlord-Right-v2_47: -6127997132346372140
+      ScrapOverlord-Right-v2_48: 4782596058383316368
+      ScrapOverlord-Right-v2_49: 7583551400836152992
+      ScrapOverlord-Right-v2_5: 2682257178001870481
+      ScrapOverlord-Right-v2_50: -5718947881593073632
+      ScrapOverlord-Right-v2_51: 2527992652807009268
+      ScrapOverlord-Right-v2_52: 2568882071562217970
+      ScrapOverlord-Right-v2_53: -3872237421820787460
+      ScrapOverlord-Right-v2_6: 8642259632794040540
+      ScrapOverlord-Right-v2_7: 92256632964569586
+      ScrapOverlord-Right-v2_8: -4261583155433294277
+      ScrapOverlord-Right-v2_9: -6080152272814802289
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

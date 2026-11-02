@@ -1,0 +1,1352 @@
+fileFormatVersion: 2
+guid: 7c12eb8edf8f46a409f2fb1d7d8d8edb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6739563826900255482
+    second: Wheelie-FrontBack-v2_0
+  - first:
+      213: 6255831740093910277
+    second: Wheelie-FrontBack-v2_1
+  - first:
+      213: 7598028607034376665
+    second: Wheelie-FrontBack-v2_2
+  - first:
+      213: -2917019798664806398
+    second: Wheelie-FrontBack-v2_3
+  - first:
+      213: -7334370140353436868
+    second: Wheelie-FrontBack-v2_4
+  - first:
+      213: -8185936074678564694
+    second: Wheelie-FrontBack-v2_5
+  - first:
+      213: 3530248907847206097
+    second: Wheelie-FrontBack-v2_6
+  - first:
+      213: -586052828664113920
+    second: Wheelie-FrontBack-v2_7
+  - first:
+      213: 3659904969275869653
+    second: Wheelie-FrontBack-v2_8
+  - first:
+      213: -3361229811247601932
+    second: Wheelie-FrontBack-v2_9
+  - first:
+      213: 3609496414478133992
+    second: Wheelie-FrontBack-v2_10
+  - first:
+      213: -707333631191609676
+    second: Wheelie-FrontBack-v2_11
+  - first:
+      213: 1792992581507331097
+    second: Wheelie-FrontBack-v2_12
+  - first:
+      213: -5063699532380653759
+    second: Wheelie-FrontBack-v2_13
+  - first:
+      213: 4102157150467467765
+    second: Wheelie-FrontBack-v2_14
+  - first:
+      213: 1456136498865614171
+    second: Wheelie-FrontBack-v2_15
+  - first:
+      213: -3166175912547800832
+    second: Wheelie-FrontBack-v2_16
+  - first:
+      213: -5214369763852710084
+    second: Wheelie-FrontBack-v2_17
+  - first:
+      213: -6631723946664216705
+    second: Wheelie-FrontBack-v2_18
+  - first:
+      213: 2235570362042324873
+    second: Wheelie-FrontBack-v2_19
+  - first:
+      213: -5351961383944620715
+    second: Wheelie-FrontBack-v2_20
+  - first:
+      213: -5112953737861290547
+    second: Wheelie-FrontBack-v2_21
+  - first:
+      213: 1886533080793342132
+    second: Wheelie-FrontBack-v2_22
+  - first:
+      213: 597731466519244616
+    second: Wheelie-FrontBack-v2_23
+  - first:
+      213: -2191573707897583932
+    second: Wheelie-FrontBack-v2_24
+  - first:
+      213: 6494679547032906820
+    second: Wheelie-FrontBack-v2_25
+  - first:
+      213: -861236395176946367
+    second: Wheelie-FrontBack-v2_26
+  - first:
+      213: -5607990770934987321
+    second: Wheelie-FrontBack-v2_27
+  - first:
+      213: -6452308271483069727
+    second: Wheelie-FrontBack-v2_28
+  - first:
+      213: 8923641154221308686
+    second: Wheelie-FrontBack-v2_29
+  - first:
+      213: 1798076939005430762
+    second: Wheelie-FrontBack-v2_30
+  - first:
+      213: 235581641614913041
+    second: Wheelie-FrontBack-v2_31
+  - first:
+      213: 2633818583421859394
+    second: Wheelie-FrontBack-v2_32
+  - first:
+      213: 854922080948474890
+    second: Wheelie-FrontBack-v2_33
+  - first:
+      213: 7465132240748699983
+    second: Wheelie-FrontBack-v2_34
+  - first:
+      213: -6986646992456227217
+    second: Wheelie-FrontBack-v2_35
+  - first:
+      213: -1478169347946559264
+    second: Wheelie-FrontBack-v2_36
+  - first:
+      213: 8587915832975121000
+    second: Wheelie-FrontBack-v2_37
+  - first:
+      213: -2174646339056137694
+    second: Wheelie-FrontBack-v2_38
+  - first:
+      213: 1509371144562250115
+    second: Wheelie-FrontBack-v2_39
+  - first:
+      213: 1292829585661248288
+    second: Wheelie-FrontBack-v2_40
+  - first:
+      213: 4676932658314087720
+    second: Wheelie-FrontBack-v2_41
+  - first:
+      213: 1552842280294844663
+    second: Wheelie-FrontBack-v2_42
+  - first:
+      213: 6474754963930935681
+    second: Wheelie-FrontBack-v2_43
+  - first:
+      213: 4136951272051789281
+    second: Wheelie-FrontBack-v2_44
+  - first:
+      213: 3452316302023098512
+    second: Wheelie-FrontBack-v2_45
+  - first:
+      213: 9002892443404628413
+    second: Wheelie-FrontBack-v2_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 377
+        height: 586
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db98c38624872a0800000000000000
+      internalID: -6739563826900255482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 524
+        width: 307
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d49e2a2dd21d650800000000000000
+      internalID: 6255831740093910277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_2
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 971
+        width: 190
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d14a8313ce917960800000000000000
+      internalID: 7598028607034376665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_3
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1038
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2008dc9b2f9a487d0800000000000000
+      internalID: -2917019798664806398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_4
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 971
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33600d6735173a90800000000000000
+      internalID: -7334370140353436868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_5
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 973
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa88ab2d286b56e80800000000000000
+      internalID: -8185936074678564694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_6
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 485
+        width: 373
+        height: 591
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d481f87da6fdf030800000000000000
+      internalID: 3530248907847206097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_7
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 520
+        width: 353
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005dcdfae0cedd7f0800000000000000
+      internalID: -586052828664113920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 680
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d90065bd289ac230800000000000000
+      internalID: 3659904969275869653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_9
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 696
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f622249b438a51d0800000000000000
+      internalID: -3361229811247601932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_10
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 682
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eae3037dd1871230800000000000000
+      internalID: 3609496414478133992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_11
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 674
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be032f5fcb0f26f0800000000000000
+      internalID: -707333631191609676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_12
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 617
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914b7a1d04df1e810800000000000000
+      internalID: 1792992581507331097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_13
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 617
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147b32b9a102ab9b0800000000000000
+      internalID: -5063699532380653759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 586
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f92176b13acde830800000000000000
+      internalID: 4102157150467467765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 548
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dad574e6c353410800000000000000
+      internalID: 1456136498865614171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_16
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 570
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009a03c58cb7f04d0800000000000000
+      internalID: -3166175912547800832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_17
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 558
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f8502a356d2a7b0800000000000000
+      internalID: -5214369763852710084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_18
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 506
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77b0a6f43267f3a0800000000000000
+      internalID: -6631723946664216705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_19
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 540
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9879ce35667560f10800000000000000
+      internalID: 2235570362042324873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_20
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 546
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557f5a2a730ab5b0800000000000000
+      internalID: -5351961383944620715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_21
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 531
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5a5cd3aa32b09b0800000000000000
+      internalID: -5112953737861290547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_22
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 518
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0e5b977df4e2a10800000000000000
+      internalID: 1886533080793342132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_23
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 526
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fe3f41a919b4800800000000000000
+      internalID: 597731466519244616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_24
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 532
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6cda9f257f591e0800000000000000
+      internalID: -2191573707897583932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_25
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 536
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c24e243acb12a50800000000000000
+      internalID: 6494679547032906820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_26
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 534
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14517d5cf064c04f0800000000000000
+      internalID: -861236395176946367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_27
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 536
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c540c23b1a6c22b0800000000000000
+      internalID: -5607990770934987321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_28
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 548
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eadfe810dbc476a0800000000000000
+      internalID: -6452308271483069727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_29
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 526
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bfa6ca95427db70800000000000000
+      internalID: 8923641154221308686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_30
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 526
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb8d3c037d04f810800000000000000
+      internalID: 1798076939005430762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_31
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 530
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e6f004144f44300800000000000000
+      internalID: 235581641614913041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_32
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 531
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246beab0c043d8420800000000000000
+      internalID: 2633818583421859394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_33
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 351
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0452916a1b4ddb00800000000000000
+      internalID: 854922080948474890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_34
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 437
+        width: 31
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f416423983a799760800000000000000
+      internalID: 7465132240748699983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_35
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 0
+        width: 297
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f666893c3917a0f90800000000000000
+      internalID: -6986646992456227217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_36
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 485
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e846c94fcc7c7be0800000000000000
+      internalID: -1478169347946559264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_37
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 0
+        width: 325
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5f6903f76e2770800000000000000
+      internalID: 8587915832975121000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_38
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 503
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a84782daa12d1e0800000000000000
+      internalID: -2174646339056137694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_39
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 0
+        width: 361
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3819bd91f0d52f410800000000000000
+      internalID: 1509371144562250115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_40
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 477
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023447098ad01f110800000000000000
+      internalID: 1292829585661248288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_41
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 478
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d0c39297dc7e040800000000000000
+      internalID: 4676932658314087720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 283
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f88e2d93ddcc8510800000000000000
+      internalID: 1552842280294844663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_43
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181fcc0c553fad950800000000000000
+      internalID: 6474754963930935681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_44
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 72
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed4fbf6347696930800000000000000
+      internalID: 4136951272051789281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_45
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 15
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0908062b26719ef20800000000000000
+      internalID: 3452316302023098512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-FrontBack-v2_46
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 23
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db17e285af2b0fc70800000000000000
+      internalID: 9002892443404628413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wheelie-FrontBack-v2_0: -6739563826900255482
+      Wheelie-FrontBack-v2_1: 6255831740093910277
+      Wheelie-FrontBack-v2_10: 3609496414478133992
+      Wheelie-FrontBack-v2_11: -707333631191609676
+      Wheelie-FrontBack-v2_12: 1792992581507331097
+      Wheelie-FrontBack-v2_13: -5063699532380653759
+      Wheelie-FrontBack-v2_14: 4102157150467467765
+      Wheelie-FrontBack-v2_15: 1456136498865614171
+      Wheelie-FrontBack-v2_16: -3166175912547800832
+      Wheelie-FrontBack-v2_17: -5214369763852710084
+      Wheelie-FrontBack-v2_18: -6631723946664216705
+      Wheelie-FrontBack-v2_19: 2235570362042324873
+      Wheelie-FrontBack-v2_2: 7598028607034376665
+      Wheelie-FrontBack-v2_20: -5351961383944620715
+      Wheelie-FrontBack-v2_21: -5112953737861290547
+      Wheelie-FrontBack-v2_22: 1886533080793342132
+      Wheelie-FrontBack-v2_23: 597731466519244616
+      Wheelie-FrontBack-v2_24: -2191573707897583932
+      Wheelie-FrontBack-v2_25: 6494679547032906820
+      Wheelie-FrontBack-v2_26: -861236395176946367
+      Wheelie-FrontBack-v2_27: -5607990770934987321
+      Wheelie-FrontBack-v2_28: -6452308271483069727
+      Wheelie-FrontBack-v2_29: 8923641154221308686
+      Wheelie-FrontBack-v2_3: -2917019798664806398
+      Wheelie-FrontBack-v2_30: 1798076939005430762
+      Wheelie-FrontBack-v2_31: 235581641614913041
+      Wheelie-FrontBack-v2_32: 2633818583421859394
+      Wheelie-FrontBack-v2_33: 854922080948474890
+      Wheelie-FrontBack-v2_34: 7465132240748699983
+      Wheelie-FrontBack-v2_35: -6986646992456227217
+      Wheelie-FrontBack-v2_36: -1478169347946559264
+      Wheelie-FrontBack-v2_37: 8587915832975121000
+      Wheelie-FrontBack-v2_38: -2174646339056137694
+      Wheelie-FrontBack-v2_39: 1509371144562250115
+      Wheelie-FrontBack-v2_4: -7334370140353436868
+      Wheelie-FrontBack-v2_40: 1292829585661248288
+      Wheelie-FrontBack-v2_41: 4676932658314087720
+      Wheelie-FrontBack-v2_42: 1552842280294844663
+      Wheelie-FrontBack-v2_43: 6474754963930935681
+      Wheelie-FrontBack-v2_44: 4136951272051789281
+      Wheelie-FrontBack-v2_45: 3452316302023098512
+      Wheelie-FrontBack-v2_46: 9002892443404628413
+      Wheelie-FrontBack-v2_5: -8185936074678564694
+      Wheelie-FrontBack-v2_6: 3530248907847206097
+      Wheelie-FrontBack-v2_7: -586052828664113920
+      Wheelie-FrontBack-v2_8: 3659904969275869653
+      Wheelie-FrontBack-v2_9: -3361229811247601932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

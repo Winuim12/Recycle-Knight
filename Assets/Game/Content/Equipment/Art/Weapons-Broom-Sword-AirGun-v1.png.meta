@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 937a56e2d261a3846ae6a68aabcbb8c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2298679186955425097
+    second: Weapons-Broom-Sword-AirGun-v1_0
+  - first:
+      213: -2532240444014484552
+    second: Weapons-Broom-Sword-AirGun-v1_1
+  - first:
+      213: 4273908265368901845
+    second: Weapons-Broom-Sword-AirGun-v1_2
+  - first:
+      213: -3296038721614205467
+    second: Weapons-Broom-Sword-AirGun-v1_3
+  - first:
+      213: 1283939536103813736
+    second: Weapons-Broom-Sword-AirGun-v1_4
+  - first:
+      213: 6390790942038537125
+    second: Weapons-Broom-Sword-AirGun-v1_5
+  - first:
+      213: 3522354542197980444
+    second: Weapons-Broom-Sword-AirGun-v1_6
+  - first:
+      213: 8930304300260008821
+    second: Weapons-Broom-Sword-AirGun-v1_7
+  - first:
+      213: 724216793493599917
+    second: Weapons-Broom-Sword-AirGun-v1_8
+  - first:
+      213: -7738457061199839552
+    second: Weapons-Broom-Sword-AirGun-v1_9
+  - first:
+      213: -5677538344391812403
+    second: Weapons-Broom-Sword-AirGun-v1_10
+  - first:
+      213: -2381513316541430089
+    second: Weapons-Broom-Sword-AirGun-v1_11
+  - first:
+      213: 189825318021110157
+    second: Weapons-Broom-Sword-AirGun-v1_12
+  - first:
+      213: 1478004183725104961
+    second: Weapons-Broom-Sword-AirGun-v1_13
+  - first:
+      213: 4013425782213994756
+    second: Weapons-Broom-Sword-AirGun-v1_14
+  - first:
+      213: 5216032352025915796
+    second: Weapons-Broom-Sword-AirGun-v1_15
+  - first:
+      213: -8848492376303136194
+    second: Weapons-Broom-Sword-AirGun-v1_16
+  - first:
+      213: 7387423794752183320
+    second: Weapons-Broom-Sword-AirGun-v1_17
+  - first:
+      213: -208116674284963856
+    second: Weapons-Broom-Sword-AirGun-v1_18
+  - first:
+      213: 7109692154424965998
+    second: Weapons-Broom-Sword-AirGun-v1_19
+  - first:
+      213: 7048226120284393370
+    second: Weapons-Broom-Sword-AirGun-v1_20
+  - first:
+      213: -412679523456934354
+    second: Weapons-Broom-Sword-AirGun-v1_21
+  - first:
+      213: 3400526445536136333
+    second: Weapons-Broom-Sword-AirGun-v1_22
+  - first:
+      213: 4946877888399338753
+    second: Weapons-Broom-Sword-AirGun-v1_23
+  - first:
+      213: -2283247890352808763
+    second: Weapons-Broom-Sword-AirGun-v1_24
+  - first:
+      213: -8109243131576557828
+    second: Weapons-Broom-Sword-AirGun-v1_25
+  - first:
+      213: -3179149419022914477
+    second: Weapons-Broom-Sword-AirGun-v1_26
+  - first:
+      213: 403209103126600542
+    second: Weapons-Broom-Sword-AirGun-v1_27
+  - first:
+      213: 8283674140343634395
+    second: Weapons-Broom-Sword-AirGun-v1_28
+  - first:
+      213: 2207564815087580372
+    second: Weapons-Broom-Sword-AirGun-v1_29
+  - first:
+      213: -8335115966822741273
+    second: Weapons-Broom-Sword-AirGun-v1_30
+  - first:
+      213: -1902937859994567642
+    second: Weapons-Broom-Sword-AirGun-v1_31
+  - first:
+      213: -4650342929242081803
+    second: Weapons-Broom-Sword-AirGun-v1_32
+  - first:
+      213: -2406218629932414478
+    second: Weapons-Broom-Sword-AirGun-v1_33
+  - first:
+      213: -504746040556662631
+    second: Weapons-Broom-Sword-AirGun-v1_34
+  - first:
+      213: 8485778052963950389
+    second: Weapons-Broom-Sword-AirGun-v1_35
+  - first:
+      213: 8146913757659094726
+    second: Weapons-Broom-Sword-AirGun-v1_36
+  - first:
+      213: -2215943786569812228
+    second: Weapons-Broom-Sword-AirGun-v1_37
+  - first:
+      213: -3652072804716073286
+    second: Weapons-Broom-Sword-AirGun-v1_38
+  - first:
+      213: 9143658804576500132
+    second: Weapons-Broom-Sword-AirGun-v1_39
+  - first:
+      213: -1720250442644082595
+    second: Weapons-Broom-Sword-AirGun-v1_40
+  - first:
+      213: -2893849072273261772
+    second: Weapons-Broom-Sword-AirGun-v1_41
+  - first:
+      213: -8103684653013456446
+    second: Weapons-Broom-Sword-AirGun-v1_42
+  - first:
+      213: -3035020891468911117
+    second: Weapons-Broom-Sword-AirGun-v1_43
+  - first:
+      213: -823265803568795808
+    second: Weapons-Broom-Sword-AirGun-v1_44
+  - first:
+      213: -6769094141792628147
+    second: Weapons-Broom-Sword-AirGun-v1_45
+  - first:
+      213: -9199448474120604685
+    second: Weapons-Broom-Sword-AirGun-v1_46
+  - first:
+      213: 1888847152683870820
+    second: Weapons-Broom-Sword-AirGun-v1_47
+  - first:
+      213: -2547505989580942363
+    second: Weapons-Broom-Sword-AirGun-v1_48
+  - first:
+      213: 5586500037038385545
+    second: Weapons-Broom-Sword-AirGun-v1_49
+  - first:
+      213: -5009471058793822999
+    second: Weapons-Broom-Sword-AirGun-v1_50
+  - first:
+      213: -4105756671586615467
+    second: Weapons-Broom-Sword-AirGun-v1_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 569
+        height: 912
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945df07aa8c86ef10800000000000000
+      internalID: 2298679186955425097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_1
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 463
+        width: 451
+        height: 547
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3a3a88bbcabdcd0800000000000000
+      internalID: -2532240444014484552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_2
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 91
+        width: 603
+        height: 913
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d85be75ce8ff4b30800000000000000
+      internalID: 4273908265368901845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 992
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eda040fe3e1242d0800000000000000
+      internalID: -3296038721614205467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 671
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8623c8a943871d110800000000000000
+      internalID: 1283939536103813736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_5
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 629
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3bdfd7086a0b850800000000000000
+      internalID: 6390790942038537125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_6
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 140
+        width: 359
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1db1bc3bcae1e030800000000000000
+      internalID: 3522354542197980444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_7
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 541
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57324214270deeb70800000000000000
+      internalID: 8930304300260008821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_8
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 553
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6fe8c265fec0a00800000000000000
+      internalID: 724216793493599917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_9
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 541
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cef19d8d4a7b9490800000000000000
+      internalID: -7738457061199839552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_10
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 556
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaddd7e4f45531b0800000000000000
+      internalID: -5677538344391812403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 362
+        width: 116
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b68fa3a14a23fed0800000000000000
+      internalID: -2381513316541430089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_12
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 533
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89160afe1562a200800000000000000
+      internalID: 189825318021110157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_13
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 529
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fd97b69fce28410800000000000000
+      internalID: 1478004183725104961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_14
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 510
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40962412c7d82b730800000000000000
+      internalID: 4013425782213994756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_15
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 527
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4913377d9c1136840800000000000000
+      internalID: 5216032352025915796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_16
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 525
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3213b8a017d33580800000000000000
+      internalID: -8848492376303136194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_17
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 463
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cd8731dc6658660800000000000000
+      internalID: 7387423794752183320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_18
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 501
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7b865ccfe9c1df0800000000000000
+      internalID: -208116674284963856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_19
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 486
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bb1ee7853baa260800000000000000
+      internalID: 7109692154424965998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_20
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 481
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f4e24305450d160800000000000000
+      internalID: 7048226120284393370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_21
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 485
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e954ee82ed54af0800000000000000
+      internalID: -412679523456934354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_22
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 435
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cc08319c8113f20800000000000000
+      internalID: 3400526445536136333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 421
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10de645da37d6a440800000000000000
+      internalID: 4946877888399338753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 414
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc5c5114264050e0800000000000000
+      internalID: -2283247890352808763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_25
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 432
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe5a11265e267f80800000000000000
+      internalID: -8109243131576557828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_26
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 398
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cef3f727461e3d0800000000000000
+      internalID: -3179149419022914477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_27
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 405
+        width: 27
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b90120b8c789500800000000000000
+      internalID: 403209103126600542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_28
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 415
+        width: 83
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9854aedb585f270800000000000000
+      internalID: 8283674140343634395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_29
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 449
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d432fdc088d2ae10800000000000000
+      internalID: 2207564815087580372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_30
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 403
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea08d38038b35c80800000000000000
+      internalID: -8335115966822741273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 381
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cb16939186795e0800000000000000
+      internalID: -1902937859994567642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_32
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 397
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5b6c29eb9a67fb0800000000000000
+      internalID: -4650342929242081803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_33
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 377
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f983fe97e46b9ed0800000000000000
+      internalID: -2406218629932414478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_34
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 361
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990d5de7628cef8f0800000000000000
+      internalID: -504746040556662631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_35
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 259
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fd8b9fd2a83c570800000000000000
+      internalID: 8485778052963950389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_36
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 271
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce530df5e6af0170800000000000000
+      internalID: 8146913757659094726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_37
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 472
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6b54fddd26f31e0800000000000000
+      internalID: -2215943786569812228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_38
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 241
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abea805322b315dc0800000000000000
+      internalID: -3652072804716073286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_39
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 249
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9b722dc3dc4ee70800000000000000
+      internalID: 9143658804576500132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_40
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 221
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50bd7136517028e0800000000000000
+      internalID: -1720250442644082595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_41
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 199
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bfe8dd99bf6d7d0800000000000000
+      internalID: -2893849072273261772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_42
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 205
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c929554ebde98f80800000000000000
+      internalID: -8103684653013456446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_43
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 207
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd2b16549071e5d0800000000000000
+      internalID: -3035020891468911117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_44
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 209
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f2e8e0d1c2394f0800000000000000
+      internalID: -823265803568795808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_45
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 183
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42d5430eb85f02a0800000000000000
+      internalID: -6769094141792628147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_46
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 184
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f338828a5ef45080800000000000000
+      internalID: -9199448474120604685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 483
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aeab25a78863a10800000000000000
+      internalID: 1888847152683870820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_48
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 151
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e319dbbcc075acd0800000000000000
+      internalID: -2547505989580942363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_49
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 151
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98921656f2c378d40800000000000000
+      internalID: 5586500037038385545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_50
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 13
+        width: 425
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e48ef30d98ca7ab0800000000000000
+      internalID: -5009471058793822999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weapons-Broom-Sword-AirGun-v1_51
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 109
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fb3e77f0c6507c0800000000000000
+      internalID: -4105756671586615467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Weapons-Broom-Sword-AirGun-v1_0: 2298679186955425097
+      Weapons-Broom-Sword-AirGun-v1_1: -2532240444014484552
+      Weapons-Broom-Sword-AirGun-v1_10: -5677538344391812403
+      Weapons-Broom-Sword-AirGun-v1_11: -2381513316541430089
+      Weapons-Broom-Sword-AirGun-v1_12: 189825318021110157
+      Weapons-Broom-Sword-AirGun-v1_13: 1478004183725104961
+      Weapons-Broom-Sword-AirGun-v1_14: 4013425782213994756
+      Weapons-Broom-Sword-AirGun-v1_15: 5216032352025915796
+      Weapons-Broom-Sword-AirGun-v1_16: -8848492376303136194
+      Weapons-Broom-Sword-AirGun-v1_17: 7387423794752183320
+      Weapons-Broom-Sword-AirGun-v1_18: -208116674284963856
+      Weapons-Broom-Sword-AirGun-v1_19: 7109692154424965998
+      Weapons-Broom-Sword-AirGun-v1_2: 4273908265368901845
+      Weapons-Broom-Sword-AirGun-v1_20: 7048226120284393370
+      Weapons-Broom-Sword-AirGun-v1_21: -412679523456934354
+      Weapons-Broom-Sword-AirGun-v1_22: 3400526445536136333
+      Weapons-Broom-Sword-AirGun-v1_23: 4946877888399338753
+      Weapons-Broom-Sword-AirGun-v1_24: -2283247890352808763
+      Weapons-Broom-Sword-AirGun-v1_25: -8109243131576557828
+      Weapons-Broom-Sword-AirGun-v1_26: -3179149419022914477
+      Weapons-Broom-Sword-AirGun-v1_27: 403209103126600542
+      Weapons-Broom-Sword-AirGun-v1_28: 8283674140343634395
+      Weapons-Broom-Sword-AirGun-v1_29: 2207564815087580372
+      Weapons-Broom-Sword-AirGun-v1_3: -3296038721614205467
+      Weapons-Broom-Sword-AirGun-v1_30: -8335115966822741273
+      Weapons-Broom-Sword-AirGun-v1_31: -1902937859994567642
+      Weapons-Broom-Sword-AirGun-v1_32: -4650342929242081803
+      Weapons-Broom-Sword-AirGun-v1_33: -2406218629932414478
+      Weapons-Broom-Sword-AirGun-v1_34: -504746040556662631
+      Weapons-Broom-Sword-AirGun-v1_35: 8485778052963950389
+      Weapons-Broom-Sword-AirGun-v1_36: 8146913757659094726
+      Weapons-Broom-Sword-AirGun-v1_37: -2215943786569812228
+      Weapons-Broom-Sword-AirGun-v1_38: -3652072804716073286
+      Weapons-Broom-Sword-AirGun-v1_39: 9143658804576500132
+      Weapons-Broom-Sword-AirGun-v1_4: 1283939536103813736
+      Weapons-Broom-Sword-AirGun-v1_40: -1720250442644082595
+      Weapons-Broom-Sword-AirGun-v1_41: -2893849072273261772
+      Weapons-Broom-Sword-AirGun-v1_42: -8103684653013456446
+      Weapons-Broom-Sword-AirGun-v1_43: -3035020891468911117
+      Weapons-Broom-Sword-AirGun-v1_44: -823265803568795808
+      Weapons-Broom-Sword-AirGun-v1_45: -6769094141792628147
+      Weapons-Broom-Sword-AirGun-v1_46: -9199448474120604685
+      Weapons-Broom-Sword-AirGun-v1_47: 1888847152683870820
+      Weapons-Broom-Sword-AirGun-v1_48: -2547505989580942363
+      Weapons-Broom-Sword-AirGun-v1_49: 5586500037038385545
+      Weapons-Broom-Sword-AirGun-v1_5: 6390790942038537125
+      Weapons-Broom-Sword-AirGun-v1_50: -5009471058793822999
+      Weapons-Broom-Sword-AirGun-v1_51: -4105756671586615467
+      Weapons-Broom-Sword-AirGun-v1_6: 3522354542197980444
+      Weapons-Broom-Sword-AirGun-v1_7: 8930304300260008821
+      Weapons-Broom-Sword-AirGun-v1_8: 724216793493599917
+      Weapons-Broom-Sword-AirGun-v1_9: -7738457061199839552
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

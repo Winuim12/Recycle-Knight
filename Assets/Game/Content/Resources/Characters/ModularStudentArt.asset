@@ -1,0 +1,629 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdcae76479e645941910b40be46bf5af, type: 3}
+  m_Name: ModularStudentArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.ModularStudentArt
+  formatVersion: 2
+  poses:
+  - label: Down_Idle_0
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -922919589, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -317997647, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 545183899, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1504433651, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1245479233, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -2095506804, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Idle_1
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 1451858488, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 199517032, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 2068337196, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 930448578, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1600156626, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 941080730, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Idle_2
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -2002026928, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1002527230, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1028635102, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1823304913, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -220683426, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1382299797, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Idle_3
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 1541839560, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1910302124, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1132392786, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 711980236, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1222984553, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -2067186634, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Walk_0
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -749112703, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 483496013, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 274747568, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -696578289, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1474140955, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1886596055, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Walk_1
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 1113050927, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -364338266, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1732823004, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 692630885, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1323097793, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -90596810, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Walk_2
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -569751917, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1957812711, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -2118323386, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1937159780, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1541363216, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1805689455, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Walk_3
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -1463822171, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -615439171, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 2012353188, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 548864143, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -980422071, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -15001425, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Attack_0
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: -1449274868, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -616672233, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -598581476, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1644804947, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1788690529, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1979116802, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Attack_1
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 940495862, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 613309279, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1486933101, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -462395775, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -71241098, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 21043183, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Attack_2
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 1432755776, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 80153465, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1388305408, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1442393533, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 50368225, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1748507628, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Down_Attack_3
+    texture: {fileID: 2800000, guid: 0c0f1b83021fc3e49b54d9743c9dd29c, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 282.6
+    facing: 0
+    parts:
+    - {fileID: 1904832730, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1113445203, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 1029263677, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1701818269, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: 642902119, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+    - {fileID: -1502554266, guid: 53ee9927333425042b17f8b3c6cf1550, type: 3}
+  - label: Up_Idle_0
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -703516015, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 45057873, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 112471928, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 612679548, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1203606528, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 799270433, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Idle_1
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 2080950396, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1515752935, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -214212758, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1134432117, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -231315742, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1054841745, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Idle_2
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -359820495, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1808560966, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 2134413768, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1113223061, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 397900706, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1958636038, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Idle_3
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -2093811366, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1762230840, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1943192447, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1366085655, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1177923614, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -2144614841, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Walk_0
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 266372426, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -172962764, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1117860471, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1834545886, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1413440540, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1523823785, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Walk_1
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 1975485581, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 529581711, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1587061133, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 413078122, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -430453148, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1716020900, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Walk_2
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -847150027, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 60190070, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1561275528, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1131426711, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1948802374, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1044800849, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Walk_3
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -828617747, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -800175604, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1491691979, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -524425177, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -511168724, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 662171605, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Attack_0
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 632558630, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1260399088, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -980771895, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1238803818, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 2015850465, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1541842634, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Attack_1
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 1158537889, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -655652449, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -2063684381, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -903430121, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1211280060, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 2013685914, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Attack_2
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: -1834023052, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 18431690, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -771003211, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 1761824891, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -927042623, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: 914738245, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Up_Attack_3
+    texture: {fileID: 2800000, guid: 77771304369b68642938e63bc2be2ee6, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 276.8
+    facing: 1
+    parts:
+    - {fileID: 854108480, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1540022437, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1544223968, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1330828752, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1880878506, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+    - {fileID: -1333819023, guid: f4d362265f0ba6547ad67910b05ad4e4, type: 3}
+  - label: Right_Idle_0
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 1579000449, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1910490474, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1570543981, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1773365105, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -587489213, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 2011312943, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Idle_1
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 175659779, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -2092535023, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1563503973, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1931998800, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 2059407514, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1639765513, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Idle_2
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 1938747135, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -274254591, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1201920343, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1027762462, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1665333745, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -227754588, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Idle_3
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 724
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 1619941384, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -2019094024, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -300798897, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1057826205, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1537742987, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1359103406, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Walk_0
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -1713230978, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1689620789, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -647407098, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1167970380, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 177637276, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 94987750, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Walk_1
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -450552977, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1160499162, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -76601303, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -755426382, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 977279156, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1758849734, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Walk_2
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -1061463543, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 178266875, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 286718724, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 178752294, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1917622794, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 2026470982, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Walk_3
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 362
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 1516882277, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1913629282, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 2028511921, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 780475018, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1177504392, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1975269079, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Attack_0
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -650612278, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -1324039684, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 691521678, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1463293695, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 211959196, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 212665830, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Attack_1
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 362
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -743177552, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1835281804, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -158280842, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -215446976, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -2041073694, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -786311315, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Attack_2
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 724
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: 103841170, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1852088729, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 134953302, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1526515449, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1716585706, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -799206407, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  - label: Right_Attack_3
+    texture: {fileID: 2800000, guid: b363a93061fdef94baac0b0e5f53c3fb, type: 3}
+    sourceRect:
+      serializedVersion: 2
+      x: 1086
+      y: 0
+      width: 362
+      height: 362
+    pixelsPerUnit: 275.8
+    facing: 2
+    parts:
+    - {fileID: -1336901914, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: -2141718680, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1461921947, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 899774356, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 2141803928, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+    - {fileID: 1689852224, guid: 968a39c8f656d7d458866e7258ad446a, type: 3}
+  bodyPrefab: {fileID: 6215669200580473326, guid: 2912409366d931b40a897524f5096e6c, type: 3}

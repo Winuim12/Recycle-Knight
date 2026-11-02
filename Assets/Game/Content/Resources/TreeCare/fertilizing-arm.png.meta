@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 10cfbd993546b2244b6b5f328bc92369
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7348098004966267819
+    second: fertilizing-arm_0
+  - first:
+      213: 3336534395491740047
+    second: fertilizing-arm_1
+  - first:
+      213: 6721264348518749646
+    second: fertilizing-arm_2
+  - first:
+      213: -7712692109123661292
+    second: fertilizing-arm_3
+  - first:
+      213: 5707344756330824341
+    second: fertilizing-arm_4
+  - first:
+      213: 3669444835631980243
+    second: fertilizing-arm_5
+  - first:
+      213: 8884615109698715553
+    second: fertilizing-arm_6
+  - first:
+      213: -6036145543278646527
+    second: fertilizing-arm_7
+  - first:
+      213: 3868273235612050058
+    second: fertilizing-arm_8
+  - first:
+      213: -328030734004709725
+    second: fertilizing-arm_9
+  - first:
+      213: -1944957849059189743
+    second: fertilizing-arm_10
+  - first:
+      213: -2927924306613308482
+    second: fertilizing-arm_11
+  - first:
+      213: 1466719881025334374
+    second: fertilizing-arm_12
+  - first:
+      213: 6404004628751940211
+    second: fertilizing-arm_13
+  - first:
+      213: -2886246141944707265
+    second: fertilizing-arm_14
+  - first:
+      213: 7720708376647617995
+    second: fertilizing-arm_15
+  - first:
+      213: 1622914556972940656
+    second: fertilizing-arm_16
+  - first:
+      213: 1895146442694862290
+    second: fertilizing-arm_17
+  - first:
+      213: -7244501002954281376
+    second: fertilizing-arm_18
+  - first:
+      213: -7896982061805569683
+    second: fertilizing-arm_19
+  - first:
+      213: 8247398625245139164
+    second: fertilizing-arm_20
+  - first:
+      213: -152914537101663889
+    second: fertilizing-arm_21
+  - first:
+      213: 6741889576074543749
+    second: fertilizing-arm_22
+  - first:
+      213: -2681887248647912488
+    second: fertilizing-arm_23
+  - first:
+      213: 8320257768809455508
+    second: fertilizing-arm_24
+  - first:
+      213: -5828374014462634173
+    second: fertilizing-arm_25
+  - first:
+      213: -7542169500411017900
+    second: fertilizing-arm_26
+  - first:
+      213: 6972811234678830864
+    second: fertilizing-arm_27
+  - first:
+      213: 9194910456196808189
+    second: fertilizing-arm_28
+  - first:
+      213: -7283009036744529063
+    second: fertilizing-arm_29
+  - first:
+      213: 3115505738546382754
+    second: fertilizing-arm_30
+  - first:
+      213: 6823847894282234522
+    second: fertilizing-arm_31
+  - first:
+      213: -6036795878625912296
+    second: fertilizing-arm_32
+  - first:
+      213: -7738258110474028892
+    second: fertilizing-arm_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fertilizing-arm_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 545
+        width: 273
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554aa3fdbcf460a90800000000000000
+      internalID: -7348098004966267819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 676
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f896820ea50cd4e20800000000000000
+      internalID: 3336534395491740047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 687
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec515fe605ab64d50800000000000000
+      internalID: 6721264348518749646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_3
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 469
+        width: 338
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412d9bde36307f490800000000000000
+      internalID: -7712692109123661292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_4
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 525
+        width: 268
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59289cb21df843f40800000000000000
+      internalID: 5707344756330824341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 561
+        width: 229
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de5cbee2ac7ce230800000000000000
+      internalID: 3669444835631980243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_6
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 436
+        width: 326
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aff8ab9e5e7c4b70800000000000000
+      internalID: 8884615109698715553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_7
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 684
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ba158fb9d4b3ca0800000000000000
+      internalID: -6036145543278646527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_8
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 571
+        width: 257
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82aec6430edea530800000000000000
+      internalID: 3868273235612050058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 602
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a61d3019c9927bf0800000000000000
+      internalID: -328030734004709725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_10
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 575
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c18bf142f1205e0800000000000000
+      internalID: -1944957849059189743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_11
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 233
+        width: 286
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3f41f1b5ced57d0800000000000000
+      internalID: -2927924306613308482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_12
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 519
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ca485f5f5da5410800000000000000
+      internalID: 1466719881025334374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 523
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a77bca7489fd850800000000000000
+      internalID: 6404004628751940211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_14
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 531
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f374b070d6ef1f7d0800000000000000
+      internalID: -2886246141944707265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_15
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 225
+        width: 154
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdc67ccc57752b60800000000000000
+      internalID: 7720708376647617995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_16
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 497
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dbe25e030c58610800000000000000
+      internalID: 1622914556972940656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 223
+        width: 180
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d52c2216a9ec4a10800000000000000
+      internalID: 1895146442694862290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_18
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 252
+        width: 260
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ee2f788bc567b90800000000000000
+      internalID: -7244501002954281376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_19
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 211
+        width: 338
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d697270a7a8486290800000000000000
+      internalID: -7896982061805569683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_20
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 251
+        width: 175
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd018c26a55a47270800000000000000
+      internalID: 8247398625245139164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_21
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 413
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61ef07e90db0edf0800000000000000
+      internalID: -152914537101663889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_22
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 594
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58205d079d0009d50800000000000000
+      internalID: 6741889576074543749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_23
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 225
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d301b0b1c508cad0800000000000000
+      internalID: -2681887248647912488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_24
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 219
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f529dab5e777370800000000000000
+      internalID: 8320257768809455508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_25
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 224
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34756d1c6b47d1fa0800000000000000
+      internalID: -5828374014462634173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_26
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 71
+        width: 276
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455473cacc4d45790800000000000000
+      internalID: -7542169500411017900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_27
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 31
+        width: 295
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01772e8dfd664c060800000000000000
+      internalID: 6972811234678830864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_28
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 80
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdb22bd752ea9f70800000000000000
+      internalID: 9194910456196808189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_29
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95be1ec3edd8dea90800000000000000
+      internalID: -7283009036744529063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_30
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 39
+        width: 282
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a78fb966ff7c3b20800000000000000
+      internalID: 3115505738546382754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_31
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 74
+        width: 281
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a6dfb618d23be50800000000000000
+      internalID: 6823847894282234522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_32
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 43
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ad5f8f12ef83ca0800000000000000
+      internalID: -6036795878625912296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fertilizing-arm_33
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 0
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8f8e06f3f2c9490800000000000000
+      internalID: -7738258110474028892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fertilizing-arm_0: -7348098004966267819
+      fertilizing-arm_1: 3336534395491740047
+      fertilizing-arm_10: -1944957849059189743
+      fertilizing-arm_11: -2927924306613308482
+      fertilizing-arm_12: 1466719881025334374
+      fertilizing-arm_13: 6404004628751940211
+      fertilizing-arm_14: -2886246141944707265
+      fertilizing-arm_15: 7720708376647617995
+      fertilizing-arm_16: 1622914556972940656
+      fertilizing-arm_17: 1895146442694862290
+      fertilizing-arm_18: -7244501002954281376
+      fertilizing-arm_19: -7896982061805569683
+      fertilizing-arm_2: 6721264348518749646
+      fertilizing-arm_20: 8247398625245139164
+      fertilizing-arm_21: -152914537101663889
+      fertilizing-arm_22: 6741889576074543749
+      fertilizing-arm_23: -2681887248647912488
+      fertilizing-arm_24: 8320257768809455508
+      fertilizing-arm_25: -5828374014462634173
+      fertilizing-arm_26: -7542169500411017900
+      fertilizing-arm_27: 6972811234678830864
+      fertilizing-arm_28: 9194910456196808189
+      fertilizing-arm_29: -7283009036744529063
+      fertilizing-arm_3: -7712692109123661292
+      fertilizing-arm_30: 3115505738546382754
+      fertilizing-arm_31: 6823847894282234522
+      fertilizing-arm_32: -6036795878625912296
+      fertilizing-arm_33: -7738258110474028892
+      fertilizing-arm_4: 5707344756330824341
+      fertilizing-arm_5: 3669444835631980243
+      fertilizing-arm_6: 8884615109698715553
+      fertilizing-arm_7: -6036145543278646527
+      fertilizing-arm_8: 3868273235612050058
+      fertilizing-arm_9: -328030734004709725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
