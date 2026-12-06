@@ -4,7 +4,6 @@ namespace RecycleKnight.Prototype
 {
     public static class QuestNavigation
     {
-        private static GUIStyle compactQuestStyle;
         private static Texture2D arrow;
         private static readonly int[] arrowsPerDirection = new int[8];
         private static int arrowFrame = -1;
@@ -19,11 +18,13 @@ namespace RecycleKnight.Prototype
                 if(!string.IsNullOrEmpty(objective)&&UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="HCMUTHome")
                 {
                     float hudScale=Mathf.Clamp(Mathf.Min(Screen.width/960f,Screen.height/720f),.65f,1.15f);
-                    var area=new Rect(12*hudScale,168*hudScale,Mathf.Min(248*hudScale,Screen.width-24*hudScale),86*hudScale);
-                    PixelUITheme.Panel(area);
-                    if(compactQuestStyle==null){compactQuestStyle=new GUIStyle(PixelUITheme.Label(15,true));compactQuestStyle.wordWrap=true;}
-                    compactQuestStyle.fontSize=Mathf.RoundToInt(15*hudScale);
-                    GameLocalization.Label(new Rect(area.x+10*hudScale,area.y+8*hudScale,area.width-20*hudScale,area.height-16*hudScale),objective,compactQuestStyle);
+                    // Sits under the combat card (GameStatusHUD) with the same width and skin.
+                    float width=Mathf.Min(300*hudScale,Screen.width-24*hudScale),textWidth=width-28*hudScale;
+                    float textHeight=Mathf.Max(20*hudScale,HudSkin.TextHeight(objective,textWidth,14*hudScale));
+                    var area=new Rect(12*hudScale,170*hudScale,width,textHeight+22*hudScale);
+                    HudSkin.Panel(area,hudScale);
+                    HudSkin.Label(new Rect(area.x+14*hudScale,area.y+11*hudScale,textWidth,textHeight),objective,14*hudScale,HudSkin.Text,
+                        false,TextAnchor.UpperLeft,true,hudScale);
                 }
                 var camera = Camera.main;
                 if(camera!=null)
@@ -40,7 +41,15 @@ namespace RecycleKnight.Prototype
                         var player=SceneReferences.Find<PlayerMovement2D>();
                         if(player!=null)DrawArrow(camera, player.transform.position, target, scale);
                     }
-                    if(prompt!=null){var p=new Rect(x-100*scale,y+25*scale,200*scale,32*scale);PixelUITheme.Panel(p);GameLocalization.Label(p,prompt,PixelUITheme.Label(Mathf.RoundToInt(15*scale),true,TextAnchor.MiddleCenter));}
+                    if(prompt!=null)
+                    {
+                        // Talk prompts only appear when the player stands next to that person, so anchor the
+                        // tag under the player rather than at the quest target (which can be far away).
+                        var player=SceneReferences.Find<PlayerMovement2D>();
+                        var anchor=player!=null?camera.WorldToScreenPoint(player.transform.position):point;
+                        float px=Mathf.Clamp(anchor.x,28,Screen.width-28),py=Mathf.Clamp(Screen.height-anchor.y+34*scale,60*scale,Screen.height-40*scale);
+                        HudSkin.Tag(new Vector2(px,py),prompt,15*scale,scale,Screen.width);
+                    }
                 }
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}

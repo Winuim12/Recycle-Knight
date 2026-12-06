@@ -60,7 +60,7 @@ namespace RecycleKnight.Prototype
             selectedStop = BusDestinationMenu.Available(3,runState)?3:
                 BusDestinationMenu.Available(2,runState)?2:BusDestinationMenu.Available(1,runState)?1:0;
             message = null; movementWasEnabled = player.enabled;
-            menuOpen = true; player.enabled = false; GameFeedback.Play("open");
+            menuOpen = true; player.enabled = false; GameFeedback.Play("bus-open");
         }
         private void CloseMenu()
         {
@@ -123,8 +123,7 @@ namespace RecycleKnight.Prototype
                     var point = camera.WorldToScreenPoint(transform.position);
                     if (point.z > 0)
                     {
-                        var label = new Rect(point.x / scale - 70, (Screen.height - point.y) / scale - 66, 140, 28);
-                        PixelUITheme.Panel(label); GameLocalization.Label(label, "BUS STOP", PixelUITheme.Label(17, true, TextAnchor.MiddleCenter));
+                        HudSkin.Tag(new Vector2(point.x / scale, (Screen.height - point.y) / scale - 52), "BUS STOP", 17, 1f, Screen.width / scale);
                     }
                 }
                 if (nearby && !boarding && PixelUITheme.Button(new Rect(centre - 200, Screen.height / scale - 84, 400, 48), "Choose destination (E)", 22)) OpenMenu();

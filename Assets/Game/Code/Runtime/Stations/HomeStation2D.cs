@@ -91,7 +91,7 @@ namespace RecycleKnight.Prototype
             if (open || player == null) return;
             var health = player.GetComponent<PlayerHealth2D>(); if (health != null && health.IsDefeated) return;
             movementWasEnabled = player.enabled; player.enabled = false;
-            open = true; visible.Clear(); layout.Clear(); SynchronizeItems(); GameFeedback.Play("open");
+            open = true; visible.Clear(); layout.Clear(); SynchronizeItems(); GameFeedback.Play("recycle-open");
             int paid=runState.SettlePendingRecyclingOutputs();nextRewardSettlement=Time.unscaledTime+.25f;
             if(paid>0)feedback="Saved recycling rewards delivered. Latest: +"+runState.LastRecyclingOutput+".";
         }

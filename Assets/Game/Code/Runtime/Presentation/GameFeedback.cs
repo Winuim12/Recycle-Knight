@@ -9,10 +9,28 @@ namespace RecycleKnight.Prototype
     {
         public enum PlayerCue { Swing, Pickup, Hurt, Defeat }
         private const string PlayerAudioPath = "Audio/Player/";
+        private const string BossAudioPath = "Audio/Boss/";
+        private const string SfxAudioPath = "Audio/Sfx/";
+        // Cues with authored clips in Resources/Audio/Sfx; anything missing falls back to the synthesized beep.
+        private static readonly Dictionary<string, string> AuthoredCues = new Dictionary<string, string>
+        {
+            { "sort", "sort-correct" }, { "inventory-open", "inventory-open" },
+            { "bus-open", "bus-open" }, { "recycle-open", "recycle-open" },
+            { "forge-open", "forge-open" }, { "forge-place", "forge-place" }, { "forge-done", "forge-done" },
+            { "forge-hit-0", "forge-hit-0" }, { "forge-hit-1", "forge-hit-1" }, { "forge-hit-2", "forge-hit-2" },
+        };
         private const string CampusMusicPath = "Audio/Music/campus-trail";
+        // Vocal theme for the title screen and the ending/credits; instrumental loop for gameplay.
+        private const string ThemeMusicPath = "Audio/Music/uom-mam-xanh", GameplayMusicPath = "Audio/Music/midnight-blueprint";
+        // Per-track gain: both songs are mastered near -12 LUFS, so gameplay sits well under effects and dialogue.
+        private const float ThemeGain = .22f, GameplayGain = .10f, FallbackGain = 1f;
+        private const float MusicFadeOut = .8f, MusicFadeIn = 1.4f;
         private const string SfxGainKey = "RecycleKnight.SfxVolume", SfxMuteKey = "RecycleKnight.SfxMuted";
         private const string MusicGainKey = "RecycleKnight.MusicVolume", MusicMuteKey = "RecycleKnight.MusicMuted";
         private const float BaseSfxGain = .32f, BaseMusicGain = .16f;
+        private enum MusicTrack { None, Theme, Gameplay }
+        private MusicTrack currentTrack, wantedTrack;
+        private float trackGain = 1f, musicFade = 1f;
         private static readonly string[] PlayerClips = { "swing", "pickup", "hurt", "defeat" };
         private static GameFeedback instance;
         private readonly Dictionary<string, AudioClip> clips = new Dictionary<string, AudioClip>();
@@ -25,6 +43,8 @@ namespace RecycleKnight.Prototype
         private AudioSource source;
         private AudioSource music;
         private AudioSource playerVoice, footsteps;
+        private AudioSource loop, voice;
+        private bool loopPaused;
         private readonly AudioClip[] playerClips = new AudioClip[4];
         private AudioClip stepA, stepB;
         private PlayerCue currentPlayerCue;
@@ -64,6 +84,8 @@ namespace RecycleKnight.Prototype
             instance.messageUntil = 0f;
             instance.playerVoice.Stop();
             instance.footsteps.Stop();
+            instance.loop.Stop();
+            instance.loopPaused = false;
             InstallSceneHelpers();
         }
 
@@ -90,14 +112,17 @@ namespace RecycleKnight.Prototype
             instance.playerVoice = AddSource(host);
             instance.footsteps = AddSource(host);
             instance.music = AddSource(host);
+            instance.loop = AddSource(host);
+            instance.loop.loop = true;
+            instance.voice = AddSource(host);
             instance.sfxGain = Mathf.Clamp01(PlayerPrefs.GetFloat(SfxGainKey, 1f));
             instance.musicGain = Mathf.Clamp01(PlayerPrefs.GetFloat(MusicGainKey, 1f));
             instance.sfxMuted = PlayerPrefs.GetInt(SfxMuteKey) != 0;
             instance.musicMuted = PlayerPrefs.GetInt(MusicMuteKey) != 0;
-            instance.ApplyLevels();
             instance.music.loop = true;
-            instance.music.clip = GameAssets.Load<AudioClip>(CampusMusicPath) ?? AmbientLoop();
-            instance.music.Play();
+            instance.musicFade = 0f;
+            instance.StartTrack(DesiredTrack());
+            instance.ApplyLevels();
             return instance;
         }
 
@@ -113,8 +138,46 @@ namespace RecycleKnight.Prototype
         {
             source.volume = playerVoice.volume = footsteps.volume = BaseSfxGain * sfxGain;
             source.mute = playerVoice.mute = footsteps.mute = sfxMuted;
-            music.volume = BaseMusicGain * musicGain;
+            loop.volume = BaseSfxGain * sfxGain * .8f;
+            loop.mute = sfxMuted;
+            voice.volume = BaseSfxGain * sfxGain * .6f;
+            voice.mute = sfxMuted;
+            ApplyMusicVolume();
             music.mute = musicMuted;
+        }
+
+        private void ApplyMusicVolume() => music.volume = musicGain * trackGain * musicFade;
+
+        private static MusicTrack DesiredTrack() =>
+            GameFlowUI.IsTitle || EndingComicUI.IsOpen ? MusicTrack.Theme : MusicTrack.Gameplay;
+
+        private void StartTrack(MusicTrack track)
+        {
+            var clip = GameAssets.Load<AudioClip>(track == MusicTrack.Theme ? ThemeMusicPath : GameplayMusicPath);
+            trackGain = track == MusicTrack.Theme ? ThemeGain : GameplayGain;
+            if (clip == null)
+            {
+                // Missing song: keep the original campus loop rather than going silent.
+                clip = GameAssets.Load<AudioClip>(CampusMusicPath) ?? AmbientLoop();
+                trackGain = BaseMusicGain * FallbackGain;
+            }
+            currentTrack = track;
+            if (music.clip != clip) { music.clip = clip; music.Play(); }
+            else if (!music.isPlaying) music.Play();
+        }
+
+        // Crossfade between the theme and the gameplay loop whenever the screen changes.
+        private void UpdateMusic()
+        {
+            wantedTrack = DesiredTrack();
+            float delta = Time.unscaledDeltaTime;
+            if (wantedTrack != currentTrack)
+            {
+                musicFade = Mathf.MoveTowards(musicFade, 0f, delta / MusicFadeOut);
+                if (musicFade <= 0f) StartTrack(wantedTrack);
+            }
+            else musicFade = Mathf.MoveTowards(musicFade, 1f, delta / MusicFadeIn);
+            ApplyMusicVolume();
         }
 
         public static void SetSfx(float volume, bool muted)
@@ -162,7 +225,45 @@ namespace RecycleKnight.Prototype
             var service = Ensure();
             cue = string.IsNullOrEmpty(cue) ? "pickup" : cue;
             if (!service.sfxMuted && service.sfxGain > 0f)
-                service.source.PlayOneShot(service.SyntheticCue(cue));
+                service.source.PlayOneShot(cue.StartsWith("boss") ? service.BossCue(cue) : service.AuthoredCue(cue));
+        }
+
+        private AudioClip AuthoredCue(string cue) =>
+            AuthoredCues.TryGetValue(cue, out var file) ? GameAssets.Load<AudioClip>(SfxAudioPath + file) ?? SyntheticCue(cue) : SyntheticCue(cue);
+
+        // Short dialogue "voice" tick; its own source so the per-speaker pitch never bends other effects.
+        public static void Blip(float pitch)
+        {
+            var audio = Ensure();
+            if (audio.sfxMuted || audio.sfxGain <= 0f) return;
+            var clip = GameAssets.Load<AudioClip>(SfxAudioPath + "dialogue-blip");
+            if (clip == null) return;
+            audio.voice.pitch = Mathf.Clamp(pitch, .5f, 2f);
+            audio.voice.PlayOneShot(clip);
+        }
+
+        // Boss cues are authored clips in Resources/Audio/Boss; the old synthesized beep remains the fallback.
+        private AudioClip BossCue(string cue) =>
+            GameAssets.Load<AudioClip>(BossAudioPath + (cue == "boss" ? "boss-roar" : cue)) ?? SyntheticCue(cue);
+
+        // One looping effect at a time (the boss laser). It pauses with the game and stops on scene load.
+        public static void StartLoop(string cue)
+        {
+            var audio = Ensure();
+            var clip = GameAssets.Load<AudioClip>(BossAudioPath + cue);
+            if (clip == null || (audio.loop.isPlaying && audio.loop.clip == clip)) return;
+            audio.loopPaused = false;
+            audio.loop.clip = clip;
+            audio.loop.Play();
+        }
+
+        public static void StopLoop(string cue = null)
+        {
+            // Never create the service here: callers include OnDisable during scene teardown.
+            if (instance == null || instance.loop == null) return;
+            if (cue != null && (instance.loop.clip == null || instance.loop.clip.name != cue)) return;
+            instance.loop.Stop();
+            instance.loopPaused = false;
         }
 
         private AudioClip SyntheticCue(string cue)
@@ -235,6 +336,13 @@ namespace RecycleKnight.Prototype
 
         private void Update()
         {
+            UpdateMusic();
+            if (loop != null && loop.clip != null)
+            {
+                bool hold = Time.timeScale <= 0f || GameFlowUI.IsBlockingGameplay;
+                if (hold && loop.isPlaying) { loop.Pause(); loopPaused = true; }
+                else if (!hold && loopPaused) { loop.UnPause(); loopPaused = false; }
+            }
             if (GameFlowUI.IsBlockingGameplay) return;
             if (Time.unscaledTime < messageUntil || messages.Count == 0) return;
             message = messages.Dequeue().Text;

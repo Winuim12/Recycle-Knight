@@ -38,6 +38,19 @@ namespace RecycleKnight.Prototype
                 return;
             }
             flashUntil = Time.time + flashDuration;
+            React();
+        }
+
+        // Hit reaction: recoil pose for every target, knockback for ordinary enemies (never the boss).
+        private void React()
+        {
+            var player = SceneReferences.Find<PlayerMovement2D>();
+            Vector2 away = player != null ? (Vector2)(transform.position - player.transform.position) : Vector2.zero;
+            GetComponent<EnemyHitFeedback2D>()?.React(away);
+            if (GetComponent<BossEnemy2D>() != null || GetComponent<Rigidbody2D>() == null) return;
+            var knockback = GetComponent<EnemyKnockback2D>();
+            if (knockback == null) knockback = gameObject.AddComponent<EnemyKnockback2D>();
+            knockback.Push(away);
         }
 
     }

@@ -29,7 +29,9 @@ namespace RecycleKnight.Prototype
             settings = tuning;
         }
 
-        internal void Pulse() => hitTime = Time.unscaledTime;
+        private bool poisonPulse;
+        // Acid/poison damage flashes the border green instead of red.
+        internal void Pulse(bool poison = false) { hitTime = Time.unscaledTime; poisonPulse = poison; }
 
         private bool CanPresent => settings != null && health != null && health.isActiveAndEnabled &&
             Time.timeScale > 0f && !GameFlowUI.IsBlockingGameplay &&
@@ -111,7 +113,7 @@ namespace RecycleKnight.Prototype
                 for (int i = 0; i < bands; i++)
                 {
                     float inset = i * step, spanX = width - 2f * inset, spanY = height - 2f * (inset + step);
-                    var red = new Color(.95f, .05f, .09f, alpha * (1f - .23f * i));
+                    var red = poisonPulse ? new Color(.25f, .85f, .2f, alpha * (1f - .23f * i)) : new Color(.95f, .05f, .09f, alpha * (1f - .23f * i));
                     PixelUITheme.Fill(new Rect(inset, inset, spanX, step), red);
                     PixelUITheme.Fill(new Rect(inset, height - inset - step, spanX, step), red);
                     PixelUITheme.Fill(new Rect(inset, inset + step, step, spanY), red);

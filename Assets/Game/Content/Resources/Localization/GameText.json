@@ -2082,6 +2082,76 @@
       "id": "quest8.boss-destination-unlocked-prepare-your-equipment-then-take",
       "en": "Boss destination unlocked. Prepare your equipment, then take the bus.",
       "vi": "Đã mở điểm đến trùm cuối. Chuẩn bị trang bị rồi lên xe buýt."
+    },
+    {
+      "id": "hud.recycling-points",
+      "en": "Recycling points",
+      "vi": "Điểm tái chế"
+    },
+    {
+      "id": "hud.trash-to-recycle",
+      "en": "Trash to recycle",
+      "vi": "Rác cần tái chế"
+    },
+    {
+      "id": "hud.monsters",
+      "en": "Monsters",
+      "vi": "Quái vật"
+    },
+    {
+      "id": "hud.trash",
+      "en": "Trash",
+      "vi": "Rác"
+    },
+    {
+      "id": "hud.map",
+      "en": "MAP",
+      "vi": "BẢN ĐỒ"
+    },
+    {
+      "id": "hud.location-campus",
+      "en": "HCMUT campus",
+      "vi": "Khuôn viên HCMUT"
+    },
+    {
+      "id": "hud.location-map-1",
+      "en": "Map 1",
+      "vi": "Bản đồ 1"
+    },
+    {
+      "id": "hud.location-map-2",
+      "en": "Map 2",
+      "vi": "Bản đồ 2"
+    },
+    {
+      "id": "hud.location-boss",
+      "en": "Boss arena",
+      "vi": "Đấu trường trùm"
+    },
+    {
+      "id": "hud.compass-n",
+      "en": "N",
+      "vi": "B"
+    },
+    {
+      "id": "hud.compass-e",
+      "en": "E",
+      "vi": "Đ"
+    },
+    {
+      "id": "hud.compass-s",
+      "en": "S",
+      "vi": "N"
+    },
+    {
+      "id": "hud.compass-w",
+      "en": "W",
+      "vi": "T"
+    },
+    {
+      "id": "hud.poisoned",
+      "en": "Poisoned",
+      "vi": "Trúng độc"
     }
   ]
 }

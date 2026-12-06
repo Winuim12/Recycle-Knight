@@ -27,6 +27,10 @@ namespace RecycleKnight.Prototype
         private string armorFeedback;
         private float armorFeedbackUntil;
         public int CurrentHealth { get; private set; }
+        // Last health loss, for HUD damage numbers and poison feedback.
+        public float LastHurtTime { get; private set; } = float.NegativeInfinity;
+        public int LastHurtAmount { get; private set; }
+        public bool LastHurtHazard { get; private set; }
         public int MaximumHealth => maximumHealth;
         public string HealNotice => Time.unscaledTime<healFeedbackUntil?healFeedback:null;
         public int HealAmount=>Mathf.Max(1,healAmount);
@@ -64,7 +68,11 @@ namespace RecycleKnight.Prototype
             var absorbed = runState.AbsorbDamage(amount);
             int previousHealth = CurrentHealth;
             CurrentHealth = Mathf.Max(0, CurrentHealth - (amount - absorbed));
-            if (CurrentHealth < previousHealth) screenFeedback.Pulse();
+            if (CurrentHealth < previousHealth)
+            {
+                LastHurtTime = Time.time; LastHurtAmount = previousHealth - CurrentHealth; LastHurtHazard = hazard;
+                screenFeedback.Pulse(hazard);
+            }
             armorFeedback = absorbed > 0 ? "Armor absorbed " + absorbed + " damage." :
                 "No armor; damage reduced health.";
             armorFeedbackUntil = Time.unscaledTime + 2.5f;
