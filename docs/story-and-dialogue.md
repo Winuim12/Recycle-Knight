@@ -16,7 +16,7 @@ Portraits face the camera and use happy or concerned/frown expressions. Their mo
 
 ## Opening comic
 
-Wordless cartoon illustration on white pages, without the station-menu grey container. Frames reveal sequentially one second apart. Next appears after a further second once the page's frames are visible; the full-page monster reveal uses separate man/monster/background layers. The first-launch seen preference is separate from campaign progress.
+Wordless cartoon illustration on white pages. Frames reveal sequentially one second apart. Next appears after a further second once the page's frames are visible. The full-page monster reveal uses separate man, monster and background layers. The comic plays on each New Game after character selection. Finish or press Esc to proceed to campus. You can also replay it from the title menu.
 
 | Page | Frames / action |
 | --- | --- |

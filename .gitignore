@@ -14,6 +14,11 @@
 /ReviewForDeletion/
 /tmp/
 
+# Local coursework source, build tools and exported Prism copies.
+/GDD/
+/Tools/GDD/
+/exports/Prism/
+
 # IDE-generated state/project files.
 /.vs/
 /.idea/

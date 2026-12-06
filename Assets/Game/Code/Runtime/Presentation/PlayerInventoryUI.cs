@@ -142,7 +142,7 @@ namespace RecycleKnight.Prototype
                 var color=GUI.color;GUI.color=new Color(.7f,.7f,.7f,.6f);
                 HudArt.Draw(new Rect(rect.center.x-27,rect.y+13,54,54),kind=="weapon"?HudArt.Icon.Attack:HudArt.Icon.EmptyShield);GUI.color=color;
             }
-            GUI.Label(new Rect(rect.x,rect.yMax-24,rect.width,22),kind.ToUpperInvariant(),PixelUITheme.Label(15,true,TextAnchor.MiddleCenter));
+            GameLocalization.Label(new Rect(rect.x,rect.yMax-24,rect.width,22),kind.ToUpperInvariant(),PixelUITheme.Label(15,true,TextAnchor.MiddleCenter));
             if(GUI.Button(rect,GUIContent.none,GUIStyle.none))
             {
                 if(selectedKey!=null&&(selectedKind=="weapon"||selectedKind=="armor"))
@@ -168,7 +168,7 @@ namespace RecycleKnight.Prototype
                 var panel=new Rect((Screen.width/scale-1240)/2,(Screen.height/scale-780)/2,1240,780);
                 PixelUITheme.Fill(new Rect(0,0,Screen.width/scale,Screen.height/scale),new Color(0,0,0,.8f));
                 PixelUITheme.Panel(panel);
-                GUI.Label(new Rect(panel.x+18,panel.y+9,900,40),"INVENTORY",PixelUITheme.Label(30,true));
+                GameLocalization.Label(new Rect(panel.x+18,panel.y+9,900,40),"INVENTORY",PixelUITheme.Label(30,true));
                 if(PixelUITheme.Button(new Rect(panel.xMax-94,panel.y+12,76,32),"Close"))Close();
                 hover=null;
                 var left=new Rect(panel.x+12,panel.y+60,286,674);PixelUITheme.Panel(left);
@@ -184,14 +184,14 @@ namespace RecycleKnight.Prototype
                 Stat(new Rect(left.x+12,left.y+408,262,34),"ARMOR",state.EquippedArmorRemaining+" / "+state.EquippedArmorCapacity);
                 Equipment(new Rect(left.x+14,left.y+456,122,108),"weapon");
                 Equipment(new Rect(left.x+150,left.y+456,122,108),"armor");
-                GUI.Label(new Rect(left.x+12,left.y+578,262,40),"Recycling points: "+state.CleanupPoints,PixelUITheme.Label(17));
+                GameLocalization.Label(new Rect(left.x+12,left.y+578,262,40),"Recycling points: "+state.CleanupPoints,PixelUITheme.Label(17));
                 if(selectedKey=="golden-apple"||selectedKey=="diamond-apple")
                 {if(PixelUITheme.Button(new Rect(left.x+12,left.y+622,262,36),selectedKey=="diamond-apple"?"Eat diamond apple":"Eat golden apple",18)){UseSelected();if(!open)return;}}
-                else GUI.Label(new Rect(left.x+12,left.y+622,262,40),"Click equipped item to unequip.",PixelUITheme.Label(15));
+                else GameLocalization.Label(new Rect(left.x+12,left.y+622,262,40),"Click equipped item to unequip.",PixelUITheme.Label(15));
                 DrawBag(new Rect(panel.x+310,panel.y+60,918,330),"TRASH BAG",trash,ref trashScroll);
                 DrawBag(new Rect(panel.x+310,panel.y+404,918,330),"BACKPACK",backpack,ref backpackScroll);
-                GUI.Label(new Rect(panel.x+18,panel.yMax-38,1000,28),hover??feedback,PixelUITheme.Label(16));
-                GUI.Label(new Rect(panel.xMax-164,panel.yMax-38,145,28),"E / Esc: Close",PixelUITheme.Label(16,true));
+                GameLocalization.Label(new Rect(panel.x+18,panel.yMax-38,1000,28),hover??feedback,PixelUITheme.Label(16));
+                GameLocalization.Label(new Rect(panel.xMax-164,panel.yMax-38,145,28),"E / Esc: Close",PixelUITheme.Label(16,true));
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
         }
@@ -199,12 +199,12 @@ namespace RecycleKnight.Prototype
         {
             PixelUITheme.Slot(rect);
             HudArt.Draw(new Rect(rect.x+6,rect.y+4,26,26),label=="HP"?HudArt.Icon.Heart:label=="DAMAGE"?HudArt.Icon.Attack:HudArt.Icon.Shield);
-            GUI.Label(new Rect(rect.x+38,rect.y+4,72,28),label,PixelUITheme.Label(16,true));
-            GUI.Label(new Rect(rect.x+110,rect.y+4,rect.width-116,28),value,PixelUITheme.Label(Mathf.Clamp(240/Mathf.Max(1,value.Length),10,18),true,TextAnchor.UpperRight));
+            GameLocalization.Label(new Rect(rect.x+38,rect.y+4,105,28),label,PixelUITheme.Label(15,true));
+            GameLocalization.Label(new Rect(rect.x+143,rect.y+4,rect.width-149,28),value,PixelUITheme.Label(Mathf.Clamp(185/Mathf.Max(1,value.Length),10,18),true,TextAnchor.UpperRight));
         }
         private void DrawBag(Rect panel,string title,List<InventorySlotView> items,ref Vector2 scroll)
         {
-            PixelUITheme.Panel(panel);GUI.Label(new Rect(panel.x+12,panel.y+7,panel.width-24,28),title,PixelUITheme.Label(23,true));
+            PixelUITheme.Panel(panel);GameLocalization.Label(new Rect(panel.x+12,panel.y+7,panel.width-24,28),title,PixelUITheme.Label(23,true));
             float cell=(panel.width-42)/10;float viewportHeight=cell*3;
             var viewport=new Rect(panel.x+10,panel.y+44,panel.width-20,viewportHeight);
             int rows=Mathf.Max(3,Mathf.CeilToInt(items.Count/10f));
@@ -223,9 +223,9 @@ namespace RecycleKnight.Prototype
                     if(item.key==selectedKey)PixelUITheme.Fill(new Rect(rect.x+3,rect.y+3,rect.width-6,rect.height-6),new Color32(195,209,177,255));
                     DrawIcon(new Rect(rect.x+7,rect.y+5,rect.width-14,rect.height-12),item);
                     var countRect=new Rect(rect.xMax-43,rect.yMax-24,40,21);
-                    PixelUITheme.Fill(countRect,PixelUITheme.PanelColor);GUI.Label(countRect,item.count.ToString(),PixelUITheme.Label(16,true,TextAnchor.MiddleRight));
+                    PixelUITheme.Fill(countRect,PixelUITheme.PanelColor);GameLocalization.Label(countRect,item.count.ToString(),PixelUITheme.Label(16,true,TextAnchor.MiddleRight));
                     if(state.Inventory.WeaponKey==item.key||state.Inventory.ArmorKey==item.key)
-                        GUI.Label(new Rect(rect.x+4,rect.y+3,70,20),"Equipped",PixelUITheme.Label(11,true));
+                        GameLocalization.Label(new Rect(rect.x+4,rect.y+3,70,20),"Equipped",PixelUITheme.Label(11,true));
                     if(rect.Contains(Event.current.mousePosition))hover=item.name+" × "+item.count;
                     if(GUI.Button(rect,GUIContent.none,GUIStyle.none))Select(item);
                 }
@@ -248,7 +248,7 @@ namespace RecycleKnight.Prototype
             if(item.icon=="legacy-treatment"){HudArt.Draw(rect,HudArt.Icon.Treatment);return;}
             // Future crafting/material icons are not fabricated from the review screenshot.
             string caption=item.name??item.icon??"Item";
-            GUI.Label(rect,caption,PixelUITheme.Label(13,true,TextAnchor.MiddleCenter));
+            GameLocalization.Label(rect,caption,PixelUITheme.Label(13,true,TextAnchor.MiddleCenter));
         }
         private static void DrawSprite(Rect rect,Sprite sprite)
         {

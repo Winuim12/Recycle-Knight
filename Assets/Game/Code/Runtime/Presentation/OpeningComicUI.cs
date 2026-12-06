@@ -1,18 +1,20 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 namespace RecycleKnight.Prototype
 {
-    // Presentation only: local intro preference never creates or resets a campaign.
+    // Presentation only; a caller may continue its flow after the comic closes.
     [DefaultExecutionOrder(-1100),DisallowMultipleComponent]
     public sealed class OpeningComicUI : MonoBehaviour
     {
-        private const string SeenKey="RecycleKnight.OpeningComic.v1.Seen";
+        private const string LegacySeenKey="RecycleKnight.OpeningComic.v1.Seen";
         private static OpeningComicUI instance;
         private OpeningComicArt art;
         private Material manMaterial,monsterMaterial;
         private bool open,oldCursorVisible;
+        private Action completed;
         private CursorLockMode oldCursorLock;
         private float oldTimeScale,pageElapsed;
         private bool pagePresented;
@@ -20,29 +22,34 @@ namespace RecycleKnight.Prototype
         private static readonly int[] PageStarts={0,3,6,8};
         private static readonly int[] PageCounts={3,3,1,3};
         public static bool IsOpen=>instance!=null&&instance.open;
-        public static bool HasSeen=>PlayerPrefs.GetInt(SeenKey,0)==1;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetStatics()=>instance=null;
         private void Awake()
         {
+            if(PlayerPrefs.HasKey(LegacySeenKey))
+            {
+                PlayerPrefs.DeleteKey(LegacySeenKey);
+                PlayerPrefs.Save();
+            }
             instance=this;art=OpeningComicArt.Load();
             if(art!=null&&art.actorMaterial!=null)
             {manMaterial=new Material(art.actorMaterial);monsterMaterial=new Material(art.actorMaterial);}
             SceneManager.sceneLoaded+=SceneLoaded;
         }
         private void SceneLoaded(Scene scene,LoadSceneMode mode)
-        {if(open&&scene.name!="TitleMenu")Close(false);}
-        public static void TryFirstLaunch()
-        {if(!HasSeen&&!GameFlowUI.SuppressStory)Show();}
-        public static void Show()
+        {if(open&&mode==LoadSceneMode.Single)Close(false);}
+        public static bool Show(Action onFinished=null)
         {
-            if(instance==null||IsOpen||EndingComicUI.IsOpen||!GameFlowUI.IsTitle||TravelTransitionUI.IsLoading)return;
+            if(instance==null||!instance.isActiveAndEnabled||IsOpen||EndingComicUI.IsOpen||
+                !GameFlowUI.IsTitle||TravelTransitionUI.IsLoading)return false;
             if(instance.art==null||!instance.art.IsReady)
-            {Debug.LogWarning("Opening comic resources are unavailable; title menu remains usable.");return;}
+            {Debug.LogWarning("Opening comic resources are unavailable; title menu remains usable.");return false;}
             instance.oldTimeScale=Time.timeScale;instance.oldCursorVisible=Cursor.visible;instance.oldCursorLock=Cursor.lockState;
+            instance.completed=onFinished;
             instance.open=true;instance.page=0;instance.ResetPageClock();instance.inputFrame=Time.frameCount;
             Time.timeScale=0;Cursor.lockState=CursorLockMode.None;Cursor.visible=true;
+            return true;
         }
         private bool ConsumeInput()
         {if(inputFrame==Time.frameCount)return false;inputFrame=Time.frameCount;return true;}
@@ -66,12 +73,13 @@ namespace RecycleKnight.Prototype
         }
         private void Back()
         {if(!ConsumeInput()||page==0)return;page--;ResetPageClock();}
-        private void Close(bool remember)
+        private void Close(bool finish)
         {
             if(!open)return;open=false;
-            if(remember){PlayerPrefs.SetInt(SeenKey,1);PlayerPrefs.Save();}
+            var callback=completed;completed=null;
             Time.timeScale=oldTimeScale;Cursor.lockState=oldCursorLock;Cursor.visible=oldCursorVisible;
             PlayerInventoryUI.SuppressForFrame();
+            if(finish)callback?.Invoke();
         }
         private void Skip(){if(ConsumeInput())Close(true);}
         private void Update()
@@ -124,7 +132,7 @@ namespace RecycleKnight.Prototype
                     PixelUITheme.Fill(new Rect(button.x+2,button.y+2,Mathf.Max(0,button.width-4),Mathf.Max(0,button.height-4)),new Color(1,1,1,pop*.96f));
                     var label=PixelUITheme.Label(Mathf.RoundToInt(17*uiScale),true,TextAnchor.MiddleCenter);label.wordWrap=false;
                     var color=GUI.color;GUI.color=new Color(1,1,1,pop);
-                    if(GUI.Button(button,page==PageCounts.Length-1?"Finish ›":"Next ›",label))Advance();GUI.color=color;
+                    if(GUI.Button(button,GameLocalization.Resolve(page==PageCounts.Length-1?"Finish ›":"Next ›"),label))Advance();GUI.color=color;
                 }
             }
             finally{GUI.matrix=priorMatrix;GUI.color=priorColor;GUI.depth=priorDepth;GUI.enabled=priorEnabled;}
@@ -161,7 +169,6 @@ namespace RecycleKnight.Prototype
             if(swallow>=.3f)Actor(monster,art.monster,opacity,monsterMaterial);
         }
         #if UNITY_EDITOR
-        public static void ForgetFirstLaunch(){PlayerPrefs.DeleteKey(SeenKey);PlayerPrefs.Save();}
         public static void CloseForVerification(){if(instance!=null)instance.Close(false);}
         #endif
         private void OnDisable(){if(open)Close(false);}

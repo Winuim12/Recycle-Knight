@@ -11,7 +11,7 @@ namespace RecycleKnight.Prototype
         private readonly List<int> triangles=new List<int>(3072);
         private Mesh mesh;
         private MeshRenderer visual;
-        private static readonly Color Red=new Color(.95f,.15f,.25f,1);
+        private static readonly Color Red=new Color(1f,.44f,.48f,1);
         private static readonly Color Cyan=new Color(.12f,.88f,1,1);
         private static readonly Color Violet=new Color(.72f,.35f,1,1);
         public static BossAttackWarning2D Create(Transform owner,string label,int order)
@@ -47,57 +47,71 @@ namespace RecycleKnight.Prototype
             visual.enabled=vertices.Count>0;
         }
         public void Hide(){if(visual!=null)visual.enabled=false;}
-        public void Slam(Vector2 centre,float radius,float phase)
+        public void Slam(Vector2 centre, float radius, float stroke, float opacity)
         {
-            Begin();phase=Mathf.Clamp01(phase);float pulse=.78f+.22f*Mathf.Sin(phase*Mathf.PI*4);
-            const int segments=48;
-            for(int i=0;i<segments;i++)
+            Begin();
+            const int segments = 96;
+            float innerRadius = Mathf.Max(0f, radius - stroke);
+            var color = Alpha(Red, opacity);
+            for (int i = 0; i < segments; i++)
             {
-                float a=i*Mathf.PI*2/segments,b=(i+1)*Mathf.PI*2/segments;
-                var da=new Vector2(Mathf.Cos(a),Mathf.Sin(a));var db=new Vector2(Mathf.Cos(b),Mathf.Sin(b));
-                Triangle(centre,centre+da*radius,centre+db*radius,Alpha(Red,.12f+phase*.10f));
-                // Fixed damage boundary; contrasting segments and interior cracks distinguish slam from a beam lane.
-                Quad(centre+da*(radius-.14f),centre+da*radius,centre+db*radius,centre+db*(radius-.14f),Alpha(i%4==0?Color.white:Red,pulse));
-                float inner=radius*(.82f-.55f*phase);
-                Quad(centre+da*(inner-.035f),centre+da*inner,centre+db*inner,centre+db*(inner-.035f),Alpha(Color.white,.45f));
-            }
-            for(int i=0;i<6;i++)
-            {
-                float a=(i*60+15)*Mathf.Deg2Rad;var direction=new Vector2(Mathf.Cos(a),Mathf.Sin(a));var side=new Vector2(-direction.y,direction.x);
-                var start=centre+direction*radius*.32f;var bend=centre+direction*radius*.62f+side*.16f;var end=centre+direction*radius*.9f;
-                Strip(start,bend,.045f,Alpha(Red,.55f));Strip(bend,end,.045f,Alpha(Color.white,.45f));
+                float a = i * 2f * Mathf.PI / segments;
+                float b = (i + 1) * 2f * Mathf.PI / segments;
+                var da = new Vector2(Mathf.Cos(a), Mathf.Sin(a));
+                var db = new Vector2(Mathf.Cos(b), Mathf.Sin(b));
+                Quad(centre + da * innerRadius, centre + da * radius,
+                    centre + db * radius, centre + db * innerRadius, color);
             }
             Finish();
         }
-        public void Lane(Vector2 origin,Vector2 end,float width,float phase,bool beam)
+
+        public void Fan(Vector2 origin, Vector2 aim, Rect bounds, float spread, float reach,
+            float stroke, float fillOpacity, float boundaryOpacity)
         {
-            Begin();var offset=end-origin;float length=offset.magnitude;if(length<.01f){Hide();return;}
-            var direction=offset/length;var side=new Vector2(-direction.y,direction.x);float half=width*.5f;
-            phase=Mathf.Clamp01(phase);var accent=beam?Violet:Cyan;
-            Strip(origin,end,width,Alpha(accent,.12f+.10f*phase));
-            if(beam)
+            Begin();
+            float startAngle = Mathf.Atan2(aim.y, aim.x) * Mathf.Rad2Deg - spread * .5f;
+            int segments = Mathf.Max(1, Mathf.CeilToInt(spread / 3f));
+            var first = FanEnd(origin, bounds, startAngle, reach);
+            var previous = first;
+            var fill = Alpha(Cyan, fillOpacity);
+            for (int i = 1; i <= segments; i++)
             {
-                // Rails and striped fill remain inside the exact damaging beam width.
-                float rail=.045f;
-                Strip(origin+side*(half-rail*.5f),end+side*(half-rail*.5f),rail,Alpha(Color.white,.7f));
-                Strip(origin-side*(half-rail*.5f),end-side*(half-rail*.5f),rail,Alpha(Violet,.9f));
-                for(float d=.15f;d<length-.35f;d+=.7f)
-                    Quad(origin+direction*d+side*half,origin+direction*(d+.12f)+side*half,
-                        origin+direction*(d+.34f)-side*half,origin+direction*(d+.22f)-side*half,
-                        Alpha(Color.white,.30f+.35f*phase));
+                var next = FanEnd(origin, bounds, startAngle + spread * i / segments, reach);
+                Triangle(origin, previous, next, fill);
+                previous = next;
             }
-            else
-            {
-                // Cyan dashes show the committed straight flight paths; white arrowheads show travel direction.
-                for(float d=0;d<length;d+=.7f)
-                    Strip(origin+direction*d,origin+direction*Mathf.Min(length,d+.4f),width,Alpha(Cyan,.7f+.25f*phase));
-                for(float d=.9f;d<length-.2f;d+=1.8f)
-                {
-                    var tip=origin+direction*d;
-                    Triangle(tip,tip-direction*.25f+side*half*.85f,tip-direction*.25f-side*half*.85f,Alpha(Color.white,.95f));
-                }
-            }
-            Strip(end-direction*Mathf.Min(.06f,length),end,width,Alpha(Color.white,.9f));
+
+            var boundary = Alpha(Cyan, boundaryOpacity);
+            AddDashes(origin, first, stroke, boundary);
+            if (spread > 0f) AddDashes(origin, previous, stroke, boundary);
+            Finish();
+        }
+
+        private static Vector2 FanEnd(Vector2 origin, Rect bounds, float angle, float reach) =>
+            origin + Vector2.ClampMagnitude(BossBeam2D.RayEnd(bounds, origin, angle) - origin, reach);
+
+        private void AddDashes(Vector2 origin, Vector2 end, float stroke, Color color)
+        {
+            var offset = end - origin;
+            float length = offset.magnitude;
+            if (length < .01f) return;
+            var direction = offset / length;
+            for (float distance = 0f; distance < length; distance += .7f)
+                Strip(origin + direction * distance,
+                    origin + direction * Mathf.Min(length, distance + .4f), stroke, color);
+        }
+
+        public void BeamEdges(Vector2 origin, Vector2 end, float beamWidth, float stroke, float opacity)
+        {
+            Begin();
+            var offset = end - origin;
+            if (offset.sqrMagnitude < .0001f) { Hide(); return; }
+            stroke = Mathf.Min(stroke, beamWidth * .5f);
+            var direction = offset.normalized;
+            var edge = new Vector2(-direction.y, direction.x) * ((beamWidth - stroke) * .5f);
+            var color = Alpha(Violet, opacity);
+            Strip(origin + edge, end + edge, stroke, color);
+            Strip(origin - edge, end - edge, stroke, color);
             Finish();
         }
         private void OnDisable()=>Hide();

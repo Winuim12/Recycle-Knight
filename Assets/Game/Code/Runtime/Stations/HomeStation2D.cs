@@ -104,7 +104,8 @@ namespace RecycleKnight.Prototype
             }
         }
         private static bool SameItem(CleanupProgress2D.CollectedWaste a, CleanupProgress2D.CollectedWaste b)
-            => a.ItemId == b.ItemId && a.DisplayName == b.DisplayName && a.Category == b.Category;
+            => a.ItemId == b.ItemId && a.DisplayName == b.DisplayName && a.Category == b.Category &&
+                a.SpriteVariant == b.SpriteVariant;
         private void SynchronizeItems()
         {
             // Debug inventory restore or another bag mutation can replace the list while the menu is open.
@@ -180,14 +181,14 @@ namespace RecycleKnight.Prototype
             Vector2 centre = BagOrigin + layout.Position(index);
             var rect = new Rect(centre.x - 40, centre.y - 40, 80, 80);
             var item = visible[index].Item;
-            if (art != null) RecyclingStationArt.Draw(rect, art.trash, art.TrashUV(item.Category, item.DisplayName));
-            else GUI.Label(rect, "?", Text(30, true, TextAnchor.MiddleCenter));
+            if (art != null) RecyclingStationArt.Draw(rect, art.trash, art.TrashUV(item));
+            else GameLocalization.Label(rect, "?", Text(30, true, TextAnchor.MiddleCenter));
         }
         private void DrawOverlay()
         {
             var panel = Panel;
             Fill(new Rect(0, 0, Screen.width / Scale, Screen.height / Scale), new Color(0, 0, 0, .55f)); PixelUITheme.Panel(panel);
-            GUI.Label(new Rect(panel.x + 28, panel.y + 14, 800, 38), "RECYCLING STATION", Text(27, true));
+            GameLocalization.Label(new Rect(panel.x + 28, panel.y + 14, 800, 38), "RECYCLING STATION", Text(27, true));
             if (PixelUITheme.Button(new Rect(panel.xMax - 116, panel.y + 18, 88, 34), "Close")) { Close(); return; }
             if(runState.AutosorterBuilt)
             {
@@ -199,15 +200,15 @@ namespace RecycleKnight.Prototype
             {
                 var image = BinImageRect(i);
                 if (art != null) RecyclingStationArt.Draw(image, art.bins, art.BinUV(i));
-                else { PixelUITheme.Slot(image); GUI.Label(image, BinNames[i], Text(17, true, TextAnchor.MiddleCenter)); }
-                GUI.Label(new Rect(image.x, panel.y + 374, image.width, 24), BinNames[i], Text(17, true, TextAnchor.MiddleCenter));
+                else { PixelUITheme.Slot(image); GameLocalization.Label(image, BinNames[i], Text(17, true, TextAnchor.MiddleCenter)); }
+                GameLocalization.Label(new Rect(image.x, panel.y + 374, image.width, 24), BinNames[i], Text(17, true, TextAnchor.MiddleCenter));
                 var bar = new Rect(image.x + 20, panel.y + 404, image.width - 40, 22);
                 if(Bins[i]==WasteCategory.Other)
-                    GUI.Label(bar,"Recycling points: "+runState.CleanupPoints,Text(17,true,TextAnchor.MiddleCenter));
+                    GameLocalization.Label(bar,"Recycling points: "+runState.CleanupPoints,Text(17,true,TextAnchor.MiddleCenter));
                 else
                 {
                     PixelUITheme.Progress(bar, runState.RecyclingFill(Bins[i]) / (float)PrototypeRunState.RecyclingBinCapacity);
-                    GUI.Label(bar, runState.RecyclingFill(Bins[i]) + " / " + PrototypeRunState.RecyclingBinCapacity, Text(16, true, TextAnchor.MiddleCenter));
+                    GameLocalization.Label(bar, runState.RecyclingFill(Bins[i]) + " / " + PrototypeRunState.RecyclingBinCapacity, Text(16, true, TextAnchor.MiddleCenter));
                 }
                 int pending = runState.PendingRecyclingRewards(Bins[i]);
                 DrawRewardPreview(image,i,pending);
@@ -223,8 +224,8 @@ namespace RecycleKnight.Prototype
             if(QuestTwoHome2D.SortingActive&&visible.Count>0)
             {int selected=layout.Held>=0?layout.Held:0;guideBin=(int)visible[selected].Item.Category;}
             if(guideBin>=0&&guideBin<Bins.Length)Outline(BinRect(guideBin),new Color(.2f,.85f,1));
-            if(!string.IsNullOrEmpty(feedback))GUI.Label(new Rect(panel.x + 180, panel.y + 738, 880, 32), feedback, Text(16, false, TextAnchor.MiddleCenter));
-            GUI.Label(new Rect(panel.x + 28, panel.y + 738, 145, 26), "E / Esc: close", Text(15));
+            if(!string.IsNullOrEmpty(feedback))GameLocalization.Label(new Rect(panel.x + 180, panel.y + 738, 880, 32), feedback, Text(16, false, TextAnchor.MiddleCenter));
+            GameLocalization.Label(new Rect(panel.x + 28, panel.y + 738, 145, 26), "E / Esc: close", Text(15));
         }
         private void DrawRewardPreview(Rect image,int index,int pending)
         {
@@ -240,8 +241,8 @@ namespace RecycleKnight.Prototype
                 materialArt?.DrawMaterial(new Rect(image.center.x+4,y,28,28),second);
             }
             if(Bins[index]==WasteCategory.Other&&runState.PendingOtherWasteItems>0)
-                GUI.Label(new Rect(image.x,y+25,image.width,20),"Saved item credits: "+runState.PendingOtherWasteItems,Text(12,true,TextAnchor.MiddleCenter));
-            else if(pending>0)GUI.Label(new Rect(image.x,y+25,image.width,20),"Queued outputs: "+pending,Text(12,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(image.x,y+25,image.width,20),"Saved item credits: "+runState.PendingOtherWasteItems,Text(12,true,TextAnchor.MiddleCenter));
+            else if(pending>0)GameLocalization.Label(new Rect(image.x,y+25,image.width,20),"Queued outputs: "+pending,Text(12,true,TextAnchor.MiddleCenter));
         }
         private void AutoSortDisplayedBatch()
         {

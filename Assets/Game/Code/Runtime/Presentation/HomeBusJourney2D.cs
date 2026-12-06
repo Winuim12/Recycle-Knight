@@ -168,7 +168,7 @@ namespace RecycleKnight.Prototype
                 GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);
                 float width=Screen.width/scale,height=Screen.height/scale;
                 var area=new Rect(width*.5f-220,height-72,440,52);PixelUITheme.Panel(area);
-                GUI.Label(new Rect(area.x+10,area.y+7,420,38),caption,PixelUITheme.Label(20,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(area.x+10,area.y+7,420,38),caption,PixelUITheme.Label(20,true,TextAnchor.MiddleCenter));
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
         }

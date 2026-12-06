@@ -91,8 +91,8 @@ namespace RecycleKnight.Prototype
                     {
                         var heading=PixelUITheme.Label(Mathf.Max(16,Mathf.RoundToInt(Mathf.Min(40*scale,draw.width*.05f))),true,TextAnchor.MiddleCenter);
                         var message=PixelUITheme.Label(Mathf.Max(12,Mathf.RoundToInt(Mathf.Min(23*scale,draw.width*.033f))),false,TextAnchor.MiddleCenter);
-                        GUI.Label(new Rect(draw.x+draw.width*.06f,draw.y+draw.height*.06f,draw.width*.88f,draw.height*.13f),"Thank you for playing!",heading);
-                        GUI.Label(new Rect(draw.x+draw.width*.08f,draw.y+draw.height*.2f,draw.width*.84f,draw.height*.19f),"Please don't litter.\nSort your waste and recycle whenever you can.",message);
+                        GameLocalization.Label(new Rect(draw.x+draw.width*.06f,draw.y+draw.height*.06f,draw.width*.88f,draw.height*.13f),"Thank you for playing!",heading);
+                        GameLocalization.Label(new Rect(draw.x+draw.width*.08f,draw.y+draw.height*.2f,draw.width*.84f,draw.height*.19f),"Please don't litter.\nSort your waste and recycle whenever you can.",message);
                     }
                     GUI.color=Color.white;
                 }
@@ -105,7 +105,7 @@ namespace RecycleKnight.Prototype
                     PixelUITheme.Fill(new Rect(button.x+2,button.y+2,w-4,h-4),new Color(1,1,1,pop*.96f));
                     GUI.color=new Color(1,1,1,pop);
                     var label=PixelUITheme.Label(Mathf.RoundToInt(17*scale),true,TextAnchor.MiddleCenter);label.wordWrap=false;
-                    if(GUI.Button(button,page==2?(returnHome?"Return to campus":"Close preview"):"Next ›",label))Advance();
+                    if(GUI.Button(button,GameLocalization.Resolve(page==2?(returnHome?"Return to campus":"Close preview"):"Next ›"),label))Advance();
                 }
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;GUI.enabled=enabled;}

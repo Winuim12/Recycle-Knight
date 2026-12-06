@@ -29,10 +29,8 @@ namespace RecycleKnight.Prototype
             var camera=Camera.main;
             if(camera!=null)
             {
-                // Reserve the existing 316-reference-pixel player HUD; the combat floor must never sit under it.
-                float guiScale=Mathf.Min(Screen.width/960f,Screen.height/540f);
-                float sidebar=Mathf.Clamp(328f*guiScale/Mathf.Max(1,Screen.width),0.2f,0.46f);
-                camera.rect=new Rect(sidebar,0,1-sidebar,1);
+                // The compact HUD overlays the world; the old reserved sidebar left a black strip.
+                camera.rect=new Rect(0,0,1,1);
                 // Keep a usable horizontal view on narrow windows without returning to full-arena framing.
                 camera.orthographicSize=Mathf.Max(cameraHalfHeight,4.5f/Mathf.Max(.1f,camera.aspect));
                 if(cameraTarget==null)
@@ -49,7 +47,7 @@ namespace RecycleKnight.Prototype
                 cameraPositioned=true;
             }
         }
-        private Vector3 Constrain(Vector3 position,Camera camera)
+        internal Vector3 Constrain(Vector3 position,Camera camera)
         {
             float halfY=camera.orthographicSize,halfX=halfY*camera.aspect;
             position.x=bounds.width<=halfX*2f?bounds.center.x:Mathf.Clamp(position.x,bounds.xMin+halfX,bounds.xMax-halfX);

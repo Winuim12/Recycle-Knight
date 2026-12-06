@@ -1,6 +1,6 @@
 # Testing, debug tools and builds
 
-Current guide: 2026-11-02. This document explains how to verify the game; it does not declare unperformed manual tests passed. The latest evidence and remaining checks are in [final batch verification](art/final-batch-verification-01.md).
+This document describes verification and outstanding manual checks. See the [task tracker](../TASK_TRACKER.md) for the latest task-specific evidence.
 
 ## Safe test setup
 
@@ -25,7 +25,7 @@ Maintained tools live under **Recycle Knight → Debug**. Menu actions enable on
 | Quest 7 / Quest 8 | Preview destination gates, victory requirements and boss briefing |
 | Opening Comic / Ending Comic | Replay specific presentation pages without using a full campaign run |
 
-Debug menu source: `Assets/Game/Code/Editor/Diagnostics`. These Editor tools are excluded from player builds. Runtime debug overlay switches are Editor-only; default HUD must stay uncluttered. Existing focused guides such as [crafting debug](crafting-debug.md) and [autosorter debug](autosorter-debug.md) provide further controls.
+Debug menu source: `Assets/Game/Code/Editor/Diagnostics`. These tools and runtime debug overlay switches are Editor-only.
 
 ## Maintained automated entry points
 
@@ -56,7 +56,7 @@ See [Tools/Validation/README](../Tools/Validation/README.md). One-off `*-diagnos
 
 The final batch recorded 11,345 contract assertions, 276 accelerated campaign assertions, 76 systems assertions, 190 presentation assertions/42 captures and 4,048 animation checks/32 camera renders. Direct entries, source references and seed repeatability passed. These are different suites; do not sum them into a claim of that many distinct gameplay scenarios.
 
-The campaign driver grants ingredients, positions the player, accelerates dialogue and resolves combat via handlers; teleported escort following changes test-player collision. It proves integration, not normal combat difficulty or every physical route. Female ran New Game through ending; male Q1–Q3 ran in the preceding attempt and Q4–ending resumed that saved checkpoint. Read the [report](art/final-batch-verification-01.md) before quoting coverage.
+The campaign driver grants ingredients, positions the player, accelerates dialogue and resolves combat via handlers. The female run covered New Game through ending. The male run covered Q1–Q3, then resumed the checkpoint for Q4–ending. Normal combat difficulty and physical routes still need manual tests.
 
 ## Manual acceptance still required
 
@@ -72,6 +72,6 @@ Standalone rendering and normal window-close were observed; keyboard automation 
 
 ## Windows export
 
-Use Unity Build Profiles with the five production scenes in campaign order, or the maintained `build-windows.cs` entry. Keep Development Build off for the release candidate. The latest recorded lossless LZ4HC export is approximately **412 MB** in `Builds/Refactored/Windows-LZ4HC` with zero build errors/warnings.
+Use Unity Build Profiles with the five production scenes in campaign order, or the maintained `build-windows.cs` entry. Keep Development Build off for the release candidate. The historical lossless LZ4HC export was approximately **412 MB**. The existing 2026-11-02 standalone output is in the local `ReviewForDeletion/2026-12-06/Builds/` folder. Build current source to obtain a fresh candidate.
 
 Distribute the full output directory, including `RecycleKnight.exe`, its data folder and adjacent required DLLs. Do not commit local builds to the source repository. This size is a measured candidate, not a guarantee for later exports. Use a release download separately when publishing a playable build.

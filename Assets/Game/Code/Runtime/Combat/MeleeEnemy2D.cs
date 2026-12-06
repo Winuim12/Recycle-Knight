@@ -20,6 +20,7 @@ namespace RecycleKnight.Prototype
         private SpriteRenderer spriteRenderer;
         private Color originalColor;
         private EnemyNavigation2D navigation;
+        private bool trackAcrossArena;
         public Vector2 Facing { get; private set; } = Vector2.down;
         public bool IsWindingUp => state == State.WindingUp;
         public bool IsRecovering => state == State.Recovering;
@@ -28,6 +29,7 @@ namespace RecycleKnight.Prototype
 
         public void SetPlayer(PlayerHealth2D target) => player = target;
         public void SetDamage(int amount) => damage = Mathf.Max(1, amount);
+        internal void EnableArenaTracking() => trackAcrossArena = true;
 
         private void Awake()
         {
@@ -63,7 +65,7 @@ namespace RecycleKnight.Prototype
                 if (stateTimeLeft > 0f) return;
                 state = State.Chasing;
             }
-            if (distance > detectionRange) return;
+            if (!trackAcrossArena && distance > detectionRange) return;
             if (distance <= attackRange && CanReachPlayer())
             {
                 if (offset.sqrMagnitude > 0.01f) Facing = offset.normalized;

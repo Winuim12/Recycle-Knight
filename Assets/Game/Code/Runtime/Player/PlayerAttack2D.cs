@@ -90,11 +90,11 @@ namespace RecycleKnight.Prototype
                 equipmentWeapon=item.id;equipmentDirection=movement.FacingDirection.normalized;
                 equipmentStarted=Time.time;equipmentPending=true;contactAt=Time.time+.12f;
                 nextAttackTime=Time.time+(item.id=="air-gun"?.5f:cooldown);
-                GameFeedback.Play("swing");return;
+                GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Swing);return;
             }
             equipmentWeapon=null;
             nextAttackTime = Time.time + cooldown;
-            GameFeedback.Play("swing");
+            GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Swing);
             GetComponent<PrototypeVisuals2D>()?.ShowSwing();
             var direction = movement.FacingDirection.normalized;
             var origin = (Vector2)transform.position;

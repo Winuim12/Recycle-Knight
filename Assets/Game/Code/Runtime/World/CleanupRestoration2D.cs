@@ -52,7 +52,7 @@ namespace RecycleKnight.Prototype
             var scale = Mathf.Max(0.01f, Mathf.Min(Screen.width / 960f, Screen.height / 540f));
             var old = GUI.matrix; GUI.matrix = Matrix4x4.Scale(Vector3.one * scale);
             var panel=new Rect(12,Screen.height/scale-72,248,60);PixelUITheme.Panel(panel);
-            GUI.Label(new Rect(panel.x+10,panel.y+8,panel.width-20,panel.height-16),"Restored " + Mathf.FloorToInt(Displayed * 100) + "%\nSeed " + map.Layout.Seed,PixelUITheme.Label(14,true));
+            GameLocalization.Label(new Rect(panel.x+10,panel.y+8,panel.width-20,panel.height-16),"Restored " + Mathf.FloorToInt(Displayed * 100) + "%\nSeed " + map.Layout.Seed,PixelUITheme.Label(14,true));
             GUI.matrix = old;
         }
     }

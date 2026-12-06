@@ -16,6 +16,7 @@ namespace RecycleKnight.Prototype
         private string page = "main";
         private string storyText;
         private string saveMessage;
+        private bool newCampaignUnavailable;
         private bool canContinue;
         private bool showCreditsAtTitle;
         private float volume;
@@ -62,13 +63,13 @@ namespace RecycleKnight.Prototype
         {
             paused = story = victory = victoryPending = confirmLeave = confirmNew = false;
             page = "main";
+            newCampaignUnavailable = false;
             Time.timeScale = 1f;
             if (scene.name == "TitleMenu")
             {
                 page = showCreditsAtTitle ? "credits" : "main";
                 showCreditsAtTitle = false;
                 RefreshContinue();
-                OpeningComicUI.TryFirstLaunch();
                 return;
             }
             // Scene-entry introductions are handled by the quest/dialogue system.
@@ -168,13 +169,26 @@ namespace RecycleKnight.Prototype
 
         private void StartCampaign(bool resume)
         {
-            var state = PrototypeRunState.GetOrCreate();
+            if (!IsTitle || confirmNew || OpeningComicUI.IsOpen || EndingComicUI.IsOpen || TravelTransitionUI.IsLoading) return;
             if (resume)
             {
                 if (!GameSave.TryLoad(out var save, out saveMessage)) { RefreshContinue(); return; }
-                state.Restore(save);
+                PrototypeRunState.GetOrCreate().Restore(save);
+                Time.timeScale = 1f;
+                TravelTransitionUI.Begin("HCMUTHome");
+                return;
             }
-            else { state.NewCampaign(selectedFemale); introductions.Clear(); }
+
+            bool female = selectedFemale;
+            newCampaignUnavailable = !Application.CanStreamedLevelBeLoaded("HCMUTHome") ||
+                !OpeningComicUI.Show(() => CommitNewCampaign(female));
+        }
+
+        private void CommitNewCampaign(bool female)
+        {
+            if (!isActiveAndEnabled || !IsTitle || TravelTransitionUI.IsLoading) return;
+            PrototypeRunState.GetOrCreate().NewCampaign(female);
+            introductions.Clear();
             Time.timeScale = 1f;
             TravelTransitionUI.Begin("HCMUTHome");
         }
@@ -207,24 +221,24 @@ namespace RecycleKnight.Prototype
             PixelUITheme.Panel(panel);
             var heading=PixelUITheme.Label(27,true,TextAnchor.MiddleCenter);
             var text=PixelUITheme.Label(17);
-            GUI.Label(new Rect(panel.x + 25f, panel.y + 18f, 610f, 45f),
+            GameLocalization.Label(new Rect(panel.x + 25f, panel.y + 18f, 610f, 45f),
                 victory ? "THE CITY CAN BREATHE AGAIN" : story ? "RECYCLE KNIGHT" :
                 IsTitle ? "RECYCLE KNIGHT" : "PAUSED", heading);
 
             if (story)
             {
-                GUI.Label(new Rect(panel.x + 35f, panel.y + 84f, 590f, 305f), storyText, text);
+                GameLocalization.Label(new Rect(panel.x + 35f, panel.y + 84f, 590f, 305f), storyText, text);
                 if (Button(panel, 410f, "Continue (E / Enter)")) story = false;
             }
             else if (victory)
             {
-                GUI.Label(new Rect(panel.x + 35f, panel.y + 90f, 590f, 220f),
+                GameLocalization.Label(new Rect(panel.x + 35f, panel.y + 90f, 590f, 220f),
                     "Together, the HCMUT volunteer group cleared both cleanup areas and defeated the giant waste spirit.\n\nEvery small act of collection and careful sorting made the difference. The city still needs care, and now the team is ready.\n\nCampaign complete. Your progress has been saved.", text);
                 if (Button(panel, 340f, "See the ending (E)")) BeginEnding();
             }
             else if (confirmNew || confirmLeave)
             {
-                GUI.Label(new Rect(panel.x + 40f, panel.y + 120f, 580f, 140f), confirmNew ?
+                GameLocalization.Label(new Rect(panel.x + 40f, panel.y + 120f, 580f, 140f), confirmNew ?
                     "Start a new campaign? This replaces your saved campaign progress." :
                     "Return to title? Banked progress is saved. The unfinished map and its unsorted pickups will reset.", text);
                 if (Button(panel, 300f, "Confirm"))
@@ -236,23 +250,17 @@ namespace RecycleKnight.Prototype
             }
             else if (page == "controls")
             {
-                GUI.Label(new Rect(panel.x + 35f, panel.y + 90f, 590f, 300f),
-                    "WASD  -  Move\nRight mouse  -  Collect nearby trash with the grabber\nSpace / Left mouse  -  Swing in your last movement direction\nE  -  Bus, collection station, completed-map return\n1 / 2 / 3  -  Select bus destination; Enter to travel\nH  -  Heal with an organic treatment charge\nF  -  Talk near the student group at home\nLeft mouse drag  -  Sort an item into a labeled bin\nEsc  -  Close an interaction or pause\n\nClear every enemy AND every waste item before returning.", text);
+                GameLocalization.Label(new Rect(panel.x + 35f, panel.y + 90f, 590f, 300f),
+                    "WASD  -  Move\nRight mouse  -  Collect nearby trash with the grabber\nSpace / Left mouse  -  Swing in your last movement direction\nE  -  Bus, collection station, completed-map return\n1 / 2 / 3  -  Select an unlocked bus destination; click Travel\nH  -  Heal with an organic treatment charge\nF  -  Talk near the student group at home\nLeft mouse drag  -  Sort an item into a labeled bin\nEsc  -  Close an interaction or pause\n\nClear every enemy AND every waste item before returning.", text);
                 if (Button(panel, 410f, "Back")) page = "main";
             }
             else if (page == "settings")
             {
-                GUI.Label(new Rect(panel.x + 45f, panel.y + 110f, 570f, 32f), "Master volume", text);
-                var nextVolume = GUI.HorizontalSlider(new Rect(panel.x + 45f, panel.y + 160f, 570f, 25f), volume, 0f, 1f);
-                if (Mathf.Abs(nextVolume - volume) > 0.001f)
-                { volume = nextVolume; AudioListener.volume = volume; PlayerPrefs.SetFloat("RecycleKnight.Volume", volume); }
-                GUI.Label(new Rect(panel.x + 45f, panel.y + 195f, 570f, 32f), Mathf.RoundToInt(volume * 100f) + "%", text);
-                if(PixelUITheme.Button(new Rect(panel.x+45,panel.y+255,570,38),Screen.fullScreen?"Fullscreen: On":"Fullscreen: Off",19))Screen.fullScreen=!Screen.fullScreen;
-                if (Button(panel, 410f, "Back")) { PlayerPrefs.Save(); page = "main"; }
+                DrawSettings(new Rect(panel.x+45,panel.y+104,570,36));
             }
             else if (page == "credits")
             {
-                GUI.Label(new Rect(panel.x + 35f, panel.y + 100f, 590f, 240f),
+                GameLocalization.Label(new Rect(panel.x + 35f, panel.y + 100f, 590f, 240f),
                     "Recycle Knight\nA Unity game-programming assignment prototype\n\nSetting: HCMUT student environmental volunteers\nDesign: supplied Game Design Document\nPrototype visuals and audio: generated in project code\n\nThank you for playing and caring for the environment.", text);
                 if (Button(panel, 410f, "Back")) page = "main";
             }
@@ -260,7 +268,7 @@ namespace RecycleKnight.Prototype
             {
                 if (IsTitle)
                 {
-                    GUI.Label(new Rect(panel.x + 35f, panel.y + 67f, 590f, 35f), "Collect. Sort. Prepare. Restore.", text);
+                    GameLocalization.Label(new Rect(panel.x + 35f, panel.y + 67f, 590f, 35f), "Collect. Sort. Prepare. Restore.", text);
                     if (Button(panel, 115f, "New Game")) { if (canContinue) confirmNew = true; else StartCampaign(false); }
                     var enabled = GUI.enabled;
                     GUI.enabled = enabled && canContinue;
@@ -283,7 +291,7 @@ namespace RecycleKnight.Prototype
                     Application.Quit();
                     #endif
                 }
-                GUI.Label(new Rect(panel.x + 30f, panel.y + 448f, 600f, 30f),
+                GameLocalization.Label(new Rect(panel.x + 30f, panel.y + 448f, 600f, 30f),
                     GameSave.LastError ?? saveMessage ?? "Progress saves when you return, sort, upgrade, or spend a resource.",PixelUITheme.Label(13));
             }
             GUI.color = color;
@@ -305,11 +313,11 @@ namespace RecycleKnight.Prototype
                 float scale=Mathf.Max(.01f,Mathf.Min(Screen.width/960f,Screen.height/540f));
                 GUI.matrix=Matrix4x4.TRS(new Vector3((Screen.width-960*scale)*.5f,(Screen.height-540*scale)*.5f,0),Quaternion.identity,Vector3.one*scale);
                 if(titleBackground!=null)GUI.DrawTexture(new Rect(0,0,960,540),titleBackground,ScaleMode.ScaleToFit);
-                else GUI.Label(new Rect(180,50,600,80),"RECYCLE KNIGHT",PixelUITheme.Label(48,true,TextAnchor.MiddleCenter));
+                else GameLocalization.Label(new Rect(180,50,600,80),"RECYCLE KNIGHT",PixelUITheme.Label(48,true,TextAnchor.MiddleCenter));
                 if(page=="main"&&!confirmNew)
                 {
                     if(PixelUITheme.Button(new Rect(390,230,180,46),"Start Game",22))
-                    {selectedFemale=false;if(canContinue)confirmNew=true;else page="character";}
+                    {selectedFemale=false;newCampaignUnavailable=false;if(canContinue)confirmNew=true;else page="character";}
                     GUI.enabled=enabled&&canContinue;
                     if(PixelUITheme.Button(new Rect(390,288,180,46),"Continue",22))StartCampaign(true);
                     GUI.enabled=enabled;
@@ -328,15 +336,15 @@ namespace RecycleKnight.Prototype
                     if(!canContinue||!string.IsNullOrEmpty(GameSave.LastError))
                     {
                         PixelUITheme.Panel(new Rect(298,458,364,29));
-                        GUI.Label(new Rect(306,461,348,22),GameSave.LastError??"No saved campaign to continue",PixelUITheme.Label(13,false,TextAnchor.MiddleCenter));
+                        GameLocalization.Label(new Rect(306,461,348,22),GameSave.LastError??"No saved campaign to continue",PixelUITheme.Label(13,false,TextAnchor.MiddleCenter));
                     }
                     return;
                 }
                 var panel=new Rect(205,202,550,310);PixelUITheme.Panel(panel);
-                GUI.Label(new Rect(225,216,510,36),confirmNew?"Start a new campaign?":page=="character"?"CHOOSE YOUR CHARACTER":page=="settings"?"SETTINGS":page=="controls"?"CONTROLS":"CREDITS",PixelUITheme.Label(25,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(225,216,510,36),confirmNew?"Start a new campaign?":page=="character"?"CHOOSE YOUR CHARACTER":page=="settings"?"SETTINGS":page=="controls"?"CONTROLS":"CREDITS",PixelUITheme.Label(25,true,TextAnchor.MiddleCenter));
                 if(confirmNew)
                 {
-                    GUI.Label(new Rect(239,273,482,84),"This replaces your saved campaign progress. Continue keeps your existing campaign.",PixelUITheme.Label(20));
+                    GameLocalization.Label(new Rect(239,273,482,84),"This replaces your saved campaign progress. Continue keeps your existing campaign.",PixelUITheme.Label(20));
                     if(PixelUITheme.Button(new Rect(239,419,226,48),"Choose Character",20)){confirmNew=false;page="character";}
                     if(PixelUITheme.Button(new Rect(495,419,226,48),"Cancel",20))confirmNew=false;
                 }
@@ -349,25 +357,84 @@ namespace RecycleKnight.Prototype
                     if(PixelUITheme.Button(new Rect(495,386,226,34),"Female student",16,selectedFemale))selectedFemale=true;
                     if(PixelUITheme.Button(new Rect(239,439,226,44),"Start Game",20))StartCampaign(false);
                     if(PixelUITheme.Button(new Rect(495,439,226,44),"Back",20))page="main";
+                    if(newCampaignUnavailable)
+                        GameLocalization.Label(new Rect(239,485,482,20),"New game is unavailable. Try again.",
+                            PixelUITheme.Label(14,true,TextAnchor.MiddleCenter));
                 }
                 else if(page=="settings")
                 {
-                    GUI.Label(new Rect(239,265,482,32),"Master volume: "+Mathf.RoundToInt(volume*100)+"%",PixelUITheme.Label(20));
-                    float next=GUI.HorizontalSlider(new Rect(239,312,482,28),volume,0,1);
-                    if(!Mathf.Approximately(next,volume)){volume=next;AudioListener.volume=volume;PlayerPrefs.SetFloat("RecycleKnight.Volume",volume);}
-                    if(PixelUITheme.Button(new Rect(239,356,482,40),Screen.fullScreen?"Fullscreen: On":"Fullscreen: Off",20))Screen.fullScreen=!Screen.fullScreen;
-                    if(PixelUITheme.Button(new Rect(339,444,282,42),"Back",20)){PlayerPrefs.Save();page="main";}
+                    DrawSettings(new Rect(239,260,482,36));
                 }
                 else
                 {
                     string body=page=="controls"?
-                        "WASD: move   |   Left click / Space: attack\nRight click: collect nearby trash\nE: interact / return; inventory at school only\n1 / 2 / 3: bus destination   |   Enter: travel\nDrag items to sort or prepare crafting\nEsc: close or pause":
+                        "WASD: move   |   Left click / Space: attack\nRight click: collect nearby trash\nE: interact / return; inventory at school only\n1 / 2 / 3: select bus destination   |   Click Travel to board\nDrag items to sort or prepare crafting\nEsc: close or pause":
                         "Recycle Knight\nA Unity game-programming assignment\nHCMUT environmental volunteers\nOriginal game artwork and generated pixel art\n\nThank you for playing!";
-                    GUI.Label(new Rect(235,267,490,167),body,PixelUITheme.Label(18));
+                    GameLocalization.Label(new Rect(235,267,490,167),body,PixelUITheme.Label(18));
                     if(PixelUITheme.Button(new Rect(339,454,282,38),"Back",20))page="main";
                 }
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;GUI.enabled=enabled;}
+        }
+        private void DrawSettings(Rect row)
+        {
+            float next = DrawVolume(row, "Master volume", volume);
+            if (!Mathf.Approximately(next, volume))
+            {
+                volume = next;
+                AudioListener.volume = volume;
+                PlayerPrefs.SetFloat("RecycleKnight.Volume", volume);
+            }
+            row.y += 42;
+            DrawAudioChannel(row, "Sound effects", GameFeedback.SfxVolume, GameFeedback.SfxMuted, GameFeedback.SetSfx);
+            row.y += 42;
+            DrawAudioChannel(row, "Music", GameFeedback.MusicVolume, GameFeedback.MusicMuted, GameFeedback.SetMusic);
+            row.y += 46;
+            DrawLanguageOptions(row);
+            row.y += 54;
+            float buttonWidth = (row.width - 12) / 2;
+            if (PixelUITheme.Button(new Rect(row.x,row.y,buttonWidth,row.height),
+                Screen.fullScreen ? "Fullscreen: On" : "Fullscreen: Off", 18))
+                Screen.fullScreen = !Screen.fullScreen;
+            if (PixelUITheme.Button(new Rect(row.xMax-buttonWidth,row.y,buttonWidth,row.height), "Back", 18))
+            {
+                PlayerPrefs.Save();
+                page = "main";
+            }
+        }
+
+        private static float DrawVolume(Rect row, string label, float value)
+        {
+            GameLocalization.Label(new Rect(row.x,row.y,147,row.height),label,
+                PixelUITheme.Label(17,true,TextAnchor.MiddleLeft));
+            float next = GUI.HorizontalSlider(new Rect(row.x+151,row.y+11,row.width-294,20),value,0f,1f);
+            GUI.Label(new Rect(row.xMax-139,row.y,50,row.height),Mathf.RoundToInt(next*100)+"%",
+                PixelUITheme.Label(16,false,TextAnchor.MiddleRight));
+            return next;
+        }
+
+        private static void DrawAudioChannel(Rect row, string label, float volume, bool muted,
+            System.Action<float,bool> apply)
+        {
+            float next = DrawVolume(row,label,volume);
+            bool toggle = PixelUITheme.Button(new Rect(row.xMax-80,row.y+2,80,row.height-4),
+                muted ? "Unmute" : "Mute", 15, muted);
+            if (toggle || !Mathf.Approximately(next,volume)) apply(next,muted^toggle);
+        }
+
+        private static void DrawLanguageOptions(Rect row)
+        {
+            const float labelWidth = 140, gap = 8;
+            float buttonWidth = (row.width - labelWidth - 2 * gap) / 2;
+            GUI.Label(new Rect(row.x, row.y, labelWidth, row.height),
+                GameLocalization.Text("settings.language", "Language"), PixelUITheme.Label(19, true, TextAnchor.MiddleLeft));
+            float x = row.x + labelWidth + gap;
+            if (PixelUITheme.Button(new Rect(x, row.y, buttonWidth, row.height), "English", 17,
+                GameLocalization.Language == GameLanguage.English))
+                GameLocalization.SetLanguage(GameLanguage.English);
+            if (PixelUITheme.Button(new Rect(x + buttonWidth + gap, row.y, buttonWidth, row.height), "Tiếng Việt", 17,
+                GameLocalization.Language == GameLanguage.Vietnamese))
+                GameLocalization.SetLanguage(GameLanguage.Vietnamese);
         }
     }
 }

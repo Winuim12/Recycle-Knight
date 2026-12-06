@@ -106,7 +106,7 @@ namespace RecycleKnight.Prototype
             }
             var style=selected?selectedButtonStyle:buttonStyle;
             style.fontSize = size;
-            return GUI.Button(rect, label, style);
+            return GUI.Button(rect, GameLocalization.Resolve(label), style);
         }
     }
 }

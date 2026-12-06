@@ -10,6 +10,7 @@ namespace RecycleKnight.Prototype
         public string id;
         public string name;
         public int category;
+        public WasteSpriteVariant spriteVariant;
     }
 
     [Serializable]

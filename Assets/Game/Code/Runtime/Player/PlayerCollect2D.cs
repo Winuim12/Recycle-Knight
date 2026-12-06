@@ -111,7 +111,7 @@ namespace RecycleKnight.Prototype
                 if (SceneReferences.Find<ProceduralCleanupMap2D>() != null) CleanupRecoveryEffect2D.Spawn(target.transform.position);
                 if (held != null) Destroy(held);
                 target.gameObject.SetActive(false);
-                GameFeedback.Play("pickup");
+                GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Pickup);
                 GameFeedback.Notify("Collected " + target.DisplayName + " — sort it at home.");
             }
             if (elapsed >= Duration) Cancel();

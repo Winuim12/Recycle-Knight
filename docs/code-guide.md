@@ -62,6 +62,8 @@ Paths below are relative to `Assets/Game/Code/Runtime`.
 | Quests | `Quests/QuestOneController.cs`, `QuestOneHome2D.cs` through `QuestEightHome2D.cs`, `QuestOneProgress.cs` | Runtime scene installation, independent quest steps and unlock gates |
 | NPC dialogue/routes | `Quests/QuestDialogueUI.cs`, `GuideRoute2D.cs`, guide/An/Châu animation components | Expression/mouth presentation, input ownership, collision-aware escort/build routes |
 | HUD/comics | `Presentation/MiniMapHUD2D.cs`, `OpeningComicUI.cs`, `EndingComicUI.cs`, `PixelUITheme.cs` | Minimap, timed frame reveals and consistent IMGUI styling |
+| Localization | `Presentation/GameLocalization.cs`, `Assets/Game/Content/Resources/Localization/GameText.json` | EN/VI catalog, presentation text lookup, interpolation and language preference |
+| Audio | `Presentation/GameFeedback.cs`, `Assets/Game/Content/Resources/Audio/` | Persistent *Campus Trail* music loop, synthesized world and menu cues, imported player sounds, and independent SFX/music settings |
 | Scenery | `World/CampusProp2D.cs`, `ObstacleOcclusion2D.cs`, `OcclusionSceneSystem2D.cs`, `StreetTraffic2D.cs` | Feet/depth conventions, obscuration fade and harmless traffic |
 
 Do not use an old plan's pre-refactor path to recreate a second copy of a class.
@@ -69,6 +71,8 @@ Do not use an old plan's pre-refactor path to recreate a second copy of a class.
 ## Runtime installation and input ownership
 
 Several systems bootstrap through `RuntimeInitializeOnLoadMethod` and scene-loaded callbacks. An empty-looking scene hierarchy in Edit mode does not mean a runtime HUD/rig is missing. Inspect the live instance before adding duplicates. `QuestOneController` waits for loading/comic completion before installing home guidance or Map 1 teaching.
+
+`GameFlowUI` owns New Game confirmation and save initialization. It hands a one-shot continuation to `OpeningComicUI` after character selection. Finish or Skip consumes that continuation. The title replay calls the comic independently and cancellation clears any pending continuation.
 
 Interactions coordinate through gameplay-blocking flags, dialogue/cinematic status and `PlayerInventoryUI.SuppressForFrame()`. Preserve station/conversation priority over inventory and map-return priority over incidental interactions. Home intentionally does not require `PlayerHealth2D`; use optional health references there rather than adding combat dependencies to fix an E interaction.
 
@@ -86,6 +90,7 @@ Writes validate state, stage a `.tmp` file and replace the primary while retaini
 
 - Tune recipes in `CraftingRecipes`, equipment effects in `EquipmentRules`/damage handling, bin rewards in the `RecyclingRewardRules` asset and map population in `ProceduralCleanupConfig.ApplyDistribution`. Update [game data](game-data.md) alongside changes.
 - Quest dialogue is currently embedded in the quest components, not loaded from Markdown. After dialogue edits, refresh [story-and-dialogue.md](story-and-dialogue.md). Stage actions and unlock callbacks are code and must be maintained too.
+- Add new player-facing copy to the EN/VI catalog. Keep stable catalog IDs, match the displayed English source when using the shared IMGUI resolver and keep the same placeholders in both translations. Lookup happens when text is displayed, so quest state, item IDs, stored names and queued messages stay language-independent. Settings saves the language in `PlayerPrefs` under `RecycleKnight.Language`.
 - Keep down/up/right authored views with mirrored-left, uniform artwork scale, consistent feet/attachment pivots and separate collider dimensions. Current weapon action sheets deliberately include calibrated arm-and-weapon poses for depth; do not restore an older rotate-one-icon approach.
 - Blocking scenery must register `ObstacleOcclusion2D.Ensure(root)` (or the existing campus/cleanup registration). Use physical footprint colliders, not full transparent sprite bounds.
 - Move assets through Unity-aware operations and keep original `.meta` GUIDs. Do not hand-edit scene/prefab YAML to restructure references. Keep Resources keys stable.

@@ -51,12 +51,5 @@ namespace RecycleKnight.Prototype
         private void OnTriggerEnter2D(Collider2D other)=>other.GetComponentInParent<PlayerAcidExposure2D>()?.Contact(this);
         private void OnTriggerStay2D(Collider2D other)=>other.GetComponentInParent<PlayerAcidExposure2D>()?.Contact(this);
         private void OnTriggerExit2D(Collider2D other)=>other.GetComponentInParent<PlayerAcidExposure2D>()?.Leave(this);
-        private void OnGUI()
-        {
-            var player=SceneReferences.Find<PlayerHealth2D>();var camera=Camera.main;
-            if(player==null||camera==null||GameFlowUI.IsBlockingGameplay||Vector2.Distance(player.transform.position,transform.position)>4.5f)return;
-            var point=camera.WorldToScreenPoint(transform.position+Vector3.up*0.7f);if(point.z<0)return;
-            GUI.Box(new Rect(point.x-72,Screen.height-point.y-14,144,28),CurrentDamage==0?"SAFE WATER":CurrentDamage==1?"DILUTED ACID  1 / s":"ACID  2 / s");
-        }
     }
 }

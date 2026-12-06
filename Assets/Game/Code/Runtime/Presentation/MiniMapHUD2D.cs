@@ -6,7 +6,7 @@ using UnityEngine.Tilemaps;
 
 namespace RecycleKnight.Prototype
 {
-    // Schematic map and existing artwork only; no second scene camera or gameplay state.
+    // Schematic terrain and markers rendered without a second scene camera.
     public sealed class MiniMapHUD2D : MonoBehaviour
     {
         private static MiniMapHUD2D instance;
@@ -14,9 +14,7 @@ namespace RecycleKnight.Prototype
         private PlayerMovement2D player;
         private Rect world;
         private Texture2D terrain;
-        private QuestOneArt questArt;
-        private CraftingArt craftingArt;
-        private MagicalTreeArt treeArt;
+        private static readonly Color32 MarkerOutline=new Color32(31,48,55,255);
         private readonly List<StationGuideNPC2D> guides=new List<StationGuideNPC2D>();
         private readonly List<TargetHealth2D> enemies=new List<TargetHealth2D>();
         private AcidPool2D[] pools=new AcidPool2D[0];
@@ -48,7 +46,6 @@ namespace RecycleKnight.Prototype
         {
             if(instance!=null&&instance!=this){Destroy(gameObject);return;}
             instance=this;DontDestroyOnLoad(gameObject);
-            questArt=QuestOneArt.Load();craftingArt=CraftingArt.Load();treeArt=MagicalTreeArt.Load();
             SceneManager.sceneLoaded+=Loaded;
         }
         private void Loaded(Scene loaded,LoadSceneMode mode)
@@ -111,30 +108,59 @@ namespace RecycleKnight.Prototype
         }
         private void BuildHome()
         {
-            terrain=NewTexture(128,105);
-            var maps=new List<Tilemap>();
+            terrain=NewTexture(256,210);
+            var maps=new List<(Tilemap map, Color32 color, int order, bool pitch)>();
+            var lawn=new Color32(225,235,218,255);
             foreach(var map in FindObjectsByType<Tilemap>())
             {
                 var renderer=map.GetComponent<TilemapRenderer>();
-                if(map.gameObject.scene==scene&&renderer!=null&&renderer.enabled)maps.Add(map);
+                if(map.gameObject.scene!=scene||renderer==null||!renderer.enabled)continue;
+                string name=map.name.ToLowerInvariant();
+                bool pitch=name.Contains("turf");
+                Color32 color;
+                if(name.Contains("road"))color=new Color32(193,203,207,255);
+                else if(name.Contains("paving"))color=new Color32(224,209,174,255);
+                else if(pitch)color=new Color32(73,117,69,255);
+                else if(name.Contains("lawn"))color=lawn;
+                else continue;
+                maps.Add((map,color,renderer.sortingOrder,pitch));
             }
-            maps.Sort((a,b)=>a.GetComponent<TilemapRenderer>().sortingOrder.CompareTo(b.GetComponent<TilemapRenderer>().sortingOrder));
+            maps.Sort((a,b)=>a.order.CompareTo(b.order));
+            int fieldLeft=terrain.width,fieldRight=-1,fieldBottom=terrain.height,fieldTop=-1;
             for(int y=0;y<terrain.height;y++)for(int x=0;x<terrain.width;x++)
             {
                 Vector2 point=new Vector2(world.xMin+(x+.5f)*world.width/terrain.width,world.yMin+(y+.5f)*world.height/terrain.height);
-                Color color=new Color32(101,145,87,255);
-                foreach(var map in maps)
+                Color32 color=lawn;
+                bool pitch=false;
+                foreach(var layer in maps)
                 {
-                    if(!map.HasTile(map.WorldToCell(point)))continue;
-                    string name=map.name.ToLowerInvariant();
-                    if(name.Contains("road"))color=new Color32(89,94,99,255);
-                    else if(name.Contains("paving")||name.Contains("pad"))color=new Color32(214,201,169,255);
-                    else if(name.Contains("turf"))color=new Color32(64,120,76,255);
-                    else if(name.Contains("grass")||name.Contains("lawn"))color=new Color32(101,145,87,255);
+                    if(!layer.map.HasTile(layer.map.WorldToCell(point)))continue;
+                    color=layer.color;
+                    pitch=layer.pitch;
+                }
+                if(pitch)
+                {
+                    fieldLeft=Mathf.Min(fieldLeft,x);fieldRight=Mathf.Max(fieldRight,x);
+                    fieldBottom=Mathf.Min(fieldBottom,y);fieldTop=Mathf.Max(fieldTop,y);
                 }
                 terrain.SetPixel(x,y,color);
             }
+            if(fieldRight-fieldLeft>6 && fieldTop-fieldBottom>6)
+            {
+                var line=new Color32(237,245,231,255);
+                int centerX=(fieldLeft+fieldRight)/2,centerY=(fieldBottom+fieldTop)/2;
+                float radius=(fieldTop-fieldBottom)*.19f;
+                for(int y=fieldBottom+3;y<=fieldTop-3;y++)
+                for(int x=fieldLeft+3;x<=fieldRight-3;x++)
+                {
+                    float distance=Vector2.Distance(new Vector2(x,y),new Vector2(centerX,centerY));
+                    if(x==fieldLeft+3||x==fieldRight-3||x==centerX||
+                       y==fieldBottom+3||y==fieldTop-3||Mathf.Abs(distance-radius)<.55f)
+                        terrain.SetPixel(x,y,line);
+                }
+            }
             // Use authored physical footprints, preserving connected/U/T-shaped buildings.
+            var footprints=new List<Rect>();
             foreach(var building in FindObjectsByType<CampusBuildingVisual>())
             {
                 if(building.gameObject.scene!=scene||building.localFootprints==null)continue;
@@ -142,9 +168,14 @@ namespace RecycleKnight.Prototype
                 {
                     Vector3 a=building.transform.TransformPoint(new Vector3(footprint.xMin,footprint.yMin));
                     Vector3 b=building.transform.TransformPoint(new Vector3(footprint.xMax,footprint.yMax));
-                    Paint(Rect.MinMaxRect(Mathf.Min(a.x,b.x),Mathf.Min(a.y,b.y),Mathf.Max(a.x,b.x),Mathf.Max(a.y,b.y)),new Color32(172,182,192,255));
+                    footprints.Add(Rect.MinMaxRect(Mathf.Min(a.x,b.x),Mathf.Min(a.y,b.y),Mathf.Max(a.x,b.x),Mathf.Max(a.y,b.y)));
                 }
             }
+            float edge=world.width/terrain.width;
+            foreach(var footprint in footprints)
+                Paint(Rect.MinMaxRect(footprint.xMin-edge,footprint.yMin-edge,footprint.xMax+edge,footprint.yMax+edge),new Color32(75,95,103,255));
+            foreach(var footprint in footprints)
+                Paint(footprint,new Color32(223,228,231,255));
             terrain.Apply(false,false);
         }
         private void BuildCleanup(ProceduralCleanupMap2D map)
@@ -173,20 +204,21 @@ namespace RecycleKnight.Prototype
         private Vector2 MapPoint(Rect area,Vector2 point)=>new Vector2(
             Mathf.Lerp(area.xMin,area.xMax,Mathf.InverseLerp(world.xMin,world.xMax,point.x)),
             Mathf.Lerp(area.yMax,area.yMin,Mathf.InverseLerp(world.yMin,world.yMax,point.y)));
-        private Rect Marker(Rect area,Vector2 position,float size,string label,Vector2 offset=default)
+        private void DrawMarker(Rect area,Vector2 position,float size,string label,Color color,
+            bool round=false,Vector2 offset=default)
         {
-            Vector2 anchor=MapPoint(area,position),centre=anchor+offset;
+            Vector2 centre=MapPoint(area,position)+offset;
             centre.x=Mathf.Clamp(centre.x,area.xMin+size/2,area.xMax-size/2);
             centre.y=Mathf.Clamp(centre.y,area.yMin+size/2,area.yMax-size/2);
             var rect=new Rect(centre.x-size/2,centre.y-size/2,size,size);
             if(rect.Contains(Event.current.mousePosition))hovered=label;
-            return rect;
+            FillMarker(rect,MarkerOutline,round);
+            FillMarker(new Rect(rect.x+1,rect.y+1,size-2,size-2),color,round);
         }
-        private static void DrawSprite(Rect area,Sprite sprite)
+        private static void FillMarker(Rect rect,Color color,bool round)
         {
-            if(sprite==null)return;
-            var r=sprite.rect;var texture=sprite.texture;
-            RecyclingStationArt.Draw(area,texture,new Rect(r.x/texture.width,r.y/texture.height,r.width/texture.width,r.height/texture.height));
+            if(round)GUI.DrawTexture(rect,Texture2D.whiteTexture,ScaleMode.StretchToFill,true,0f,color,0f,rect.width/2);
+            else PixelUITheme.Fill(rect,color);
         }
         private void OnGUI()
         {
@@ -198,47 +230,48 @@ namespace RecycleKnight.Prototype
                 float scale=Mathf.Max(.01f,Mathf.Min(Screen.width/960f,Screen.height/720f));
                 GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);GUI.color=Color.white;GUI.depth=-5;
                 var frame=new Rect(Screen.width/scale-232,12,220,210);PixelUITheme.Panel(frame);
-                var inset=new Rect(frame.x+8,frame.y+8,204,178);PixelUITheme.Slot(inset);
+                var northHeader=new Rect(frame.x+8,frame.y+5,204,17);
+                var inset=new Rect(frame.x+8,frame.y+26,204,160);PixelUITheme.Slot(inset);
                 float fit=Mathf.Min((inset.width-8)/world.width,(inset.height-8)/world.height);
                 var area=new Rect(inset.center.x-world.width*fit/2,inset.center.y-world.height*fit/2,world.width*fit,world.height*fit);
                 GUI.DrawTexture(area,terrain,ScaleMode.StretchToFill);hovered=null;
                 foreach(var pool in pools)
                 {
                     if(pool==null||pool.gameObject.scene!=scene)continue;
-                    var rect=Marker(area,pool.transform.position,10,"Water");
-                    PixelUITheme.Fill(rect,Color.Lerp(new Color(.5f,.65f,.15f),new Color(.2f,.65f,.85f),pool.Progress));
+                    DrawMarker(area,pool.transform.position,6,"Water",
+                        Color.Lerp(new Color(.5f,.65f,.15f),new Color(.2f,.65f,.85f),pool.Progress),round:true);
                 }
                 if(home)DrawHome(area);
                 else foreach(var enemy in enemies)
                 {
                     if(enemy==null||!enemy.isActiveAndEnabled||enemy.CurrentHealth<=0||enemy.gameObject.scene!=scene)continue;
                     bool boss=enemy.GetComponent<BossEnemy2D>()!=null;
-                    var rect=Marker(area,enemy.transform.position,boss?22:14,boss?"Boss":enemy.GetComponent<RangedEnemy2D>()!=null?"Ranged monster":"Melee monster");
-                    PixelUITheme.Fill(rect,new Color32(100,30,35,255));HudArt.Draw(rect,HudArt.Icon.Enemy);
+                    bool ranged=enemy.GetComponent<RangedEnemy2D>()!=null;
+                    DrawMarker(area,enemy.transform.position,boss?13:8,boss?"Boss":ranged?"Ranged monster":"Melee monster",
+                        boss?new Color32(166,54,104,255):ranged?new Color32(246,156,87,255):new Color32(232,99,95,255),
+                        round:!boss&&!ranged);
                 }
-                var playerRect=Marker(area,player.transform.position,17,"You");
-                PixelUITheme.Fill(new Rect(playerRect.x-1,playerRect.y-1,playerRect.width+2,playerRect.height+2),new Color32(22,36,43,230));
-                questArt?.DrawIcon(playerRect,7);
+                DrawMarker(area,player.transform.position,10,"You",new Color32(88,234,250,255),round:true);
                 if(northStyle==null)northStyle=PixelUITheme.Label(12,true,TextAnchor.MiddleRight);
-                GUI.Label(new Rect(frame.x+176,frame.y+4,30,17),"N ↑",northStyle);
+                GameLocalization.Label(northHeader,"↑ N",northStyle);
                 if(tooltipStyle==null)tooltipStyle=PixelUITheme.Label(12,true,TextAnchor.MiddleCenter);
-                GUI.Label(new Rect(frame.x+6,frame.yMax-23,frame.width-12,18),hovered??"",tooltipStyle);
+                GameLocalization.Label(new Rect(frame.x+6,frame.yMax-23,frame.width-12,18),hovered??"",tooltipStyle);
                 if(Event.current.type==EventType.Repaint)lastDrawnFrame=Time.frameCount;
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
         }
         private void DrawHome(Rect area)
         {
-            if(recycling!=null)HudArt.Draw(Marker(area,recycling.transform.position,19,"Recycling"),HudArt.Icon.Points);
-            if(tree!=null)DrawSprite(Marker(area,tree.transform.position,22,"Magical tree"),treeArt!=null?treeArt.Tree(true):null);
-            if(crafting!=null)craftingArt?.DrawComponent(Marker(area,crafting.transform.position,21,"Crafting"),2);
-            if(bus!=null)HudArt.Draw(Marker(area,bus.transform.position,17,"Bus stop"),HudArt.Icon.Compass);
+            if(recycling!=null)DrawMarker(area,recycling.transform.position,9,"Recycling",new Color32(93,206,134,255));
+            if(tree!=null)DrawMarker(area,tree.transform.position,9,"Magical tree",new Color32(255,202,90,255));
+            if(crafting!=null)DrawMarker(area,crafting.transform.position,9,"Crafting",new Color32(190,149,231,255));
+            if(bus!=null)DrawMarker(area,bus.transform.position,9,"Bus stop",new Color32(108,160,240,255));
             foreach(var guide in guides)
             {
                 if(guide==null||guide.gameObject.scene!=scene)continue;
                 string name=guide.role==StationGuideNPC2D.GuideRole.Recycling?"An":guide.role==StationGuideNPC2D.GuideRole.Tree?"Bình":"Châu";
-                var offset=guide.role==StationGuideNPC2D.GuideRole.Recycling?new Vector2(-12,0):new Vector2(12,8);
-                DrawSprite(Marker(area,guide.transform.position,20,name,offset),guide.down);
+                var offset=guide.role==StationGuideNPC2D.GuideRole.Recycling?new Vector2(-6,0):new Vector2(6,4);
+                DrawMarker(area,guide.transform.position,7,name,new Color32(249,246,232,255),round:true,offset:offset);
             }
         }
         private void Clear()

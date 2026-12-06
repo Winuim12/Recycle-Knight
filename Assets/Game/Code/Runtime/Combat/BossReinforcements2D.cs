@@ -7,6 +7,7 @@ namespace RecycleKnight.Prototype
     public sealed class BossReinforcements2D : MonoBehaviour
     {
         private const int Map2Health=20,Map2Damage=5;
+        public const float MeleeWaveHealthFraction=.75f,RangedWaveHealthFraction=.25f;
         private readonly List<GameObject> spawned=new List<GameObject>();
         private readonly System.Random random=new System.Random();
         private int meleeSpawned,rangedSpawned;
@@ -15,8 +16,8 @@ namespace RecycleKnight.Prototype
         {
             if(boss.CurrentHealth<=0||player==null||player.IsDefeated)return;
             // Independent counters also handle a hit crossing both thresholds at once.
-            if(boss.CurrentHealth<=boss.MaximumHealth*.75f)SpawnWave(false,ref meleeSpawned,player,bounds);
-            if(boss.CurrentHealth<=boss.MaximumHealth*.25f)SpawnWave(true,ref rangedSpawned,player,bounds);
+            if(boss.CurrentHealth<=boss.MaximumHealth*MeleeWaveHealthFraction)SpawnWave(false,ref meleeSpawned,player,bounds);
+            if(boss.CurrentHealth<=boss.MaximumHealth*RangedWaveHealthFraction)SpawnWave(true,ref rangedSpawned,player,bounds);
         }
 
         private void SpawnWave(bool ranged,ref int count,PlayerHealth2D player,Rect bounds)
@@ -65,11 +66,13 @@ namespace RecycleKnight.Prototype
             if(ranged)
             {
                 var enemy=host.AddComponent<RangedEnemy2D>();enemy.SetPlayer(player);enemy.SetDamage(Map2Damage);
+                enemy.EnableArenaTracking();
                 host.AddComponent<RangedMonsterVisual2D>();
             }
             else
             {
                 var enemy=host.AddComponent<MeleeEnemy2D>();enemy.SetPlayer(player);enemy.SetDamage(Map2Damage);
+                enemy.EnableArenaTracking();
                 host.AddComponent<BagMonsterVisual2D>();
             }
         }

@@ -57,7 +57,7 @@ namespace RecycleKnight.Prototype
         {
             var follow = Camera.main.GetComponent<CameraFollow2D>();
             follow.SetMapBounds(new Rect(-18, -14, 36, 28)); follow.SetTarget(player.transform);
-            GameFeedback.Notify(destinationId=="PrototypeMap2"?"Avoid bubbling acid and orange aim lines. Pools turn safe as the area recovers.":"Right-click nearby trash. Dodge the bag monsters' orange bite warning.");
+            GameFeedback.Notify(destinationId=="PrototypeMap2"?"Avoid bubbling acid and dashed aim lines. Pools turn safe as the area recovers.":"Right-click nearby trash. Dodge the bag monsters' orange bite warning.");
         }
         private void BuildGround()
         {
@@ -102,13 +102,15 @@ namespace RecycleKnight.Prototype
         {
             var host = new GameObject("Collectible " + category + " " + id); host.transform.SetParent(transform); host.transform.position = position;
             host.AddComponent<CleanupArtSprite2D>();
-            var sr = host.AddComponent<SpriteRenderer>(); sr.sprite = art.Cell(art.trash, 4, 2, (int)category, variant % 2, 0.32f);
+            int spriteRow = variant % 2;
+            var sr = host.AddComponent<SpriteRenderer>(); sr.sprite = art.Cell(art.trash, 4, 2, (int)category, spriteRow, 0.32f);
             sr.sharedMaterial = art.material; sr.sortingOrder = Mathf.RoundToInt(-position.y * 100);
             host.AddComponent<CircleCollider2D>().isTrigger = true;
             host.GetComponent<CircleCollider2D>().radius = 0.24f;
             var waste = host.AddComponent<WasteItem2D>();
             var names = new[] { "Discarded mask", "Plastic bottle", "Food scraps", "Used battery" };
-            waste.Configure(Layout.Seed + ":" + id, names[(int)category], category);
+            waste.Configure(Layout.Seed + ":" + id, names[(int)category], category,
+                spriteRow == 0 ? WasteSpriteVariant.TopRow : WasteSpriteVariant.BottomRow);
             if (drop){Progress.ResolveDrop(waste);Physics2D.SyncTransforms();} else Progress.Register(waste);
             return waste;
         }

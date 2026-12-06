@@ -15,11 +15,7 @@ namespace RecycleKnight.Prototype
         {
             string key = texture.name + columns + ":" + rows + ":" + column + ":" + row + ":" + height + ":" + feet;
             if (sprites.TryGetValue(key, out var cached) && cached != null) return cached;
-            int x = Mathf.RoundToInt(column * texture.width / (float)columns);
-            int right = Mathf.RoundToInt((column + 1) * texture.width / (float)columns);
-            int y = Mathf.RoundToInt((rows - row - 1) * texture.height / (float)rows);
-            int top = Mathf.RoundToInt((rows - row) * texture.height / (float)rows);
-            var rect = new Rect(x, y, right - x, top - y);
+            var rect = CellRect(texture, columns, rows, column, row);
             var bounds = Opaque(texture, rect);
             float ppu = bounds.height / height;
             float anchorX = bounds.center.x;
@@ -35,6 +31,14 @@ namespace RecycleKnight.Prototype
             sprite.name = key;
             sprites[key] = sprite;
             return sprite;
+        }
+        internal static Rect CellRect(Texture2D texture, int columns, int rows, int column, int row)
+        {
+            int x = Mathf.RoundToInt(column * texture.width / (float)columns);
+            int right = Mathf.RoundToInt((column + 1) * texture.width / (float)columns);
+            int y = Mathf.RoundToInt((rows - row - 1) * texture.height / (float)rows);
+            int top = Mathf.RoundToInt((rows - row) * texture.height / (float)rows);
+            return Rect.MinMaxRect(x, y, right, top);
         }
         private readonly Dictionary<Texture2D, Color32[]> pixels = new Dictionary<Texture2D, Color32[]>();
         private Rect Opaque(Texture2D texture, Rect rect)

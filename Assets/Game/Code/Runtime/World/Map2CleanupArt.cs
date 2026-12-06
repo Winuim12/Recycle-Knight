@@ -8,9 +8,40 @@ namespace RecycleKnight.Prototype
         public Texture2D[] drum;
         public Texture2D pools, acidEffects;
         public CleanupArt shared;
+        [Header("Acid Projectile Outline")]
+        [SerializeField] private Color projectileOutlineColor = new Color(1f, .2f, .2f, 1f);
+        [SerializeField, Range(1, 2)] private int projectileOutlinePixels = 2;
+        [SerializeField, Range(0f, 1f)] private float projectileGlowOpacity = 0f;
+        internal const int AcidProjectileFrameCount = 4;
+        [System.NonSerialized] private Mesh[] acidProjectileOutlines;
         private readonly Dictionary<string, Sprite> sprites = new Dictionary<string, Sprite>();
         private readonly Dictionary<Texture2D, Color32[]> pixels = new Dictionary<Texture2D, Color32[]>();
         public static Map2CleanupArt Load() => GameAssets.Load<Map2CleanupArt>("Map2CleanupArt");
+        internal Mesh[] AcidProjectileOutlines
+        {
+            get
+            {
+                if (acidProjectileOutlines is { Length: AcidProjectileFrameCount } && acidProjectileOutlines[0] != null)
+                    return acidProjectileOutlines;
+                var frames = new Sprite[AcidProjectileFrameCount];
+                for (int frame = 0; frame < frames.Length; frame++) frames[frame] = Effect(0, frame);
+                acidProjectileOutlines = ProjectileOutline.Build(frames, projectileOutlinePixels,
+                    projectileOutlineColor, projectileGlowOpacity, pixels[acidEffects]);
+                return acidProjectileOutlines;
+            }
+        }
+
+        private void OnDisable()
+        {
+            if (acidProjectileOutlines == null) return;
+            foreach (var mesh in acidProjectileOutlines)
+            {
+                if (mesh == null) continue;
+                if (Application.isPlaying) Destroy(mesh);
+                else DestroyImmediate(mesh);
+            }
+            acidProjectileOutlines = null;
+        }
         public Sprite Drum(StudentFacing facing, int row, int frame)
         {
             int view = facing == StudentFacing.Left ? 2 : (int)facing;

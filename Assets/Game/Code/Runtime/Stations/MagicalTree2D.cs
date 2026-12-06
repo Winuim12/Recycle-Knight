@@ -63,7 +63,7 @@ namespace RecycleKnight.Prototype
             if(!QuestOneController.CanUse("tree"))
             {
                 StopCleaning();
-                if(Nearby&&(keyboard?.eKey.wasPressedThisFrame??false))GameFeedback.Notify("B?nh will introduce the magical tree in a later guide quest.");
+                if(Nearby&&(keyboard?.eKey.wasPressedThisFrame??false))GameFeedback.Notify("Bình will introduce the magical tree in a later guide quest.");
                 return;
             }
             var health = player != null ? player.GetComponent<PlayerHealth2D>() : null;
@@ -133,12 +133,12 @@ namespace RecycleKnight.Prototype
                 float scale=Mathf.Max(.01f,Mathf.Min(Screen.width/960f,Screen.height/540f));GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);GUI.depth=-45;
                 float width=Screen.width/scale,height=Screen.height/scale;
                 var panel=new Rect((width-500)/2,height-88,500,60);PixelUITheme.Panel(panel);
-                GUI.Label(new Rect(panel.x+12,panel.y+8,476,24),state.TreeRestored?"Right-click near the tree to fertilize":"Hold E to clean the polluted tree",PixelUITheme.Label(18,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(panel.x+12,panel.y+8,476,24),state.TreeRestored?"Right-click near the tree to fertilize":"Hold E to clean the polluted tree",PixelUITheme.Label(18,true,TextAnchor.MiddleCenter));
                 if(!state.TreeRestored)
                 {
                     var bar=new Rect(panel.x+14,panel.y+37,472,14);PixelUITheme.Progress(bar,progress/CleaningDuration);
                 }
-                else GUI.Label(new Rect(panel.x+12,panel.y+34,476,20),"Fertilizer: "+state.Fertilizer+"    "+(state.DiamondTree?"Diamond apples: "+state.DiamondApples:"Golden apples: "+state.GoldenApples),PixelUITheme.Label(15,false,TextAnchor.MiddleCenter));
+                else GameLocalization.Label(new Rect(panel.x+12,panel.y+34,476,20),"Fertilizer: "+state.Fertilizer+"    "+(state.DiamondTree?"Diamond apples: "+state.DiamondApples:"Golden apples: "+state.GoldenApples),PixelUITheme.Label(15,false,TextAnchor.MiddleCenter));
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
         }

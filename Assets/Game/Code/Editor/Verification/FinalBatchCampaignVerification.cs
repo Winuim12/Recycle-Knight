@@ -254,6 +254,8 @@ public static class FinalBatchCampaignVerification
             Note((female?"FEMALE":"MALE")+" New Game / opening / arrival");
             SceneManager.LoadScene("TitleMenu");yield return Delay(.3f);OpeningComicUI.CloseForVerification();
             var app=Find<GameFlowUI>();GameFlowUI.SuppressStory=false;Set(app,"selectedFemale",female);Call(app,"StartCampaign",false);
+            Require(OpeningComicUI.IsOpen,"New Game opens the comic");
+            yield return Delay(.12f);Call(Find<OpeningComicUI>(),"Skip");
             yield return HomeReady();Require(S.FemalePlayer==female,"selected identity persisted");
             Require(!S.Map1Available&&!QuestOneController.CanUse("crafting"),"new campaign gates locked");
             var an=Guide(StationGuideNPC2D.GuideRole.Recycling);

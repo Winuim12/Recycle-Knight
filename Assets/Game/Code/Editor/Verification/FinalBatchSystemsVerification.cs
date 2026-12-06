@@ -129,9 +129,10 @@ public static class FinalBatchSystemsVerification
         Check(bossHealth.MaximumHealth==200,"boss max health");bossHealth.TakeDamage(50);boss.Tick(.01f);
         Check(Object.FindObjectsByType<MeleeEnemy2D>().Length==2,"75 percent spawns 2 melee");
         boss.Tick(.01f);Check(Object.FindObjectsByType<MeleeEnemy2D>().Length==2,"75 percent wave once");
-        Call(boss,"BeginWarning","Fan");Check(Get<int>(boss,"lockedFanCount")==3,"normal phase commits 3-projectile volley");
-        bossHealth.TakeDamage(50);boss.Tick(.01f);Check(boss.IsEnraged&&boss.StateName=="Warning"&&Get<int>(boss,"lockedFanCount")==3,"50 percent threshold preserves committed warning");
-        boss.Tick(1.01f);Check(Object.FindObjectsByType<EnemyProjectile2D>().Length==3,"committed volley resolves with original count");
+        Call(boss,"BeginWarning","Fan");Check(boss.StateName=="Warning","normal phase commits a barrage after warning");
+        bossHealth.TakeDamage(50);boss.Tick(.01f);Check(boss.IsEnraged&&boss.StateName=="Warning","50 percent threshold preserves committed warning");
+        boss.Tick(1.01f);Check(boss.StateName=="Barrage"&&Object.FindObjectsByType<EnemyProjectile2D>().Length==7,"first committed volley launches");
+        boss.Tick(5.01f);Check(boss.StateName=="Recovery"&&Object.FindObjectsByType<EnemyProjectile2D>().Length==49,"committed barrage completes all seven volleys");
         boss.Tick(1.7f);boss.Tick(.01f);Check(boss.StateName=="Transition","natural phase transition after recovery");
         boss.Tick(1.21f);Check(boss.AttackKind=="Wheel"&&boss.StateName=="Warning","natural transition starts wheel");var beams=boss.GetComponent<BossBeam2D>();
         var origin=beams.Origin;Check(beams.Active&&!beams.Damaging,"wheel warning harmless");

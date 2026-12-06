@@ -1,6 +1,6 @@
 # Recycle Knight design context
 
-Current reader-facing documentation (2026-11-02): [gameplay](docs/gameplay.md), [game data](docs/game-data.md), [story/dialogue](docs/story-and-dialogue.md), [code guide](docs/code-guide.md) and [testing](docs/testing.md). The chronological notes below preserve development history and include superseded early designs; do not treat their original combat/reward/UI values as current. Use production source/settings and the maintained guides for implemented behavior. [Archive review](docs/archive-review.md) tracks later cleanup without deleting history.
+Current reader-facing documentation includes [gameplay](docs/gameplay.md), [game data](docs/game-data.md), [story/dialogue](docs/story-and-dialogue.md), [code guide](docs/code-guide.md) and [testing](docs/testing.md). The chronological notes below preserve development history. Use production settings and the maintained guides for current combat, rewards, UI and behavior. The assignment document is maintained separately under [GDD](GDD/README.md).
 
 Unity 6000.4.7f1, C#, URP 2D, keyboard/mouse single-player assignment. Build on the user's GDD and preserve editable scenes. The target display is 16:9 with scalable IMGUI panels; the Windows player starts at 1280x720 in a resizable window.
 

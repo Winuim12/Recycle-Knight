@@ -11,13 +11,14 @@ namespace RecycleKnight.Prototype
         private static readonly HashSet<StationGuideNPC2D> guides=new HashSet<StationGuideNPC2D>();
         public static IEnumerable<TargetHealth2D> Enemies=>enemies;
         public static IEnumerable<WasteItem2D> Waste=>waste;
+        internal static int WasteRevision { get; private set; }
         public static IEnumerable<StationGuideNPC2D> Guides=>guides;
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        private static void Reset(){enemies.Clear();waste.Clear();guides.Clear();}
+        private static void Reset(){enemies.Clear();waste.Clear();guides.Clear();WasteRevision=0;}
         public static void Register(TargetHealth2D item)=>enemies.Add(item);
         public static void Remove(TargetHealth2D item)=>enemies.Remove(item);
-        public static void Register(WasteItem2D item)=>waste.Add(item);
-        public static void Remove(WasteItem2D item)=>waste.Remove(item);
+        public static void Register(WasteItem2D item) { if (waste.Add(item)) WasteRevision++; }
+        public static void Remove(WasteItem2D item) { if (waste.Remove(item)) WasteRevision++; }
         public static void Register(StationGuideNPC2D item)=>guides.Add(item);
         public static void Remove(StationGuideNPC2D item)=>guides.Remove(item);
     }

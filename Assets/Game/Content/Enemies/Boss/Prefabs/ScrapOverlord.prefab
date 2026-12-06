@@ -201,6 +201,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.BossEnemy2D
   player: {fileID: 0}
   movementSpeed: 1.3
+  stompImpactInterval: 0.8
+  stompWarningDuration: 0.25
+  stompMovementMultiplier: 1
+  stompRadius: 2
+  fanBarrageDuration: 5
+  fanVolleyInterval: 0.75
+  fanSpread: 90
+  fanShotsPerVolley: 7
+  fanFillOpacity: 0.15
+  fanBoundaryOpacity: 0.25
+  fanProjectileOutlineColor: {r: 1, g: 0.2, b: 0.2, a: 1}
+  fanProjectileOutlinePixels: 2
+  fanProjectileGlowOpacity: 0
 --- !u!114 &8436453772201343219
 MonoBehaviour:
   m_ObjectHideFlags: 0

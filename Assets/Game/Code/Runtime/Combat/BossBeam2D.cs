@@ -11,6 +11,7 @@ namespace RecycleKnight.Prototype
         public Vector2 Origin {get;private set;}
         private Rect bounds;private PlayerHealth2D player;private BossArt art;
         private float nextHit,age;
+        private float warningStroke, warningOpacity;
         private readonly SpriteRenderer[] bodies=new SpriteRenderer[5],tips=new SpriteRenderer[5];
         private readonly BossAttackWarning2D[] warnings=new BossAttackWarning2D[5];
         private SpriteRenderer source;
@@ -21,8 +22,11 @@ namespace RecycleKnight.Prototype
             float ty=Mathf.Abs(d.y)<0.00001f?float.PositiveInfinity:((d.y>0?rect.yMax:rect.yMin)-origin.y)/d.y;
             return origin+d*Mathf.Max(0,Mathf.Min(tx,ty));
         }
-        public void Begin(PlayerHealth2D target,Rect arena,Vector2 origin,float angle)
+        public void Begin(PlayerHealth2D target, Rect arena, Vector2 origin, float angle,
+            float stroke = .06f, float opacity = .40f)
         {
+            warningStroke = stroke;
+            warningOpacity = opacity;
             if(source==null)CreateVisuals();player=target;bounds=arena;Origin=origin;Angle=angle;age=0;nextHit=0;Active=true;Damaging=false;Render();
         }
         private SpriteRenderer Visual(string label)
@@ -36,7 +40,7 @@ namespace RecycleKnight.Prototype
             for(int i=0;i<5;i++)
             {
                 bodies[i]=Visual("Beam body "+i);bodies[i].drawMode=SpriteDrawMode.Tiled;
-                tips[i]=Visual("Beam tip "+i);warnings[i]=BossAttackWarning2D.Create(transform,"Wheel striped warning "+i,-1499);
+                tips[i]=Visual("Beam tip "+i);warnings[i]=BossAttackWarning2D.Create(transform,"Wheel warning rails "+i,-1499);
             }
         }
         public void Tick(float delta,bool damaging,float angle)
@@ -68,7 +72,7 @@ namespace RecycleKnight.Prototype
                 body.transform.SetPositionAndRotation((Origin+end)*0.5f,Quaternion.Euler(0,0,angle));body.size=new Vector2(length,Width);
                 tips[i].enabled=Active&&Damaging;tips[i].sprite=art.Effect(3,4+pulse);
                 tips[i].transform.SetPositionAndRotation(end-(end-Origin).normalized*(Width*.5f),Quaternion.Euler(0,0,angle));
-                if(Active&&!Damaging)warnings[i].Lane(Origin,end,Width,Mathf.Clamp01(age/BossEnemy2D.WheelWarningDuration),true);
+                if(Active&&!Damaging)warnings[i].BeamEdges(Origin,end,Width,warningStroke,warningOpacity);
                 else warnings[i].Hide();
             }
         }

@@ -360,7 +360,8 @@ namespace RecycleKnight.Prototype
             var bag = new SavedWaste[unsortedItems.Count];
             for (var index = 0; index < bag.Length; index++)
                 bag[index] = new SavedWaste { id = unsortedItems[index].ItemId,
-                    name = unsortedItems[index].DisplayName, category = (int)unsortedItems[index].Category };
+                    name = unsortedItems[index].DisplayName, category = (int)unsortedItems[index].Category,
+                    spriteVariant = unsortedItems[index].SpriteVariant };
             return new CampaignSave { guidance=Guidance, femalePlayer=FemalePlayer, points = CleanupPoints, material = RecyclableMaterial,
                 heals = OrganicTreatment, protectiveProgress = ProtectiveProgress, armor = VirtualArmor,
                 sortedCount = SortedCount, healthUpgrade = HealthUpgradePurchased,
@@ -388,7 +389,8 @@ namespace RecycleKnight.Prototype
             unsortedItems.Clear();
             sortedItems.Clear();
             foreach (var item in save.bag)
-                unsortedItems.Add(new CleanupProgress2D.CollectedWaste(item.id, item.name, (WasteCategory)item.category));
+                unsortedItems.Add(new CleanupProgress2D.CollectedWaste(item.id, item.name,
+                    (WasteCategory)item.category, item.spriteVariant));
             previouslySorted = save.sortedCount;
             CleanupPoints = save.points;
             RecyclableMaterial = save.material;

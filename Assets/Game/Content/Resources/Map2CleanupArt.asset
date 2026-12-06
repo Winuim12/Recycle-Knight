@@ -19,3 +19,6 @@ MonoBehaviour:
   pools: {fileID: 2800000, guid: 9dec2ce4af526604e8fb439a4809eefc, type: 3}
   acidEffects: {fileID: 2800000, guid: 9c4b1e3306724d247a17eae760a3c4c3, type: 3}
   shared: {fileID: 11400000, guid: 392c4bac9e5070b4fb15d7bb149e9c9c, type: 2}
+  projectileOutlineColor: {r: 1, g: 0.2, b: 0.2, a: 1}
+  projectileOutlinePixels: 2
+  projectileGlowOpacity: 0

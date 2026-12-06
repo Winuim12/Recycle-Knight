@@ -38,7 +38,8 @@ namespace RecycleKnight.Prototype
         {
             if(lines==null||Time.frameCount==openedFrame)return;
             openedFrame=Time.frameCount;PlayerInventoryUI.SuppressForFrame();
-            if((Time.unscaledTime-started)*38<lines[index].text.Length){started=Time.unscaledTime-lines[index].text.Length/38f;return;}
+            int length=GameLocalization.Resolve(lines[index].text).Length;
+            if((Time.unscaledTime-started)*38<length){started=Time.unscaledTime-length/38f;return;}
             if(++index>=lines.Length){Close(true);return;}started=Time.unscaledTime;
         }
         private void Close(bool finish)
@@ -64,14 +65,15 @@ namespace RecycleKnight.Prototype
                 float w=Screen.width/scale,h=Screen.height/scale;
                 var box=new Rect(24,h-190,w-48,166);var line=lines[index];
                 int actor=line.speaker=="Player"?(PrototypeRunState.GetOrCreate().FemalePlayer?4:3):line.speaker=="Châu"?1:line.speaker=="Bình"?2:0;
+                string words=GameLocalization.Resolve(line.text);
                 int letters=Mathf.FloorToInt((Time.unscaledTime-started)*38);
-                int mouth=letters<line.text.Length?new[]{0,1,2,1}[Mathf.FloorToInt((Time.unscaledTime-started)*7)%4]:0;
+                int mouth=letters<words.Length?new[]{0,1,2,1}[Mathf.FloorToInt((Time.unscaledTime-started)*7)%4]:0;
                 art?.DrawPortrait(new Rect(w-390,box.y-350,350,370),actor,line.frown,mouth);
                 PixelUITheme.Panel(box);
-                GUI.Label(new Rect(box.x+20,box.y+10,box.width-40,30),line.speaker,PixelUITheme.Label(23,true));
+                GameLocalization.Label(new Rect(box.x+20,box.y+10,box.width-40,30),line.speaker,PixelUITheme.Label(23,true));
                 if(textStyle==null){textStyle=new GUIStyle(PixelUITheme.Label(21));textStyle.wordWrap=true;}
-                GUI.Label(new Rect(box.x+20,box.y+47,box.width-190,104),line.text.Substring(0,Mathf.Clamp(letters,0,line.text.Length)),textStyle);
-                if(PixelUITheme.Button(new Rect(box.xMax-150,box.yMax-53,130,36),letters<line.text.Length?"Reveal":"Continue",18))Advance();
+                GUI.Label(new Rect(box.x+20,box.y+47,box.width-190,104),words.Substring(0,Mathf.Clamp(letters,0,words.Length)),textStyle);
+                if(PixelUITheme.Button(new Rect(box.xMax-150,box.yMax-53,130,36),letters<words.Length?"Reveal":"Continue",18))Advance();
                 if(line.icon>=0)art?.DrawIcon(new Rect(28,112,92,92),line.icon);
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}

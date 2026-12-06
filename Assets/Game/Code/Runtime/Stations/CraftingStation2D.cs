@@ -83,7 +83,7 @@ namespace RecycleKnight.Prototype
         }
         private void Open()
         {
-            if(!QuestOneController.CanUse("crafting")){GameFeedback.Notify("Ch?u will introduce crafting in a later guide quest.");return;}
+            if(!QuestOneController.CanUse("crafting")){GameFeedback.Notify("Châu will introduce crafting in a later guide quest.");return;}
             if(open||!player.enabled||player.ActionLocked||AnyOpen||GameFlowUI.IsBlockingGameplay)return;
             var health=player.GetComponent<PlayerHealth2D>();if(health!=null&&health.IsDefeated)return;
             if(player.GetComponent<PlayerAttack2D>()?.IsAttacking??false)return;
@@ -166,7 +166,7 @@ namespace RecycleKnight.Prototype
                 if(!HasInteractionPriority||GameFlowUI.IsBlockingGameplay)return;
                 var old=GUI.matrix;GUI.matrix=Matrix4x4.Scale(new Vector3(Scale,Scale,1));
                 var hint=new Rect((Screen.width/Scale-440)/2,Screen.height/Scale-78,440,42);
-                PixelUITheme.Panel(hint);GUI.Label(hint,"CRAFTING STATION  |  Press E",PixelUITheme.Label(21,true,TextAnchor.MiddleCenter));
+                PixelUITheme.Panel(hint);GameLocalization.Label(hint,"CRAFTING STATION  |  Press E",PixelUITheme.Label(21,true,TextAnchor.MiddleCenter));
                 GUI.matrix=old;return;
             }
             if(state==null||(GameFlowUI.IsApplicationMenuOpen&&!QuestFiveHome2D.IsTeachingWorkbench))return;
@@ -179,19 +179,19 @@ namespace RecycleKnight.Prototype
         private void Draw()
         {
             var p=Panel;PixelUITheme.Fill(new Rect(0,0,Screen.width/Scale,Screen.height/Scale),new Color(0,0,0,.8f));PixelUITheme.Panel(p);
-            GUI.Label(new Rect(p.x+18,p.y+10,1000,38),"CRAFTING STATION",PixelUITheme.Label(29,true));
+            GameLocalization.Label(new Rect(p.x+18,p.y+10,1000,38),"CRAFTING STATION",PixelUITheme.Label(29,true));
             if(PixelUITheme.Button(new Rect(p.xMax-100,p.y+12,82,32),"Close"))Close();
-            GUI.Label(new Rect(p.x+18,p.y+51,1100,25),"Drag materials onto the table. Keep hammering to beat the falling bar and reach green.",PixelUITheme.Label(18));
+            GameLocalization.Label(new Rect(p.x+18,p.y+51,1100,25),"Drag materials onto the table. Keep hammering to beat the falling bar and reach green.",PixelUITheme.Label(18));
             DrawRecipes(new Rect(p.x+14,p.y+86,332,640));
             var artRect=new Rect(p.x+474,p.y+92,744,416);art?.DrawComponent(artRect,0);
             var gauge=new Rect(p.x+382,p.y+144,38,450);DrawGauge(gauge);
-            GUI.Label(new Rect(p.x+355,p.y+102,110,28),"FORGING",PixelUITheme.Label(18,true,TextAnchor.MiddleCenter));
-            GUI.Label(new Rect(p.x+426,p.y+150,70,24),"READY",PixelUITheme.Label(14,true));
+            GameLocalization.Label(new Rect(p.x+355,p.y+102,110,28),"FORGING",PixelUITheme.Label(18,true,TextAnchor.MiddleCenter));
+            GameLocalization.Label(new Rect(p.x+426,p.y+150,70,24),"READY",PixelUITheme.Label(14,true));
             for(int i=0;i<4;i++)if(placed[i]>0)
             {
                 var r=new Rect(Table.x+55+i*140,Table.y+62,84,80);art?.DrawMaterial(r,i);
                 var label=new Rect(r.x,r.yMax-4,r.width,23);PixelUITheme.Fill(label,PixelUITheme.PanelColor);
-                GUI.Label(label,placed[i]+" / "+Recipe.cost[i],PixelUITheme.Label(16,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(label,placed[i]+" / "+Recipe.cost[i],PixelUITheme.Label(16,true,TextAnchor.MiddleCenter));
             }
             art?.DrawComponent(new Rect(Bag.x-20,Bag.y-15,Bag.width+40,Bag.height+32),1);
             for(int i=0;i<4;i++)
@@ -199,12 +199,12 @@ namespace RecycleKnight.Prototype
                 int count=Mathf.Max(0,Stock(i)-placed[i]);var r=MaterialRect(i);
                 if(count>0)art?.DrawMaterial(r,i);
                 var label=new Rect(r.x-5,r.yMax+3,r.width+10,25);PixelUITheme.Panel(label);
-                GUI.Label(label,count.ToString(),PixelUITheme.Label(16,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(label,count.ToString(),PixelUITheme.Label(16,true,TextAnchor.MiddleCenter));
             }
             if(PixelUITheme.Button(new Rect(p.x+370,p.y+652,110,48),"Clear table",16))
             {Clear();message="Table cleared. Reserved materials are available again.";}
-            GUI.Label(new Rect(p.x+18,p.yMax-36,1050,28),message,PixelUITheme.Label(16));
-            GUI.Label(new Rect(p.xMax-152,p.yMax-36,140,28),"E / Esc: Close",PixelUITheme.Label(16,true));
+            GameLocalization.Label(new Rect(p.x+18,p.yMax-36,1050,28),message,PixelUITheme.Label(16));
+            GameLocalization.Label(new Rect(p.xMax-152,p.yMax-36,140,28),"E / Esc: Close",PixelUITheme.Label(16,true));
             if(Time.unscaledTime<hitUntil)art?.DrawComponent(new Rect(hitPoint.x-38,hitPoint.y-38,76,76),3);
             if(held>=0)art?.DrawMaterial(new Rect(MousePoint.x-36,MousePoint.y-36,72,72),held);
             else if(hammerCursor)
@@ -222,13 +222,13 @@ namespace RecycleKnight.Prototype
             float value=Mathf.Clamp01(forgingProgress);
             float y=Mathf.Lerp(inner.yMax-3,inner.y+3,value);
             PixelUITheme.Fill(new Rect(rect.x-7,y-3,rect.width+14,6),PixelUITheme.Ink);
-            GUI.Label(new Rect(rect.x-12,rect.yMax+8,68,30),Mathf.RoundToInt(value*100)+"%",PixelUITheme.Label(17,true,TextAnchor.MiddleCenter));
+            GameLocalization.Label(new Rect(rect.x-12,rect.yMax+8,68,30),Mathf.RoundToInt(value*100)+"%",PixelUITheme.Label(17,true,TextAnchor.MiddleCenter));
         }
         private void DrawRecipes(Rect panel)
         {
             PixelUITheme.Panel(panel);
-            GUI.Label(new Rect(panel.x+12,panel.y+10,panel.width-24,30),"RECIPES",PixelUITheme.Label(22,true));
-            GUI.Label(new Rect(panel.x+12,panel.y+44,panel.width-24,25),"Recycling points: "+state.CleanupPoints,PixelUITheme.Label(18));
+            GameLocalization.Label(new Rect(panel.x+12,panel.y+10,panel.width-24,30),"RECIPES",PixelUITheme.Label(22,true));
+            GameLocalization.Label(new Rect(panel.x+12,panel.y+44,panel.width-24,25),"Recycling points: "+state.CleanupPoints,PixelUITheme.Label(18));
             var area=new Rect(panel.x+10,panel.y+80,panel.width-20,350);
             recipeScroll=GUI.BeginScrollView(area,recipeScroll,new Rect(0,0,area.width-20,CraftingRecipes.Forge.Length*43));
             try
@@ -241,11 +241,11 @@ namespace RecycleKnight.Prototype
                 }
             }
             finally{GUI.EndScrollView();}
-            GUI.Label(new Rect(panel.x+12,panel.y+444,panel.width-24,34),Recipe.name,PixelUITheme.Label(21,true));
+            GameLocalization.Label(new Rect(panel.x+12,panel.y+444,panel.width-24,34),Recipe.name,PixelUITheme.Label(21,true));
             equipmentArt?.DrawIcon(new Rect(panel.x+12,panel.y+486,76,76),Recipe.id);
             DrawRecipeCosts(new Rect(panel.x+100,panel.y+490,panel.width-112,28));
             string stat=Recipe.kind=="weapon"?"Damage: "+EquipmentRules.Damage(Recipe.id):"Armor points: "+EquipmentRules.Armor(Recipe.id);
-            GUI.Label(new Rect(panel.x+100,panel.y+527,panel.width-112,30),stat,PixelUITheme.Label(18,true));
+            GameLocalization.Label(new Rect(panel.x+100,panel.y+527,panel.width-112,30),stat,PixelUITheme.Label(18,true));
             if(!state.KnowsRecipe(Recipe.id))
             {
                 bool enabled=GUI.enabled;GUI.enabled=state.CleanupPoints>=Recipe.knowledgeCost;
@@ -253,7 +253,7 @@ namespace RecycleKnight.Prototype
                     message=state.TryLearnRecipe(Recipe.id)?"Recipe learned. Place the required materials.":"Not enough points.";
                 GUI.enabled=enabled;
             }
-            else GUI.Label(new Rect(panel.x+12,panel.y+580,panel.width-24,48),"Recipe learned. Add ingredients and hammer the table.",PixelUITheme.Label(17));
+            else GameLocalization.Label(new Rect(panel.x+12,panel.y+580,panel.width-24,48),"Recipe learned. Add ingredients and hammer the table.",PixelUITheme.Label(17));
         }
         private void DrawRecipeCosts(Rect row)
         {
@@ -277,11 +277,11 @@ namespace RecycleKnight.Prototype
                 if(drawn++>0)
                 {
                     float separator=style.CalcSize(new GUIContent(":")).x+6;
-                    GUI.Label(new Rect(x,row.y,separator,row.height),":",style);x+=separator;
+                    GameLocalization.Label(new Rect(x,row.y,separator,row.height),":",style);x+=separator;
                 }
                 string quantity=Recipe.cost[i].ToString();
                 float width=Mathf.Ceil(style.CalcSize(new GUIContent(quantity)).x)+4;
-                GUI.Label(new Rect(x,row.y,width,row.height),quantity,style);x+=width;
+                GameLocalization.Label(new Rect(x,row.y,width,row.height),quantity,style);x+=width;
                 art?.DrawMaterial(new Rect(x,row.y+2,22,row.height-4),i);x+=26;
             }
         }

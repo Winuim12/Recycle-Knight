@@ -38,7 +38,7 @@ Inventory is available only on the home map. Nearby station/NPC interactions tak
 | [Story and dialogue](docs/story-and-dialogue.md) | Comic sequences, cast, implemented quest dialogue and stage directions |
 | [Code guide](docs/code-guide.md) | Folder structure, scenes, key C# systems, saves and safe editing conventions |
 | [Testing and builds](docs/testing.md) | Debug menus, verification entry points, Windows export and outstanding acceptance checks |
-| [Archive review](docs/archive-review.md) | What to keep and what to review before retiring old plans/art/reports |
+| [GDD](GDD/README.md) | Assignment document, editable source, figures and rubric |
 
 The guides describe the implementation as of **2026-11-02**. Historical plans/reviews may contain superseded values. Runtime code and production asset settings are the source of truth when behavior changes; update the guides alongside them.
 
@@ -54,11 +54,13 @@ Assets/Game/
 Packages/            # Package manifest and lock file
 ProjectSettings/     # Unity project configuration
 Tools/Validation/    # Maintained CLI verification/build entry files
-docs/                # Current guides and historical material awaiting review
+docs/                # Game guides and implementation roadmap
+GDD/                 # Coursework document and its reference material
+reviews/             # Asset approvals and animation audit
 ```
 
-Local builds, backups, caches and any restored `ReviewForDeletion` archive are ignored by Git. No historical documents were deleted during the documentation pass. Review retained large art/reports and asset licensing before publishing; this project does not yet declare a reuse license.
+Local builds, backups, caches and `ReviewForDeletion/` are ignored by Git. The cleanup manifest in that folder maps retired notes to their original paths. Review retained large art/reports and asset licensing before publishing. This project does not yet declare a reuse license.
 
 ## Verification status
 
-Automated campaign integration, combat/economy/tree, animation, presentation, scene-reference and direct-entry checks passed. The recorded non-development Windows candidate is about **412 MB** with zero build errors/warnings. A complete player-controlled standalone acceptance pass remains open, including a shutdown warning investigation; the game is not yet certified release-ready. See the [verification report](docs/art/final-batch-verification-01.md) and [testing guide](docs/testing.md).
+Automated campaign integration, combat/economy/tree, animation, presentation, scene-reference and direct-entry checks passed. The recorded non-development Windows candidate was about **412 MB**. Full player-controlled standalone acceptance and a shutdown warning investigation remain open. See the [testing guide](docs/testing.md).

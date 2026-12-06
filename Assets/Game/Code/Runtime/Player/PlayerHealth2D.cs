@@ -9,12 +9,15 @@ namespace RecycleKnight.Prototype
         [SerializeField, Min(1)] private int maximumHealth = 5;
         [SerializeField, Min(0f)] private float protectionDuration = 0.75f;
         [SerializeField, Min(1)] private int healAmount = 3;
+        [SerializeField] private PlayerHurtFeedback2D.Settings hurtFeedback = new PlayerHurtFeedback2D.Settings();
         private PrototypeRunState runState;
         private int appliedHealthBonus;
         private SpriteRenderer spriteRenderer;
         private Color originalColor;
         private float protectedUntil;
         private PlayerFeedbackArt feedbackArt;
+        private PlayerHurtFeedback2D screenFeedback;
+        private ModularStudentRig2D studentRig;
         private float defeatedAt;
         public StudentFacing DefeatedFacing { get; private set; }
         public float DefeatElapsed => Mathf.Max(0, Time.time - defeatedAt);
@@ -40,6 +43,10 @@ namespace RecycleKnight.Prototype
             spriteRenderer = GetComponent<SpriteRenderer>();
             originalColor = spriteRenderer.color;
             feedbackArt = PlayerFeedbackArt.Load();
+            screenFeedback = GetComponent<PlayerHurtFeedback2D>();
+            if (screenFeedback == null) screenFeedback = gameObject.AddComponent<PlayerHurtFeedback2D>();
+            screenFeedback.Configure(this, hurtFeedback);
+            studentRig = GetComponent<ModularStudentRig2D>();
         }
 
         public void TakeDamage(int amount, TargetHealth2D attacker = null, bool hazard = false)
@@ -55,16 +62,23 @@ namespace RecycleKnight.Prototype
                 return;
             }
             var absorbed = runState.AbsorbDamage(amount);
+            int previousHealth = CurrentHealth;
             CurrentHealth = Mathf.Max(0, CurrentHealth - (amount - absorbed));
+            if (CurrentHealth < previousHealth) screenFeedback.Pulse();
             armorFeedback = absorbed > 0 ? "Armor absorbed " + absorbed + " damage." :
                 "No armor; damage reduced health.";
             armorFeedbackUntil = Time.unscaledTime + 2.5f;
-            GameFeedback.Play(absorbed > 0 ? "armor" : "hurt");
             protectedUntil = Time.time + protectionDuration;
-            if (!IsDefeated) return;
+            if (!IsDefeated)
+            {
+                if (CurrentHealth < previousHealth)
+                    GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Hurt, studentRig != null ? studentRig.FemaleAppearance : runState.FemalePlayer);
+                else if (absorbed > 0) GameFeedback.Play("armor");
+                return;
+            }
             GetComponent<CleanupProgress2D>()?.BankVisit(false);
             runState.EndEquipmentRun();
-            GameFeedback.Play("defeat");
+            GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Defeat);
             var movement = GetComponent<PlayerMovement2D>();
             var attack = GetComponent<PlayerAttack2D>();
             defeatedAt = Time.time;
@@ -124,8 +138,8 @@ namespace RecycleKnight.Prototype
                 float x=Screen.width/scale*.5f,y=Screen.height/scale*.5f;
                 var panel=new Rect(x-200,y-112,400,192);PixelUITheme.Panel(panel);
                 HudArt.Draw(new Rect(x-18,y-97,36,36),HudArt.Icon.EmptyHeart);
-                GUI.Label(new Rect(x-180,y-55,360,35),"DEFEATED",PixelUITheme.Label(26,true,TextAnchor.MiddleCenter));
-                GUI.Label(new Rect(x-180,y-16,360,34),"Watch the warnings and strike during recovery.",PixelUITheme.Label(15,false,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(x-180,y-55,360,35),"DEFEATED",PixelUITheme.Label(26,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(x-180,y-16,360,34),"Watch the warnings and strike during recovery.",PixelUITheme.Label(15,false,TextAnchor.MiddleCenter));
                 if(PixelUITheme.Button(new Rect(x-105,y+29,210,38),"Return home",19))GameFlowUI.GoHome();
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}

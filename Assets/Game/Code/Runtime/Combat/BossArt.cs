@@ -10,10 +10,22 @@ namespace RecycleKnight.Prototype
         public CleanupArt shared;
         private readonly Dictionary<string,Sprite> cache=new Dictionary<string,Sprite>();
         private readonly Dictionary<Texture2D,Color32[]> pixels=new Dictionary<Texture2D,Color32[]>();
+        private Sprite[] scrapProjectileFrames;
         private static readonly int[] UpCuts={0,234,440,668,866,1066,1254};
         private static readonly int[] EffectX={0,226,492,774,1034,1296,1536};
         private static readonly int[] EffectY={0,382,578,815,1024};
         public static BossArt Load()=>GameAssets.Load<BossArt>("BossArt");
+        internal Sprite[] ScrapProjectileFrames
+        {
+            get
+            {
+                if (scrapProjectileFrames != null && scrapProjectileFrames[0] != null) return scrapProjectileFrames;
+                scrapProjectileFrames = new Sprite[6];
+                for (int frame = 0; frame < scrapProjectileFrames.Length; frame++)
+                    scrapProjectileFrames[frame] = Effect(1, frame);
+                return scrapProjectileFrames;
+            }
+        }
         public Rect SourceRect(int view,int row,int frame)
         {
             var t=views[view];int top=view==1?UpCuts[row]:Mathf.RoundToInt(row*t.height/6f);
@@ -34,7 +46,7 @@ namespace RecycleKnight.Prototype
         public Sprite Actor(StudentFacing facing,int row,int frame)
         {
             int view=facing==StudentFacing.Left?2:(int)facing;frame=Mathf.Clamp(frame,0,5);row=Mathf.Clamp(row,0,5);
-            string key=view+":"+row+":"+frame;if(cache.TryGetValue(key,out var s))return s;
+            string key=view+":"+row+":"+frame;if(cache.TryGetValue(key,out var s)&&s!=null)return s;
             var texture=views[view];var rect=SourceRect(view,row,frame);var bounds=Opaque(texture,rect);
             float ppu=Opaque(texture,SourceRect(view,0,0)).height/2.277f;
             // Anchor to the bottom of the full pose, retaining idle PPU through squash/collapse.
@@ -43,14 +55,17 @@ namespace RecycleKnight.Prototype
         }
         public Sprite Effect(int row,int frame)
         {
-            string key="effect:"+row+":"+frame;if(cache.TryGetValue(key,out var s))return s;
+            string key="effect:"+row+":"+frame;if(cache.TryGetValue(key,out var s)&&s!=null)return s;
             var rect=EffectRect(row,frame);var bounds=Opaque(effects,rect);
             // Trim modular beam pieces to their visible core so tiling doesn't repeat transparent gaps.
             if(row==3)rect=new Rect(rect.x+bounds.x,rect.y+bounds.y,bounds.width,bounds.height);
             // Uniformly size beam parts to the damaging width; vertical tiling
             // must not repeat two narrow cores when a wider beam is requested.
-            float ppu=row==0?43f:row==1?430f:row==2?240f:bounds.height/BossBeam2D.Width;
-            s=Sprite.Create(effects,rect,Vector2.one*0.5f,ppu,0,SpriteMeshType.FullRect);
+            // The stomp debris peaks at about 150 texels from its shared ground center.
+            // Author it at one unit of radius so gameplay can scale it with the hit area.
+            float ppu=row==0?150f:row==1?430f:row==2?240f:bounds.height/BossBeam2D.Width;
+            var pivot = row == 0 ? new Vector2(.5f, 147f / rect.height) : Vector2.one * .5f;
+            s=Sprite.Create(effects,rect,pivot,ppu,0,SpriteMeshType.FullRect);
             s.name="Overlord effect "+row+":"+frame;cache[key]=s;return s;
         }
     }

@@ -7,6 +7,13 @@ namespace RecycleKnight.Prototype
     // Central replacement point: swap synthesized clips for recorded assets without changing callers.
     public sealed class GameFeedback : MonoBehaviour
     {
+        public enum PlayerCue { Swing, Pickup, Hurt, Defeat }
+        private const string PlayerAudioPath = "Audio/Player/";
+        private const string CampusMusicPath = "Audio/Music/campus-trail";
+        private const string SfxGainKey = "RecycleKnight.SfxVolume", SfxMuteKey = "RecycleKnight.SfxMuted";
+        private const string MusicGainKey = "RecycleKnight.MusicVolume", MusicMuteKey = "RecycleKnight.MusicMuted";
+        private const float BaseSfxGain = .32f, BaseMusicGain = .16f;
+        private static readonly string[] PlayerClips = { "swing", "pickup", "hurt", "defeat" };
         private static GameFeedback instance;
         private readonly Dictionary<string, AudioClip> clips = new Dictionary<string, AudioClip>();
         private struct Notice
@@ -17,6 +24,17 @@ namespace RecycleKnight.Prototype
         private readonly Queue<Notice> messages = new Queue<Notice>();
         private AudioSource source;
         private AudioSource music;
+        private AudioSource playerVoice, footsteps;
+        private readonly AudioClip[] playerClips = new AudioClip[4];
+        private AudioClip stepA, stepB;
+        private PlayerCue currentPlayerCue;
+        private bool alternateStep;
+        private float sfxGain, musicGain;
+        private bool sfxMuted, musicMuted;
+        public static float SfxVolume => Ensure().sfxGain;
+        public static float MusicVolume => Ensure().musicGain;
+        public static bool SfxMuted => Ensure().sfxMuted;
+        public static bool MusicMuted => Ensure().musicMuted;
         private string message;
         private float messageUntil;
 
@@ -44,6 +62,8 @@ namespace RecycleKnight.Prototype
             }
             instance.message = null;
             instance.messageUntil = 0f;
+            instance.playerVoice.Stop();
+            instance.footsteps.Stop();
             InstallSceneHelpers();
         }
 
@@ -66,18 +86,55 @@ namespace RecycleKnight.Prototype
             var host = new GameObject("Game Feedback");
             instance = host.AddComponent<GameFeedback>();
             DontDestroyOnLoad(host);
-            instance.source = host.AddComponent<AudioSource>();
-            instance.source.playOnAwake = false;
-            instance.source.spatialBlend = 0f;
-            instance.source.volume = 0.32f;
-            instance.music = host.AddComponent<AudioSource>();
-            instance.music.playOnAwake = false;
-            instance.music.spatialBlend = 0f;
-            instance.music.volume = 0.16f;
+            instance.source = AddSource(host);
+            instance.playerVoice = AddSource(host);
+            instance.footsteps = AddSource(host);
+            instance.music = AddSource(host);
+            instance.sfxGain = Mathf.Clamp01(PlayerPrefs.GetFloat(SfxGainKey, 1f));
+            instance.musicGain = Mathf.Clamp01(PlayerPrefs.GetFloat(MusicGainKey, 1f));
+            instance.sfxMuted = PlayerPrefs.GetInt(SfxMuteKey) != 0;
+            instance.musicMuted = PlayerPrefs.GetInt(MusicMuteKey) != 0;
+            instance.ApplyLevels();
             instance.music.loop = true;
-            instance.music.clip = AmbientLoop();
+            instance.music.clip = GameAssets.Load<AudioClip>(CampusMusicPath) ?? AmbientLoop();
             instance.music.Play();
             return instance;
+        }
+
+        private static AudioSource AddSource(GameObject host)
+        {
+            var audio = host.AddComponent<AudioSource>();
+            audio.playOnAwake = false;
+            audio.spatialBlend = 0f;
+            return audio;
+        }
+
+        private void ApplyLevels()
+        {
+            source.volume = playerVoice.volume = footsteps.volume = BaseSfxGain * sfxGain;
+            source.mute = playerVoice.mute = footsteps.mute = sfxMuted;
+            music.volume = BaseMusicGain * musicGain;
+            music.mute = musicMuted;
+        }
+
+        public static void SetSfx(float volume, bool muted)
+        {
+            var audio = Ensure();
+            audio.sfxGain = Mathf.Clamp01(volume);
+            audio.sfxMuted = muted;
+            audio.ApplyLevels();
+            PlayerPrefs.SetFloat(SfxGainKey, audio.sfxGain);
+            PlayerPrefs.SetInt(SfxMuteKey, muted ? 1 : 0);
+        }
+
+        public static void SetMusic(float volume, bool muted)
+        {
+            var audio = Ensure();
+            audio.musicGain = Mathf.Clamp01(volume);
+            audio.musicMuted = muted;
+            audio.ApplyLevels();
+            PlayerPrefs.SetFloat(MusicGainKey, audio.musicGain);
+            PlayerPrefs.SetInt(MusicMuteKey, muted ? 1 : 0);
         }
 
         private static AudioClip AmbientLoop()
@@ -104,12 +161,46 @@ namespace RecycleKnight.Prototype
         {
             var service = Ensure();
             cue = string.IsNullOrEmpty(cue) ? "pickup" : cue;
-            if (!service.clips.TryGetValue(cue, out var clip))
-            {
-                clip = Synthesize(cue);
-                service.clips.Add(cue, clip);
-            }
-            service.source.PlayOneShot(clip);
+            if (!service.sfxMuted && service.sfxGain > 0f)
+                service.source.PlayOneShot(service.SyntheticCue(cue));
+        }
+
+        private AudioClip SyntheticCue(string cue)
+        {
+            if (!clips.TryGetValue(cue, out var clip)) clips[cue] = clip = Synthesize(cue);
+            return clip;
+        }
+
+        public static void PlayPlayer(PlayerCue cue, bool femalePlayer = false)
+        {
+            var audio = Ensure();
+            if (audio.sfxMuted || audio.sfxGain <= 0f ||
+                (audio.playerVoice.isPlaying && audio.currentPlayerCue >= cue)) return;
+            int index = (int)cue;
+            var name = PlayerClips[index];
+            var clip = cue == PlayerCue.Hurt
+                ? GameAssets.Load<AudioClip>(PlayerAudioPath + (femalePlayer ? "hurt-female" : "hurt-male"))
+                : null;
+            clip ??= audio.playerClips[index] ??=
+                GameAssets.Load<AudioClip>(PlayerAudioPath + name) ?? audio.SyntheticCue(name);
+            if (cue >= PlayerCue.Hurt) audio.footsteps.Stop();
+            audio.currentPlayerCue = cue;
+            audio.playerVoice.clip = clip;
+            audio.playerVoice.Play();
+        }
+
+        public static void PlayFootstep()
+        {
+            var audio = Ensure();
+            if (audio.sfxMuted || audio.sfxGain <= 0f || audio.footsteps.isPlaying ||
+                (audio.playerVoice.isPlaying && audio.currentPlayerCue >= PlayerCue.Hurt)) return;
+            audio.stepA ??= GameAssets.Load<AudioClip>(PlayerAudioPath + "step-a");
+            audio.stepB ??= GameAssets.Load<AudioClip>(PlayerAudioPath + "step-b");
+            var clip = audio.alternateStep ? audio.stepB ?? audio.stepA : audio.stepA ?? audio.stepB;
+            if (clip == null) return;
+            audio.alternateStep = !audio.alternateStep;
+            audio.footsteps.clip = clip;
+            audio.footsteps.Play();
         }
 
         public static void Notify(string text)
@@ -160,7 +251,7 @@ namespace RecycleKnight.Prototype
             float width=Screen.width/scale,available=width-348;
             var area=new Rect(332+(available-Mathf.Min(520,available))*.5f,Screen.height/scale-66,Mathf.Min(520,available),52);
             PixelUITheme.Panel(area);HudArt.Draw(new Rect(area.x+10,area.y+12,26,26),HudArt.Icon.Compass);
-            GUI.Label(new Rect(area.x+46,area.y+7,area.width-57,40),message,PixelUITheme.Label(15,true,TextAnchor.MiddleCenter));
+            GameLocalization.Label(new Rect(area.x+46,area.y+7,area.width-57,40),message,PixelUITheme.Label(15,true,TextAnchor.MiddleCenter));
             GUI.matrix = previous;
         }
 

@@ -103,7 +103,7 @@ namespace RecycleKnight.Prototype
                 float scale=Mathf.Max(.01f,Mathf.Min(Screen.width/960f,Screen.height/540f));
                 GUI.matrix=Matrix4x4.TRS(new Vector3((Screen.width-960*scale)*.5f,(Screen.height-540*scale)*.5f,0),Quaternion.identity,Vector3.one*scale);
                 PixelUITheme.Panel(new Rect(0,0,960,540));
-                GUI.Label(new Rect(24,24,912,42),(returning?"Returning to ":"Travelling to ")+LabelFor(destination),PixelUITheme.Label(26,true,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(24,24,912,42),(returning?"Returning to ":"Travelling to ")+LabelFor(destination),PixelUITheme.Label(26,true,TextAnchor.MiddleCenter));
                 var road=new Rect(0,94,960,300);
                 float route=Mathf.Clamp01((Time.unscaledTime-started)/MinimumJourney);
                 DrawStrip(road,startRow,1);
@@ -117,7 +117,7 @@ namespace RecycleKnight.Prototype
                     GUI.DrawTextureWithTexCoords(new Rect(x,road.yMax-28-height+Mathf.Sin((Time.unscaledTime-started)*12)*.7f,width,height),bus,busUV);
                 }
                 PixelUITheme.Progress(new Rect(185,432,590,22),progress);
-                GUI.Label(new Rect(24,467,912,30),exit>0?"Arriving…":progress<.9f?"On the road…":"Preparing your destination…",PixelUITheme.Label(18,false,TextAnchor.MiddleCenter));
+                GameLocalization.Label(new Rect(24,467,912,30),exit>0?"Arriving…":progress<.9f?"On the road…":"Preparing your destination…",PixelUITheme.Label(18,false,TextAnchor.MiddleCenter));
             }
             finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
         }

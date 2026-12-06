@@ -11,12 +11,15 @@ namespace RecycleKnight.Prototype
             public readonly string ItemId;
             public readonly string DisplayName;
             public readonly WasteCategory Category;
+            public readonly WasteSpriteVariant SpriteVariant;
 
-            public CollectedWaste(string itemId, string displayName, WasteCategory category)
+            public CollectedWaste(string itemId, string displayName, WasteCategory category,
+                WasteSpriteVariant spriteVariant = WasteSpriteVariant.Unspecified)
             {
                 ItemId = itemId;
                 DisplayName = displayName;
                 Category = category;
+                SpriteVariant = spriteVariant;
             }
         }
 
@@ -66,6 +69,7 @@ namespace RecycleKnight.Prototype
 
         public int TotalCount => placedItems.Count + reservedDrops;
         public int RemainingCount => TotalCount - collectedItems.Count;
+        internal bool IsUncollected(WasteItem2D item) => placedItems.Contains(item) && !collectedItems.Contains(item);
         public int TotalEnemies => placedEnemies.Count;
         public int RemainingEnemies => TotalEnemies - defeatedEnemies.Count;
         public bool IsMapComplete => generationFinalized && reservedDrops == 0 && TotalCount > 0 && TotalEnemies > 0 && RemainingCount == 0 &&
@@ -103,7 +107,7 @@ namespace RecycleKnight.Prototype
         {
             if (GameFlowUI.IsBlockingGameplay || item == null || health == null || health.IsDefeated || !placedItems.Contains(item) ||
                 !collectedItems.Add(item)) return false;
-            bag.Add(new CollectedWaste(item.ItemId, item.DisplayName, item.Category));
+            bag.Add(new CollectedWaste(item.ItemId, item.DisplayName, item.Category, item.SpriteVariant));
             CleanupAt?.Invoke(item.transform.position);
             Changed?.Invoke();
             return true;

@@ -24,8 +24,9 @@ namespace RecycleKnight.Prototype
         private void LateUpdate()
         {
             var facing=StudentAnimationFrames.ResolveFacing(enemy.Facing);
-            int row=enemy.IsWindingUp||enemy.IsRecovering?2:GetComponent<Rigidbody2D>().linearVelocity.sqrMagnitude>0.02f?1:0;
-            int frame=row==2?Mathf.Clamp((int)(enemy.ShootPhase*6),0,5):(int)(Time.time*(row==1?8:4))%6;
+            int attackFrame = enemy.AttackFrame;
+            int row=attackFrame>=0?2:GetComponent<Rigidbody2D>().linearVelocity.sqrMagnitude>0.02f?1:0;
+            int frame=attackFrame>=0?attackFrame:(int)(Time.time*(row==1?8:4))%6;
             visual.sprite=art.Drum(facing,row,frame);visual.flipX=facing==StudentFacing.Left;
             visual.sortingOrder=Mathf.RoundToInt(-transform.position.y*100);
         }
