@@ -94,7 +94,7 @@ namespace RecycleKnight.Prototype
             trashScroll=backpackScroll=Vector2.zero;selectedKey=selectedKind=null;
             feedback="Select equipment, then its matching slot.";
             previousTimeScale=Time.timeScale;movementWasEnabled=player.enabled;
-            player.enabled=false;open=true;Time.timeScale=0;SuppressForFrame();GameFeedback.Play("open");
+            player.enabled=false;open=true;Time.timeScale=0;SuppressForFrame();GameFeedback.Play("inventory-open");
         }
         private void Close()
         {
@@ -199,8 +199,8 @@ namespace RecycleKnight.Prototype
         {
             PixelUITheme.Slot(rect);
             HudArt.Draw(new Rect(rect.x+6,rect.y+4,26,26),label=="HP"?HudArt.Icon.Heart:label=="DAMAGE"?HudArt.Icon.Attack:HudArt.Icon.Shield);
-            GameLocalization.Label(new Rect(rect.x+38,rect.y+4,105,28),label,PixelUITheme.Label(15,true));
-            GameLocalization.Label(new Rect(rect.x+143,rect.y+4,rect.width-149,28),value,PixelUITheme.Label(Mathf.Clamp(185/Mathf.Max(1,value.Length),10,18),true,TextAnchor.UpperRight));
+            PixelUITheme.FitLabel(new Rect(rect.x+38,rect.y+3,100,28),label,15);
+            PixelUITheme.FitLabel(new Rect(rect.x+140,rect.y+3,rect.width-146,28),value,18,true,TextAnchor.MiddleRight);
         }
         private void DrawBag(Rect panel,string title,List<InventorySlotView> items,ref Vector2 scroll)
         {

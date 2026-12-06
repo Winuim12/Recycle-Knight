@@ -90,7 +90,7 @@ namespace RecycleKnight.Prototype
             if((SceneReferences.Find<HomeStation2D>()?.IsOpen??false)||(SceneReferences.Find<HomeBusStop2D>()?.IsMenuOpen??false)||
                 (SceneReferences.Find<MagicalTree2D>()?.IsOpen??false))return;
             Clear();open=true;active=this;movementWasEnabled=player.enabled;previousTimeScale=Time.timeScale;
-            cursorWasVisible=Cursor.visible;player.enabled=false;Time.timeScale=0;PlayerInventoryUI.SuppressForFrame();GameFeedback.Play("open");
+            cursorWasVisible=Cursor.visible;player.enabled=false;Time.timeScale=0;PlayerInventoryUI.SuppressForFrame();GameFeedback.Play("forge-open");
         }
         private void Close()
         {
@@ -133,23 +133,24 @@ namespace RecycleKnight.Prototype
                 {message="That material is not needed, or the recipe already has enough.";return;}
                 placed[item]++;forgingProgress=0;
                 message=Ready()?"Ingredients ready. Click the table to hammer until green.":"Add the remaining recipe materials.";
-                GameFeedback.Play("pickup");
+                GameFeedback.Play("forge-place");
             }
         }
+        private int strikeSound;
         private void Strike(Vector2 point)
         {
             if(!Ready()){message="Place all required materials before hammering.";return;}
             if(Time.unscaledTime<nextStrike)return;
             nextStrike=Time.unscaledTime+Mathf.Max(.01f,strikeInterval);
             forgingProgress=Mathf.Min(1,forgingProgress+1f/Mathf.Max(1,strikesRequired));
-            hitPoint=point;hitUntil=Time.unscaledTime+.15f;GameFeedback.Play("hit");
+            hitPoint=point;hitUntil=Time.unscaledTime+.15f;GameFeedback.Play("forge-hit-"+(strikeSound++%3));
             if(forgingProgress<1)return;
             if(state.TryForgeRecipe(Recipe.id))
             {
                 for(int i=0;i<4;i++)placed[i]=0;
                 forgingProgress=0;
                 message=Recipe.name+" forged! Equip it from your backpack.";
-                GameFeedback.Play("pickup");
+                GameFeedback.Play("forge-done");
             }
             else{Clear();message="Stock changed or backpack limit reached. No materials consumed.";}
         }
@@ -185,8 +186,8 @@ namespace RecycleKnight.Prototype
             DrawRecipes(new Rect(p.x+14,p.y+86,332,640));
             var artRect=new Rect(p.x+474,p.y+92,744,416);art?.DrawComponent(artRect,0);
             var gauge=new Rect(p.x+382,p.y+144,38,450);DrawGauge(gauge);
-            GameLocalization.Label(new Rect(p.x+355,p.y+102,110,28),"FORGING",PixelUITheme.Label(18,true,TextAnchor.MiddleCenter));
-            GameLocalization.Label(new Rect(p.x+426,p.y+150,70,24),"READY",PixelUITheme.Label(14,true));
+            PixelUITheme.FitLabel(new Rect(p.x+352,p.y+102,116,28),"FORGING",18,true,TextAnchor.MiddleCenter);
+            PixelUITheme.FitLabel(new Rect(p.x+426,p.y+150,72,24),"READY",14,true,TextAnchor.MiddleLeft,10);
             for(int i=0;i<4;i++)if(placed[i]>0)
             {
                 var r=new Rect(Table.x+55+i*140,Table.y+62,84,80);art?.DrawMaterial(r,i);
@@ -210,7 +211,7 @@ namespace RecycleKnight.Prototype
             else if(hammerCursor)
             {
                 var old=GUI.matrix;
-                if(Time.unscaledTime<hitUntil)GUIUtility.RotateAroundPivot(-22,MousePoint);
+                if(Time.unscaledTime<hitUntil)GUIUtility.RotateAroundPivot(-22,MousePoint*Scale); // pivot is in screen pixels
                 art?.DrawComponent(new Rect(MousePoint.x-20,MousePoint.y-32,86,86),2);GUI.matrix=old;
             }
         }

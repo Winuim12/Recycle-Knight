@@ -33,6 +33,7 @@ namespace RecycleKnight.Prototype
         private const float StompImpactPoseDuration = .24f;
         private const float TimerEpsilon = .00001f;
         private const float FanProjectileSpeed = 4.5f;
+        private const string BeamLoopCue = "boss-beam-loop";
         private State state;private Rigidbody2D body;private TargetHealth2D health;private Collider2D footprint;
         private BossBeam2D beams;private BossArena2D arena;
         private BossAttackWarning2D fanWarning;
@@ -108,6 +109,7 @@ namespace RecycleKnight.Prototype
                         channelTime = 0f;
                         Enter(State.Channel, WheelChannelDuration);
                         beams.Tick(delta, true, wheelAngle);
+                        GameFeedback.StartLoop(BeamLoopCue);
                     }
                     return;
                 }
@@ -130,7 +132,7 @@ namespace RecycleKnight.Prototype
             {
                 channelTime=Mathf.Min(WheelChannelDuration,channelTime+delta);
                 beams.Tick(delta,true,wheelAngle+channelTime*(60f/WheelChannelDuration));
-                if(timer<=0){beams.Stop();wheelCooldown=10;Enter(State.Recovery,2);}return;
+                if(timer<=0){beams.Stop();GameFeedback.StopLoop(BeamLoopCue);wheelCooldown=10;Enter(State.Recovery,2);}return;
             }
             if (state == State.Opening || state == State.Recovery)
             {
@@ -167,7 +169,7 @@ namespace RecycleKnight.Prototype
                 stompTimer += Mathf.Max(stompImpactInterval, stompWarningDuration);
                 stompImpactPose = StompImpactPoseDuration;
                 slamWarning.Hide();
-                GameFeedback.Play("attack");
+                GameFeedback.Play("boss-stomp");
                 BossEffect2D.SpawnStomp(center, stompRadius);
                 if (Vector2.Distance(target.ClosestPoint(center), center) <= stompRadius)
                     player.TakeDamage(10, health);
@@ -211,7 +213,7 @@ namespace RecycleKnight.Prototype
             AimAtPlayer();
             Enter(State.Warning,kind=="Fan"?1f:WheelWarningDuration);
             if(kind=="Wheel")
-            {wheelAngle=Mathf.Atan2(lockedAim.y,lockedAim.x)*Mathf.Rad2Deg;beams.Begin(player,arena!=null?arena.Bounds:new Rect(-12,-12,24,24),lockedCenter,wheelAngle,warningStroke,directionalWarningOpacity);}
+            {GameFeedback.Play("boss-charge");wheelAngle=Mathf.Atan2(lockedAim.y,lockedAim.x)*Mathf.Rad2Deg;beams.Begin(player,arena!=null?arena.Bounds:new Rect(-12,-12,24,24),lockedCenter,wheelAngle,warningStroke,directionalWarningOpacity);}
             else ShowFanWarnings();
         }
 
@@ -237,7 +239,7 @@ namespace RecycleKnight.Prototype
             float due = fanVolleysFired * interval;
             while (due < duration - TimerEpsilon && due <= elapsed + TimerEpsilon)
             {
-                GameFeedback.Play("attack");
+                GameFeedback.Play("boss-volley-" + fanVolleysFired % 3);
                 for (int i = 0; i < fanShotsPerVolley; i++)
                     EnemyProjectile2D.SpawnFan(transform, player,
                         FanDirection(lockedAim, i, fanShotsPerVolley, FanSeparation),
@@ -260,7 +262,7 @@ namespace RecycleKnight.Prototype
                 FanProjectileSpeed * EnemyProjectile2D.Lifetime, warningStroke, fanFillOpacity, fanBoundaryOpacity);
         }
         private void HideFanWarnings() => fanWarning?.Hide();
-        private void CancelHazards(){beams?.Stop();ClearStomp();HideFanWarnings();EnemyProjectile2D.CancelOwned(transform);body.linearVelocity=Vector2.zero;}
+        private void CancelHazards(){beams?.Stop();GameFeedback.StopLoop(BeamLoopCue);ClearStomp();HideFanWarnings();EnemyProjectile2D.CancelOwned(transform);body.linearVelocity=Vector2.zero;}
         private void OnDefeated(TargetHealth2D target)
         {
             if(finished)return;finished=true;CancelHazards();reinforcements.Clear();arena?.SetRestoration(1);

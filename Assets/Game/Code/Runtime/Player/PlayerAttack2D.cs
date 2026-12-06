@@ -90,6 +90,7 @@ namespace RecycleKnight.Prototype
                 equipmentWeapon=item.id;equipmentDirection=movement.FacingDirection.normalized;
                 equipmentStarted=Time.time;equipmentPending=true;contactAt=Time.time+.12f;
                 nextAttackTime=Time.time+(item.id=="air-gun"?.5f:cooldown);
+                WeaponSlashEffect2D.Spawn(transform,item.id,equipmentDirection);
                 GameFeedback.PlayPlayer(GameFeedback.PlayerCue.Swing);return;
             }
             equipmentWeapon=null;

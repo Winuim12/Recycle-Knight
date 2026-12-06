@@ -38,9 +38,11 @@ namespace RecycleKnight.Prototype
                 return scrollThumb;
             }
         }
+        // Extra panel opacity (HudOcclusion); 1 leaves every existing caller unchanged.
+        public static float Opacity = 1f;
         public static void Fill(Rect rect, Color color)
         {
-            Color old = GUI.color; GUI.color = color; GUI.DrawTexture(rect, Texture2D.whiteTexture); GUI.color = old;
+            Color old = GUI.color; color.a *= Opacity; GUI.color = color; GUI.DrawTexture(rect, Texture2D.whiteTexture); GUI.color = old;
         }
         private static Rect Inset(Rect r, float amount) => new Rect(r.x + amount, r.y + amount, Mathf.Max(0, r.width - amount * 2), Mathf.Max(0, r.height - amount * 2));
         private static void Bevel(Rect r, bool inset, Color face, float thickness)
@@ -65,6 +67,27 @@ namespace RecycleKnight.Prototype
             Fill(fill, new Color32(146, 190, 98, 255));
             Fill(new Rect(fill.x, fill.y, fill.width, Mathf.Min(2, fill.height)), new Color32(199, 229, 150, 255));
             Fill(new Rect(fill.x, fill.yMax - Mathf.Min(2, fill.height), fill.width, Mathf.Min(2, fill.height)), new Color32(73, 112, 47, 255));
+        }
+        private static readonly System.Collections.Generic.Dictionary<int, GUIStyle> fitStyles = new System.Collections.Generic.Dictionary<int, GUIStyle>();
+        // Single-line label that shrinks its font until the localized text fits the width.
+        // Vietnamese strings are often longer and carry stacked diacritics, so nothing wraps or gets clipped.
+        public static void FitLabel(Rect rect, string text, int maxSize, bool bold = true, TextAnchor anchor = TextAnchor.MiddleLeft, int minSize = 9)
+        {
+            if (string.IsNullOrEmpty(text)) return;
+            string shown = GameLocalization.Resolve(text);
+            int key = (bold ? 1 : 0) * 32 + (int)anchor;
+            if (!fitStyles.TryGetValue(key, out var style) || style == null)
+            {
+                style = new GUIStyle(GUI.skin.label) { fontStyle = bold ? FontStyle.Bold : FontStyle.Normal, alignment = anchor,
+                    wordWrap = false, clipping = TextClipping.Overflow, padding = new RectOffset(1, 1, 0, 0) };
+                style.normal.textColor = style.hover.textColor = style.active.textColor = style.focused.textColor = Ink;
+                fitStyles[key] = style;
+            }
+            var content = new GUIContent(shown);
+            int size = Mathf.Max(minSize, maxSize);
+            style.fontSize = size;
+            while (size > minSize && style.CalcSize(content).x > rect.width) style.fontSize = --size;
+            GUI.Label(rect, content, style);
         }
         public static GUIStyle Label(int size, bool bold = false, TextAnchor anchor = TextAnchor.UpperLeft)
         {

@@ -28,6 +28,7 @@ namespace RecycleKnight.Prototype
                 var c=hit.collider;if(c.isTrigger||c.transform.IsChildOf(owner))continue;
                 var target=c.GetComponentInParent<TargetHealth2D>();
                 if(target!=null)target.TakeDamage(damage);
+                WeaponSlashEffect2D.Puff(owner,hit.point);
                 Destroy(gameObject);return;
             }
             transform.position+=(Vector3)(direction*distance);remaining-=distance;

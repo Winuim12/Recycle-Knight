@@ -23,7 +23,6 @@ namespace RecycleKnight.Prototype
         private MagicalTree2D tree;
         private HomeBusStop2D bus;
         private float refreshAt;
-        private GUIStyle northStyle,tooltipStyle;
         private string hovered;
         private bool home;
         private int lastDrawnFrame=-1;
@@ -110,7 +109,7 @@ namespace RecycleKnight.Prototype
         {
             terrain=NewTexture(256,210);
             var maps=new List<(Tilemap map, Color32 color, int order, bool pitch)>();
-            var lawn=new Color32(225,235,218,255);
+            var lawn=new Color32(126,170,104,255);
             foreach(var map in FindObjectsByType<Tilemap>())
             {
                 var renderer=map.GetComponent<TilemapRenderer>();
@@ -118,9 +117,9 @@ namespace RecycleKnight.Prototype
                 string name=map.name.ToLowerInvariant();
                 bool pitch=name.Contains("turf");
                 Color32 color;
-                if(name.Contains("road"))color=new Color32(193,203,207,255);
-                else if(name.Contains("paving"))color=new Color32(224,209,174,255);
-                else if(pitch)color=new Color32(73,117,69,255);
+                if(name.Contains("road"))color=new Color32(84,92,104,255);
+                else if(name.Contains("paving"))color=new Color32(212,194,152,255);
+                else if(pitch)color=new Color32(60,124,68,255);
                 else if(name.Contains("lawn"))color=lawn;
                 else continue;
                 maps.Add((map,color,renderer.sortingOrder,pitch));
@@ -147,7 +146,7 @@ namespace RecycleKnight.Prototype
             }
             if(fieldRight-fieldLeft>6 && fieldTop-fieldBottom>6)
             {
-                var line=new Color32(237,245,231,255);
+                var line=new Color32(224,238,214,255);
                 int centerX=(fieldLeft+fieldRight)/2,centerY=(fieldBottom+fieldTop)/2;
                 float radius=(fieldTop-fieldBottom)*.19f;
                 for(int y=fieldBottom+3;y<=fieldTop-3;y++)
@@ -173,9 +172,9 @@ namespace RecycleKnight.Prototype
             }
             float edge=world.width/terrain.width;
             foreach(var footprint in footprints)
-                Paint(Rect.MinMaxRect(footprint.xMin-edge,footprint.yMin-edge,footprint.xMax+edge,footprint.yMax+edge),new Color32(75,95,103,255));
+                Paint(Rect.MinMaxRect(footprint.xMin-edge,footprint.yMin-edge*2,footprint.xMax+edge*2,footprint.yMax+edge),new Color32(34,46,52,255));
             foreach(var footprint in footprints)
-                Paint(footprint,new Color32(223,228,231,255));
+                Paint(footprint,new Color32(232,228,214,255));
             terrain.Apply(false,false);
         }
         private void BuildCleanup(ProceduralCleanupMap2D map)
@@ -183,14 +182,14 @@ namespace RecycleKnight.Prototype
             terrain=NewTexture(ProceduralCleanupLayout.Width,ProceduralCleanupLayout.Height);
             for(int y=0;y<terrain.height;y++)for(int x=0;x<terrain.width;x++)
                 terrain.SetPixel(x,y,map!=null&&map.Layout!=null&&map.Layout.Walk[x,y]?
-                    new Color32(182,164,120,255):new Color32(77,88,69,255));
+                    new Color32(198,176,124,255):new Color32(62,82,58,255));
             terrain.Apply(false,false);pools=FindObjectsByType<AcidPool2D>();
         }
         private void BuildArena()
         {
             terrain=NewTexture(48,48);
             for(int y=0;y<48;y++)for(int x=0;x<48;x++)terrain.SetPixel(x,y,
-                x==0||x==47||y==0||y==47?new Color32(76,81,70,255):new Color32(178,160,123,255));
+                x==0||x==47||y==0||y==47?new Color32(70,74,62,255):new Color32(176,156,118,255));
             terrain.Apply(false,false);
         }
         private void Paint(Rect bounds,Color color)
@@ -217,6 +216,7 @@ namespace RecycleKnight.Prototype
         }
         private static void FillMarker(Rect rect,Color color,bool round)
         {
+            color.a*=PixelUITheme.Opacity;
             if(round)GUI.DrawTexture(rect,Texture2D.whiteTexture,ScaleMode.StretchToFill,true,0f,color,0f,rect.width/2);
             else PixelUITheme.Fill(rect,color);
         }
@@ -229,11 +229,17 @@ namespace RecycleKnight.Prototype
             {
                 float scale=Mathf.Max(.01f,Mathf.Min(Screen.width/960f,Screen.height/720f));
                 GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);GUI.color=Color.white;GUI.depth=-5;
-                var frame=new Rect(Screen.width/scale-232,12,220,210);PixelUITheme.Panel(frame);
-                var northHeader=new Rect(frame.x+8,frame.y+5,204,17);
-                var inset=new Rect(frame.x+8,frame.y+26,204,160);PixelUITheme.Slot(inset);
-                float fit=Mathf.Min((inset.width-8)/world.width,(inset.height-8)/world.height);
-                var area=new Rect(inset.center.x-world.width*fit/2,inset.center.y-world.height*fit/2,world.width*fit,world.height*fit);
+                var frame=new Rect(Screen.width/scale-238,12,226,238);
+                HudOcclusion.Apply(HudOcclusion.Alpha("minimap",HudOcclusion.Scaled(frame,scale),player.transform));
+                HudSkin.Panel(frame,1f);
+                HudSkin.Label(new Rect(frame.x+14,frame.y+9,120,18),"MAP",13,HudSkin.Accent,true);
+                HudArt.Draw(new Rect(frame.xMax-32,frame.y+8,18,18),HudArt.Icon.Compass);
+                var inset=new Rect(frame.x+16,frame.y+34,frame.width-32,frame.height-34-32);
+                HudSkin.Notched(inset,2,HudSkin.Border);
+                HudSkin.Box(new Rect(inset.x+2,inset.y+2,inset.width-4,inset.height-4),new Color32(12,22,26,255));
+                var room=new Rect(inset.x+9,inset.y+9,inset.width-18,inset.height-18);
+                float fit=Mathf.Min(room.width/world.width,room.height/world.height);
+                var area=new Rect(room.center.x-world.width*fit/2,room.center.y-world.height*fit/2,world.width*fit,world.height*fit);
                 GUI.DrawTexture(area,terrain,ScaleMode.StretchToFill);hovered=null;
                 foreach(var pool in pools)
                 {
@@ -251,14 +257,51 @@ namespace RecycleKnight.Prototype
                         boss?new Color32(166,54,104,255):ranged?new Color32(246,156,87,255):new Color32(232,99,95,255),
                         round:!boss&&!ranged);
                 }
-                DrawMarker(area,player.transform.position,10,"You",new Color32(88,234,250,255),round:true);
-                if(northStyle==null)northStyle=PixelUITheme.Label(12,true,TextAnchor.MiddleRight);
-                GameLocalization.Label(northHeader,"↑ N",northStyle);
-                if(tooltipStyle==null)tooltipStyle=PixelUITheme.Label(12,true,TextAnchor.MiddleCenter);
-                GameLocalization.Label(new Rect(frame.x+6,frame.yMax-23,frame.width-12,18),hovered??"",tooltipStyle);
+                DrawPlayer(area);
+                DrawCompass(inset);
+                bool tip=hovered!=null;
+                HudSkin.Label(new Rect(frame.x+10,frame.yMax-28,frame.width-20,20),tip?hovered:LocationName,12,
+                    tip?HudSkin.Text:HudSkin.TextDim,tip,TextAnchor.MiddleCenter);
                 if(Event.current.type==EventType.Repaint)lastDrawnFrame=Time.frameCount;
             }
-            finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
+            finally{GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;PixelUITheme.Opacity=1f;}
+        }
+        private string LocationName=>home?"HCMUT campus":scene.name=="PrototypeMap"?"Map 1":
+            scene.name=="PrototypeMap2"?"Map 2":scene.name=="FinalBoss"?"Boss arena":"";
+        // Facing arrow with a soft pulse so the player is easy to spot.
+        private void DrawPlayer(Rect area)
+        {
+            Vector2 centre=MapPoint(area,player.transform.position);
+            centre.x=Mathf.Clamp(centre.x,area.xMin+4,area.xMax-4);centre.y=Mathf.Clamp(centre.y,area.yMin+4,area.yMax-4);
+            float pulse=Mathf.Repeat(Time.unscaledTime,1.4f)/1.4f,radius=6+9*pulse;
+            HudSkin.Circle(new Rect(centre.x-radius,centre.y-radius,radius*2,radius*2),new Color(.35f,.92f,.98f,.5f*(1-pulse)));
+            var facing=player.FacingDirection.sqrMagnitude>.001f?player.FacingDirection:Vector2.down;
+            var marker=new Rect(centre.x-8,centre.y-8,16,16);
+            if(marker.Contains(Event.current.mousePosition))hovered="You";
+            // RotateAroundPivot takes its pivot in screen pixels, but this HUD draws under a scaled matrix.
+            // Rotate in unscaled screen space so the arrow stays on its minimap position at every resolution.
+            var matrix=GUI.matrix;
+            float k=matrix.m00;
+            var screenCentre=new Vector2(centre.x*k,centre.y*k);
+            GUI.matrix=Matrix4x4.identity;
+            GUIUtility.RotateAroundPivot(Mathf.Atan2(facing.x,facing.y)*Mathf.Rad2Deg,screenCentre);
+            GUI.DrawTexture(new Rect(screenCentre.x-8*k,screenCentre.y-8*k,16*k,16*k),HudSkin.Arrow,ScaleMode.StretchToFill,true);
+            GUI.matrix=matrix;
+        }
+        // Four compass points on the map border; north is highlighted.
+        private static void DrawCompass(Rect inset)
+        {
+            CompassPoint(new Vector2(inset.center.x,inset.yMin),"N",true);
+            CompassPoint(new Vector2(inset.xMax,inset.center.y),"E",false);
+            CompassPoint(new Vector2(inset.center.x,inset.yMax),"S",false);
+            CompassPoint(new Vector2(inset.xMin,inset.center.y),"W",false);
+        }
+        private static void CompassPoint(Vector2 centre,string letter,bool north)
+        {
+            var badge=new Rect(centre.x-9,centre.y-9,18,18);
+            HudSkin.Circle(badge,HudSkin.Border);
+            HudSkin.Circle(new Rect(badge.x+1,badge.y+1,16,16),north?(Color)new Color32(206,64,64,255):HudSkin.BadgeFill);
+            HudSkin.Label(new Rect(badge.x,badge.y,badge.width,badge.height-1),letter,10,north?Color.white:HudSkin.TextDim,true,TextAnchor.MiddleCenter);
         }
         private void DrawHome(Rect area)
         {
