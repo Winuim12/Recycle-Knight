@@ -9,7 +9,7 @@ namespace RecycleKnight.BuildTools
 {
     /// <summary>
     /// Builds a release (non-development) Windows 64-bit player from the enabled
-    /// scenes in Build Settings. Run headless by build.bat at the project root:
+    /// scenes in Build Settings. Run headless via Tools/Build/build.bat:
     ///   Unity.exe -batchmode -quit -projectPath &lt;project&gt; -buildTarget Win64
     ///     -executeMethod RecycleKnight.BuildTools.WindowsReleaseBuilder.Build
     ///     [-buildOutput "D:\path\RecycleKnight.exe"]

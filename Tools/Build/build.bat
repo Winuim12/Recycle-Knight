@@ -1,15 +1,21 @@
 @echo off
 setlocal
 rem Build Recycle Knight cho Windows ma khong mo giao dien Unity.
-rem Can: Unity 6000.4.7f1 da cai qua Unity Hub va da dang nhap (license Personal la du).
-rem Neu Unity cai o cho khac, sua dong UNITY_EXE ben duoi cho dung duong dan Unity.exe.
+rem Dung phien ban Unity khai bao trong ProjectSettings\ProjectVersion.txt.
+rem Neu Unity cai o cho khac, dat bien moi truong UNITY_EXE den Unity.exe.
 
-if not defined UNITY_EXE set "UNITY_EXE=G:\unityeditor\6000.4.7f1\Editor\Unity.exe"
-rem Du phong: thu muc cai mac dinh cua Unity Hub.
-if not exist "%UNITY_EXE%" set "UNITY_EXE=C:\Program Files\Unity\Hub\Editor\6000.4.7f1\Editor\Unity.exe"
+for %%I in ("%~dp0..\..") do set "PROJECT=%%~fI"
+set "UNITY_VERSION="
+for /f "usebackq tokens=1,2" %%A in ("%PROJECT%\ProjectSettings\ProjectVersion.txt") do (
+    if "%%A"=="m_EditorVersion:" set "UNITY_VERSION=%%B"
+)
+if not defined UNITY_VERSION (
+    echo Khong doc duoc phien ban Unity trong "%PROJECT%\ProjectSettings\ProjectVersion.txt".
+    pause
+    exit /b 1
+)
+if not defined UNITY_EXE set "UNITY_EXE=%ProgramFiles%\Unity\Hub\Editor\%UNITY_VERSION%\Editor\Unity.exe"
 
-set "PROJECT=%~dp0"
-set "PROJECT=%PROJECT:~0,-1%"
 set "OUTPUT=%PROJECT%\Builds\Windows\RecycleKnight.exe"
 set "LOG=%PROJECT%\Builds\build.log"
 
@@ -42,6 +48,6 @@ exit /b 0
 :nounity
 echo Khong tim thay Unity tai:
 echo   %UNITY_EXE%
-echo Hay cai Unity 6000.4.7f1 qua Unity Hub, hoac sua dong UNITY_EXE trong build.bat.
+echo Hay cai Unity %UNITY_VERSION% qua Unity Hub, hoac dat bien moi truong UNITY_EXE.
 pause
 exit /b 1
