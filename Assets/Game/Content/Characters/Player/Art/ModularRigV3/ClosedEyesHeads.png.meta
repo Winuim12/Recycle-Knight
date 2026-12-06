@@ -1,0 +1,292 @@
+fileFormatVersion: 2
+guid: 1e38828cc6ea98948bcda79ca6250250
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2817954887141521307
+    second: ClosedEyesHeads_0
+  - first:
+      213: 5612754761408783279
+    second: ClosedEyesHeads_1
+  - first:
+      213: 8526756352262926890
+    second: ClosedEyesHeads_2
+  - first:
+      213: -8463350670764544852
+    second: ClosedEyesHeads_3
+  - first:
+      213: 5927222383817581897
+    second: ClosedEyesHeads_4
+  - first:
+      213: 2531536931481081475
+    second: ClosedEyesHeads_5
+  - first:
+      213: -1763378888933535181
+    second: ClosedEyesHeads_6
+  - first:
+      213: 7895830028220740328
+    second: ClosedEyesHeads_7
+  - first:
+      213: -4836396591896697214
+    second: ClosedEyesHeads_8
+  - first:
+      213: -328444607455094949
+    second: ClosedEyesHeads_9
+  - first:
+      213: 1034297538112894351
+    second: ClosedEyesHeads_10
+  - first:
+      213: -6731979349371225741
+    second: ClosedEyesHeads_11
+  - first:
+      213: -5531712025169427308
+    second: ClosedEyesHeads_12
+  - first:
+      213: 302732055303576865
+    second: ClosedEyesHeads_13
+  - first:
+      213: -4595745783899550388
+    second: ClosedEyesHeads_14
+  - first:
+      213: 2054441014243231797
+    second: ClosedEyesHeads_15
+  - first:
+      213: -3820989313915787969
+    second: ClosedEyesHeads_16
+  - first:
+      213: 1024539408636405377
+    second: ClosedEyesHeads_17
+  - first:
+      213: 4918834436621360273
+    second: ClosedEyesHeads_18
+  - first:
+      213: 1422606823746006709
+    second: ClosedEyesHeads_19
+  - first:
+      213: 6006911701625579593
+    second: ClosedEyesHeads_20
+  - first:
+      213: 718396036795309021
+    second: ClosedEyesHeads_21
+  - first:
+      213: 4735251429124805073
+    second: ClosedEyesHeads_22
+  - first:
+      213: -3973151942735026093
+    second: ClosedEyesHeads_23
+  - first:
+      213: -3285829512677097881
+    second: ClosedEyesHeads_24
+  - first:
+      213: 7346065921713217334
+    second: ClosedEyesHeads_25
+  - first:
+      213: 6515232466163071032
+    second: ClosedEyesHeads_26
+  - first:
+      213: 2748656386230849835
+    second: ClosedEyesHeads_27
+  - first:
+      213: 4507914426630635794
+    second: ClosedEyesHeads_28
+  - first:
+      213: 1806080882226892036
+    second: ClosedEyesHeads_29
+  - first:
+      213: 7676913712059573096
+    second: ClosedEyesHeads_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ClosedEyes_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 97
+        width: 599
+        height: 503
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1f3b868960c4d4facf3e96c74430c1
+      internalID: 551949109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClosedEyes_1
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 97
+        width: 575
+        height: 503
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e611a943012844bac1b33346b48b5b
+      internalID: 828406560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClosedEyes_2
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 85
+        width: 492
+        height: 515
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44dbb8825b507444aaedc09ffed82d52
+      internalID: -2118626348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 799bd72cd233d3e49a55aed1cae68e62
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ClosedEyes_0: 551949109
+      ClosedEyes_1: 828406560
+      ClosedEyes_2: -2118626348
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

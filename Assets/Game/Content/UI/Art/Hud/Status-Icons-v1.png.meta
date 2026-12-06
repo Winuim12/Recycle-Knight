@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 7a095cac7a1991449b8cefd6e3cbf6cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2803522093857929904
+    second: Status-Icons-v1_0
+  - first:
+      213: 2741740512254298835
+    second: Status-Icons-v1_1
+  - first:
+      213: 6978541070193323473
+    second: Status-Icons-v1_2
+  - first:
+      213: 1148996888536248667
+    second: Status-Icons-v1_3
+  - first:
+      213: -105142913238985659
+    second: Status-Icons-v1_4
+  - first:
+      213: 9023918029278931751
+    second: Status-Icons-v1_5
+  - first:
+      213: -1480091527092604298
+    second: Status-Icons-v1_6
+  - first:
+      213: -5318467007488832281
+    second: Status-Icons-v1_7
+  - first:
+      213: 6139727305579185652
+    second: Status-Icons-v1_8
+  - first:
+      213: -4001218963291268504
+    second: Status-Icons-v1_9
+  - first:
+      213: 3748381230826778684
+    second: Status-Icons-v1_10
+  - first:
+      213: 7996459917923844161
+    second: Status-Icons-v1_11
+  - first:
+      213: -3030019918105178370
+    second: Status-Icons-v1_12
+  - first:
+      213: 695501314538521334
+    second: Status-Icons-v1_13
+  - first:
+      213: 9112103242312745918
+    second: Status-Icons-v1_14
+  - first:
+      213: -8430271402397992516
+    second: Status-Icons-v1_15
+  - first:
+      213: -7490526660249353229
+    second: Status-Icons-v1_16
+  - first:
+      213: 1223964349315330842
+    second: Status-Icons-v1_17
+  - first:
+      213: -3738847938660615113
+    second: Status-Icons-v1_18
+  - first:
+      213: 3412234712061185454
+    second: Status-Icons-v1_19
+  - first:
+      213: 4446480712684628569
+    second: Status-Icons-v1_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Status-Icons-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 698
+        width: 373
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05583a36283e719d0800000000000000
+      internalID: -2803522093857929904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1053
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da0733387e9c0620800000000000000
+      internalID: 2741740512254298835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 673
+        width: 373
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dde8532122c8d060800000000000000
+      internalID: 6978541070193323473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1051
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b517b3d159e02ff00800000000000000
+      internalID: 1148996888536248667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_4
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 714
+        width: 287
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5449db5d3157a8ef0800000000000000
+      internalID: -105142913238985659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 949
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72be96903a56b3d70800000000000000
+      internalID: 9023918029278931751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 698
+        width: 327
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67274941998a57be0800000000000000
+      internalID: -1480091527092604298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 876
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec4ef46f620136b0800000000000000
+      internalID: -5318467007488832281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 394
+        width: 345
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f540da6471b43550800000000000000
+      internalID: 6139727305579185652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_9
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 343
+        width: 303
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a97706d80d878c0800000000000000
+      internalID: -4001218963291268504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_10
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 372
+        width: 359
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30fb22aedce40430800000000000000
+      internalID: 3748381230826778684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_11
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 623
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1400084ade129fe60800000000000000
+      internalID: 7996459917923844161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 371
+        width: 315
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe8bfe20f433f5d0800000000000000
+      internalID: -3030019918105178370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2c2e9b2cae6a900800000000000000
+      internalID: 695501314538521334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_14
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 23
+        width: 319
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb38cb2fe91b47e70800000000000000
+      internalID: 9112103242312745918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_15
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 325
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9fee333d8a10b80800000000000000
+      internalID: -8430271402397992516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_16
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 266
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f38e3360bd4c0890800000000000000
+      internalID: -7490526660249353229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 21
+        width: 333
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13bea247156cf010800000000000000
+      internalID: 1223964349315330842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_18
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 230
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cbeeaeb91fc1cc0800000000000000
+      internalID: -3738847938660615113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_19
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 33
+        width: 125
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead0aae4461ba5f20800000000000000
+      internalID: 3412234712061185454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Status-Icons-v1_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 38
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a613456a215bd30800000000000000
+      internalID: 4446480712684628569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Status-Icons-v1_0: -2803522093857929904
+      Status-Icons-v1_1: 2741740512254298835
+      Status-Icons-v1_10: 3748381230826778684
+      Status-Icons-v1_11: 7996459917923844161
+      Status-Icons-v1_12: -3030019918105178370
+      Status-Icons-v1_13: 695501314538521334
+      Status-Icons-v1_14: 9112103242312745918
+      Status-Icons-v1_15: -8430271402397992516
+      Status-Icons-v1_16: -7490526660249353229
+      Status-Icons-v1_17: 1223964349315330842
+      Status-Icons-v1_18: -3738847938660615113
+      Status-Icons-v1_19: 3412234712061185454
+      Status-Icons-v1_2: 6978541070193323473
+      Status-Icons-v1_20: 4446480712684628569
+      Status-Icons-v1_3: 1148996888536248667
+      Status-Icons-v1_4: -105142913238985659
+      Status-Icons-v1_5: 9023918029278931751
+      Status-Icons-v1_6: -1480091527092604298
+      Status-Icons-v1_7: -5318467007488832281
+      Status-Icons-v1_8: 6139727305579185652
+      Status-Icons-v1_9: -4001218963291268504
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

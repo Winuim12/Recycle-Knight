@@ -1,0 +1,7372 @@
+[
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Weapon_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      767.0,
+      1152.0,
+      69.0,
+      357.0
+    ],
+    "pivot": [
+      34.5,
+      82.11
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Weapon_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      783.0,
+      787.0,
+      148.0,
+      365.0
+    ],
+    "pivot": [
+      74.0,
+      302.949982
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Weapon_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      771.0,
+      384.0,
+      92.0,
+      376.0
+    ],
+    "pivot": [
+      46.0,
+      312.08
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Weapon_3_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      703.0,
+      53.0,
+      284.0,
+      331.0
+    ],
+    "pivot": [
+      71.0,
+      72.82
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Armor_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      80.0,
+      1026.0,
+      242.0,
+      228.0
+    ],
+    "pivot": [
+      121.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Armor_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      71.0,
+      526.0,
+      247.0,
+      243.0
+    ],
+    "pivot": [
+      123.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "inventory-icon",
+    "direction": "ui",
+    "index": 0,
+    "sprite": "Armor_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      63.0,
+      35.0,
+      259.0,
+      262.0
+    ],
+    "pivot": [
+      129.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Weapon_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      187.0,
+      1152.0,
+      77.0,
+      357.0
+    ],
+    "pivot": [
+      38.5,
+      82.11
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 0,
+    "sprite": "WeaponAction_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      83.0,
+      671.0,
+      88.0,
+      249.0
+    ],
+    "pivot": [
+      38.5408478,
+      221.330444
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 1,
+    "sprite": "WeaponAction_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      310.0,
+      751.0,
+      161.0,
+      235.0
+    ],
+    "pivot": [
+      135.919,
+      41.8200073
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 2,
+    "sprite": "WeaponAction_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      579.0,
+      745.0,
+      132.0,
+      262.0
+    ],
+    "pivot": [
+      103.821594,
+      39.10565
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 3,
+    "sprite": "WeaponAction_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      800.0,
+      685.0,
+      133.0,
+      201.0
+    ],
+    "pivot": [
+      34.7875977,
+      176.813354
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 4,
+    "sprite": "WeaponAction_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1049.0,
+      672.0,
+      238.0,
+      209.0
+    ],
+    "pivot": [
+      32.11194,
+      177.109741
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 5,
+    "sprite": "WeaponAction_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1355.0,
+      668.0,
+      85.0,
+      249.0
+    ],
+    "pivot": [
+      36.7359619,
+      222.07428
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      51.0,
+      754.0,
+      260.0,
+      255.0
+    ],
+    "pivot": [
+      36.4,
+      219.3
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      409.0,
+      773.0,
+      275.0,
+      271.0
+    ],
+    "pivot": [
+      38.5,
+      37.94
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      805.0,
+      754.0,
+      259.0,
+      255.0
+    ],
+    "pivot": [
+      222.74,
+      219.3
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      1136.0,
+      754.0,
+      261.0,
+      255.0
+    ],
+    "pivot": [
+      36.54,
+      219.3
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Weapon_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      110.0,
+      788.0,
+      219.0,
+      364.0
+    ],
+    "pivot": [
+      109.5,
+      302.12
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 0,
+    "sprite": "WeaponAction_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      64.0,
+      699.0,
+      126.0,
+      303.0
+    ],
+    "pivot": [
+      64.37656,
+      277.895325
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 1,
+    "sprite": "WeaponAction_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      256.0,
+      699.0,
+      176.0,
+      280.0
+    ],
+    "pivot": [
+      149.48291,
+      255.75
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 2,
+    "sprite": "WeaponAction_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      498.0,
+      783.0,
+      236.0,
+      235.0
+    ],
+    "pivot": [
+      144.619446,
+      37.1730347
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 3,
+    "sprite": "WeaponAction_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      820.0,
+      694.0,
+      180.0,
+      257.0
+    ],
+    "pivot": [
+      87.49133,
+      232.832642
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 4,
+    "sprite": "WeaponAction_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1065.0,
+      699.0,
+      240.0,
+      275.0
+    ],
+    "pivot": [
+      29.2976074,
+      249.8761
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 5,
+    "sprite": "WeaponAction_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1347.0,
+      699.0,
+      125.0,
+      303.0
+    ],
+    "pivot": [
+      61.49341,
+      277.860229
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      50.0,
+      695.0,
+      321.0,
+      291.0
+    ],
+    "pivot": [
+      44.94,
+      250.26001
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      426.0,
+      704.0,
+      326.0,
+      296.0
+    ],
+    "pivot": [
+      45.64,
+      41.44
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      783.0,
+      692.0,
+      317.0,
+      297.0
+    ],
+    "pivot": [
+      272.62,
+      255.42
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      1180.0,
+      692.0,
+      331.0,
+      297.0
+    ],
+    "pivot": [
+      46.34,
+      255.42
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Weapon_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      138.0,
+      384.0,
+      149.0,
+      376.0
+    ],
+    "pivot": [
+      74.5,
+      312.08
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 0,
+    "sprite": "WeaponAction_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      76.0,
+      695.0,
+      89.0,
+      281.0
+    ],
+    "pivot": [
+      48.781456,
+      253.282959
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 1,
+    "sprite": "WeaponAction_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      298.0,
+      776.0,
+      211.0,
+      179.0
+    ],
+    "pivot": [
+      32.3179321,
+      154.421631
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 2,
+    "sprite": "WeaponAction_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      554.0,
+      764.0,
+      134.0,
+      245.0
+    ],
+    "pivot": [
+      113.434387,
+      38.3834839
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 3,
+    "sprite": "WeaponAction_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      815.0,
+      703.0,
+      125.0,
+      232.0
+    ],
+    "pivot": [
+      38.4249268,
+      209.42218
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 4,
+    "sprite": "WeaponAction_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1090.0,
+      703.0,
+      200.0,
+      243.0
+    ],
+    "pivot": [
+      30.399292,
+      215.347473
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 5,
+    "sprite": "WeaponAction_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1369.0,
+      696.0,
+      88.0,
+      280.0
+    ],
+    "pivot": [
+      41.9555664,
+      252.328857
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      42.0,
+      750.0,
+      278.0,
+      285.0
+    ],
+    "pivot": [
+      58.936,
+      224.58
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      399.0,
+      756.0,
+      280.0,
+      284.0
+    ],
+    "pivot": [
+      59.36,
+      60.208
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      764.0,
+      752.0,
+      281.0,
+      285.0
+    ],
+    "pivot": [
+      221.428,
+      224.58
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      1132.0,
+      752.0,
+      276.0,
+      287.0
+    ],
+    "pivot": [
+      58.512,
+      226.155991
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Weapon_3_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      100.0,
+      41.0,
+      191.0,
+      319.0
+    ],
+    "pivot": [
+      95.5,
+      47.8500023
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 0,
+    "sprite": "WeaponAction_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      49.0,
+      683.0,
+      147.0,
+      269.0
+    ],
+    "pivot": [
+      102.813919,
+      234.7174
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 1,
+    "sprite": "WeaponAction_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      299.0,
+      713.0,
+      161.0,
+      251.0
+    ],
+    "pivot": [
+      118.643089,
+      220.09967
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 2,
+    "sprite": "WeaponAction_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      562.0,
+      728.0,
+      127.0,
+      236.0
+    ],
+    "pivot": [
+      82.20599,
+      208.381531
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 3,
+    "sprite": "WeaponAction_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      835.0,
+      728.0,
+      124.0,
+      236.0
+    ],
+    "pivot": [
+      77.33093,
+      207.60376
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 4,
+    "sprite": "WeaponAction_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1068.0,
+      728.0,
+      125.0,
+      236.0
+    ],
+    "pivot": [
+      79.49573,
+      207.808228
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "down",
+    "index": 5,
+    "sprite": "WeaponAction_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1334.0,
+      683.0,
+      152.0,
+      269.0
+    ],
+    "pivot": [
+      43.8968544,
+      233.556824
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      90.0,
+      692.0,
+      264.0,
+      319.0
+    ],
+    "pivot": [
+      132.0,
+      57.420002
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      474.0,
+      692.0,
+      263.0,
+      319.0
+    ],
+    "pivot": [
+      131.5,
+      57.420002
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      848.0,
+      692.0,
+      272.0,
+      319.0
+    ],
+    "pivot": [
+      136.0,
+      57.420002
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      1237.0,
+      692.0,
+      267.0,
+      319.0
+    ],
+    "pivot": [
+      133.5,
+      57.420002
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      80.0,
+      1026.0,
+      242.0,
+      228.0
+    ],
+    "pivot": [
+      121.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      73.0,
+      1283.0,
+      257.0,
+      233.0
+    ],
+    "pivot": [
+      128.5,
+      233.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      77.0,
+      23.0,
+      314.0,
+      337.0
+    ],
+    "pivot": [
+      157.0,
+      168.5
+    ],
+    "ppu": 732.6087,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      89.0,
+      379.0,
+      262.0,
+      237.0
+    ],
+    "pivot": [
+      131.0,
+      118.5
+    ],
+    "ppu": 474.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      71.0,
+      526.0,
+      247.0,
+      243.0
+    ],
+    "pivot": [
+      123.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      70.0,
+      790.0,
+      246.0,
+      216.0
+    ],
+    "pivot": [
+      123.0,
+      216.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      67.0,
+      33.0,
+      315.0,
+      327.0
+    ],
+    "pivot": [
+      157.5,
+      163.5
+    ],
+    "ppu": 710.869568,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      86.0,
+      381.0,
+      274.0,
+      239.0
+    ],
+    "pivot": [
+      137.0,
+      119.5
+    ],
+    "ppu": 478.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      63.0,
+      35.0,
+      259.0,
+      262.0
+    ],
+    "pivot": [
+      129.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Armor_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      51.0,
+      315.0,
+      284.0,
+      211.0
+    ],
+    "pivot": [
+      142.0,
+      211.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-chest",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      40.0,
+      33.0,
+      364.0,
+      327.0
+    ],
+    "pivot": [
+      182.0,
+      163.5
+    ],
+    "ppu": 710.869568,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-helmet",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      65.0,
+      384.0,
+      318.0,
+      258.0
+    ],
+    "pivot": [
+      159.0,
+      129.0
+    ],
+    "ppu": 516.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "torso",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Body_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      73.0,
+      804.0,
+      230.0,
+      220.0
+    ],
+    "pivot": [
+      115.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "left-arm",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Body_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      129.0,
+      341.0,
+      146.0,
+      220.0
+    ],
+    "pivot": [
+      55.6734848,
+      201.691986
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "right-arm",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Body_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      97.0,
+      561.0,
+      136.0,
+      223.0
+    ],
+    "pivot": [
+      95.0767746,
+      204.381241
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "standing-legs",
+    "direction": "down",
+    "index": 0,
+    "sprite": "FittedLegs_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      57.0,
+      1313.0,
+      266.0,
+      231.0
+    ],
+    "pivot": [
+      133.0,
+      231.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "head",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Body_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      64.0,
+      1054.0,
+      246.0,
+      206.0
+    ],
+    "pivot": [
+      123.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "hair",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Body_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      50.0,
+      1297.0,
+      277.0,
+      204.0
+    ],
+    "pivot": [
+      138.5,
+      204.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "closed-head",
+    "direction": "down",
+    "index": 0,
+    "sprite": "ClosedEyes_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ClosedEyesHeads.png",
+    "rect": [
+      82.0,
+      97.0,
+      599.0,
+      503.0
+    ],
+    "pivot": [
+      299.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "head",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Female_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      90.0,
+      313.0,
+      224.0,
+      196.0
+    ],
+    "pivot": [
+      112.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "hair",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Female_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      87.0,
+      535.0,
+      230.0,
+      282.0
+    ],
+    "pivot": [
+      115.0,
+      282.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "closed-head",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Female_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      90.0,
+      82.0,
+      224.0,
+      200.0
+    ],
+    "pivot": [
+      112.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "support-arm-and-bag",
+    "direction": "down",
+    "index": 0,
+    "sprite": "PickupBag_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupBag.png",
+    "rect": [
+      166.0,
+      39.0,
+      352.0,
+      738.0
+    ],
+    "pivot": [
+      207.763763,
+      671.272339
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1881,
+    "textureHeight": 836
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 0,
+    "sprite": "FrontPunch_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      95.0,
+      192.0,
+      210.0,
+      360.0
+    ],
+    "pivot": [
+      105.12722,
+      328.916534
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Student defeat 0:0",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      0.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      220.96
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Pickup_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      76.0,
+      697.0,
+      79.0,
+      311.0
+    ],
+    "pivot": [
+      39.5069122,
+      281.832275
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 0,
+    "sprite": "Fertilizing arm 0-0",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      128.0,
+      592.0,
+      98.0,
+      247.0
+    ],
+    "pivot": [
+      48.5,
+      240.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 1,
+    "sprite": "FrontPunch_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      446.0,
+      233.0,
+      209.0,
+      319.0
+    ],
+    "pivot": [
+      105.962234,
+      291.574463
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 1,
+    "sprite": "Student defeat 0:1",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      512.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      220.96
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 1,
+    "sprite": "Pickup_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      298.0,
+      700.0,
+      235.0,
+      288.0
+    ],
+    "pivot": [
+      41.5921631,
+      260.979126
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 1,
+    "sprite": "Fertilizing arm 0-1",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      411.0,
+      592.0,
+      163.0,
+      247.0
+    ],
+    "pivot": [
+      50.0000038,
+      240.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 2,
+    "sprite": "FrontPunch_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      783.0,
+      173.0,
+      231.0,
+      379.0
+    ],
+    "pivot": [
+      118.095062,
+      346.473724
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 2,
+    "sprite": "Student defeat 0:2",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      1024.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      221.96
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 2,
+    "sprite": "Pickup_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      542.0,
+      718.0,
+      185.0,
+      282.0
+    ],
+    "pivot": [
+      38.1398926,
+      253.095276
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 2,
+    "sprite": "Fertilizing arm 0-2",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      695.0,
+      592.0,
+      178.0,
+      249.0
+    ],
+    "pivot": [
+      52.0,
+      241.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 3,
+    "sprite": "FrontPunch_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      1119.0,
+      150.0,
+      288.0,
+      402.0
+    ],
+    "pivot": [
+      144.689209,
+      367.872437
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 3,
+    "sprite": "Student defeat 0:3",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      0.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      267.96
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 3,
+    "sprite": "Pickup_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      773.0,
+      733.0,
+      236.0,
+      267.0
+    ],
+    "pivot": [
+      48.9966431,
+      235.63269
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 3,
+    "sprite": "Fertilizing arm 0-3",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1001.0,
+      592.0,
+      178.0,
+      248.0
+    ],
+    "pivot": [
+      53.4999962,
+      240.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 4,
+    "sprite": "FrontPunch_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      1513.0,
+      178.0,
+      220.0,
+      374.0
+    ],
+    "pivot": [
+      108.784149,
+      342.00592
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 4,
+    "sprite": "Student defeat 0:4",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      512.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      283.960022
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 4,
+    "sprite": "Pickup_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1045.0,
+      699.0,
+      265.0,
+      301.0
+    ],
+    "pivot": [
+      42.4578857,
+      272.282532
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 4,
+    "sprite": "Fertilizing arm 0-4",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1303.0,
+      592.0,
+      134.0,
+      247.0
+    ],
+    "pivot": [
+      51.5,
+      240.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "down",
+    "index": 5,
+    "sprite": "FrontPunch_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FrontPunch-v2.png",
+    "rect": [
+      1867.0,
+      191.0,
+      211.0,
+      361.0
+    ],
+    "pivot": [
+      106.449013,
+      330.112854
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "down",
+    "index": 5,
+    "sprite": "Student defeat 0:5",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Down-v2.png",
+    "rect": [
+      1024.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      255.0,
+      278.96
+    ],
+    "ppu": 307.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "down",
+    "index": 5,
+    "sprite": "Pickup_0_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1380.0,
+      698.0,
+      81.0,
+      310.0
+    ],
+    "pivot": [
+      40.3615723,
+      280.532776
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "down",
+    "index": 5,
+    "sprite": "Fertilizing arm 0-5",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1584.0,
+      592.0,
+      99.0,
+      248.0
+    ],
+    "pivot": [
+      50.5,
+      240.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "down",
+    "index": 0,
+    "sprite": "EquipmentHand_0_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      128.0,
+      1277.0,
+      117.0,
+      245.0
+    ],
+    "pivot": [
+      44.6014061,
+      223.555389
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "down",
+    "index": 1,
+    "sprite": "EquipmentHand_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      95.0,
+      1051.0,
+      193.0,
+      201.0
+    ],
+    "pivot": [
+      48.03216,
+      183.551682
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "down",
+    "index": 2,
+    "sprite": "EquipmentHand_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      128.0,
+      772.0,
+      104.0,
+      279.0
+    ],
+    "pivot": [
+      48.04153,
+      24.3402
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "down",
+    "index": 3,
+    "sprite": "EquipmentHand_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      68.0,
+      518.0,
+      204.0,
+      231.0
+    ],
+    "pivot": [
+      53.7533875,
+      210.660156
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "down",
+    "index": 4,
+    "sprite": "EquipmentHand_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      98.0,
+      329.0,
+      165.0,
+      167.0
+    ],
+    "pivot": [
+      54.5214272,
+      152.274673
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "down",
+    "index": 0,
+    "sprite": "FittedLegs_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      79.0,
+      1001.0,
+      214.0,
+      252.0
+    ],
+    "pivot": [
+      107.0,
+      252.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      0.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      181.0,
+      162.080017
+    ],
+    "ppu": 265.6,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "down",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      0.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.5,
+      160.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "down",
+    "index": 1,
+    "sprite": "FittedLegs_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      86.0,
+      693.0,
+      206.0,
+      251.0
+    ],
+    "pivot": [
+      103.0,
+      251.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      362.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      181.0,
+      162.080017
+    ],
+    "ppu": 265.6,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "down",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      362.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.5,
+      160.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "down",
+    "index": 2,
+    "sprite": "FittedLegs_0_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      29.0,
+      397.0,
+      282.0,
+      240.0
+    ],
+    "pivot": [
+      141.0,
+      240.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      724.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      181.0,
+      162.080017
+    ],
+    "ppu": 265.6,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "down",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      724.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.5,
+      161.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "down",
+    "index": 3,
+    "sprite": "FittedLegs_0_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      86.0,
+      65.0,
+      206.0,
+      264.0
+    ],
+    "pivot": [
+      103.0,
+      264.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      1086.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      181.0,
+      162.080017
+    ],
+    "ppu": 265.6,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "down",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      1086.0,
+      724.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.5,
+      160.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Weapon_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      470.0,
+      1152.0,
+      76.0,
+      357.0
+    ],
+    "pivot": [
+      38.0,
+      82.11
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 0,
+    "sprite": "WeaponAction_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      96.0,
+      352.0,
+      84.0,
+      231.0
+    ],
+    "pivot": [
+      43.2609863,
+      196.5893
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 1,
+    "sprite": "WeaponAction_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      310.0,
+      413.0,
+      176.0,
+      219.0
+    ],
+    "pivot": [
+      31.9013672,
+      40.9195557
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 2,
+    "sprite": "WeaponAction_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      568.0,
+      400.0,
+      136.0,
+      262.0
+    ],
+    "pivot": [
+      30.5266724,
+      42.0378723
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 3,
+    "sprite": "WeaponAction_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      813.0,
+      346.0,
+      145.0,
+      213.0
+    ],
+    "pivot": [
+      109.352844,
+      183.067566
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 4,
+    "sprite": "WeaponAction_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1095.0,
+      327.0,
+      228.0,
+      226.0
+    ],
+    "pivot": [
+      32.88684,
+      196.768311
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 5,
+    "sprite": "WeaponAction_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1366.0,
+      356.0,
+      85.0,
+      230.0
+    ],
+    "pivot": [
+      43.77661,
+      196.043152
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      56.0,
+      407.0,
+      277.0,
+      274.0
+    ],
+    "pivot": [
+      38.78,
+      38.36
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      416.0,
+      391.0,
+      262.0,
+      255.0
+    ],
+    "pivot": [
+      36.68,
+      219.3
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      773.0,
+      404.0,
+      276.0,
+      278.0
+    ],
+    "pivot": [
+      237.36,
+      38.920002
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      1141.0,
+      407.0,
+      276.0,
+      274.0
+    ],
+    "pivot": [
+      38.64,
+      38.36
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Weapon_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      397.0,
+      787.0,
+      223.0,
+      365.0
+    ],
+    "pivot": [
+      111.5,
+      302.949982
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 0,
+    "sprite": "WeaponAction_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      67.0,
+      371.0,
+      129.0,
+      283.0
+    ],
+    "pivot": [
+      49.0346069,
+      31.1994629
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 1,
+    "sprite": "WeaponAction_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      303.0,
+      403.0,
+      146.0,
+      238.0
+    ],
+    "pivot": [
+      32.58258,
+      33.1676331
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 2,
+    "sprite": "WeaponAction_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      521.0,
+      404.0,
+      202.0,
+      309.0
+    ],
+    "pivot": [
+      99.9731445,
+      37.15677
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 3,
+    "sprite": "WeaponAction_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      834.0,
+      380.0,
+      138.0,
+      267.0
+    ],
+    "pivot": [
+      48.09369,
+      38.3158264
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 4,
+    "sprite": "WeaponAction_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1061.0,
+      380.0,
+      234.0,
+      208.0
+    ],
+    "pivot": [
+      198.580322,
+      35.34555
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 5,
+    "sprite": "WeaponAction_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1348.0,
+      370.0,
+      120.0,
+      284.0
+    ],
+    "pivot": [
+      72.65588,
+      32.2438049
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      47.0,
+      360.0,
+      330.0,
+      292.0
+    ],
+    "pivot": [
+      46.2,
+      40.88
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      428.0,
+      354.0,
+      333.0,
+      294.0
+    ],
+    "pivot": [
+      46.62,
+      252.840012
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      780.0,
+      361.0,
+      328.0,
+      299.0
+    ],
+    "pivot": [
+      282.080017,
+      41.86
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      1176.0,
+      361.0,
+      333.0,
+      297.0
+    ],
+    "pivot": [
+      46.62,
+      41.58
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Weapon_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      432.0,
+      388.0,
+      150.0,
+      372.0
+    ],
+    "pivot": [
+      75.0,
+      308.759979
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 0,
+    "sprite": "WeaponAction_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      76.0,
+      360.0,
+      79.0,
+      287.0
+    ],
+    "pivot": [
+      32.4564133,
+      260.594543
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 1,
+    "sprite": "WeaponAction_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      276.0,
+      434.0,
+      211.0,
+      173.0
+    ],
+    "pivot": [
+      180.45636,
+      124.282341
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 2,
+    "sprite": "WeaponAction_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      559.0,
+      432.0,
+      138.0,
+      263.0
+    ],
+    "pivot": [
+      56.23163,
+      33.6240845
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 3,
+    "sprite": "WeaponAction_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      800.0,
+      386.0,
+      127.0,
+      245.0
+    ],
+    "pivot": [
+      38.4046021,
+      34.129425
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 4,
+    "sprite": "WeaponAction_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1057.0,
+      355.0,
+      269.0,
+      251.0
+    ],
+    "pivot": [
+      29.3302,
+      220.648315
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 5,
+    "sprite": "WeaponAction_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1379.0,
+      360.0,
+      78.0,
+      287.0
+    ],
+    "pivot": [
+      45.99121,
+      260.644531
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      37.0,
+      394.0,
+      283.0,
+      293.0
+    ],
+    "pivot": [
+      59.996,
+      62.116
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      412.0,
+      390.0,
+      272.0,
+      291.0
+    ],
+    "pivot": [
+      57.6639977,
+      229.308
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      758.0,
+      396.0,
+      290.0,
+      291.0
+    ],
+    "pivot": [
+      228.519989,
+      61.6919975
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      1124.0,
+      394.0,
+      288.0,
+      293.0
+    ],
+    "pivot": [
+      61.056,
+      62.116
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Weapon_3_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      440.0,
+      41.0,
+      189.0,
+      320.0
+    ],
+    "pivot": [
+      94.5,
+      48.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 0,
+    "sprite": "WeaponAction_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      67.0,
+      310.0,
+      164.0,
+      261.0
+    ],
+    "pivot": [
+      50.05436,
+      43.72635
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 1,
+    "sprite": "WeaponAction_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      332.0,
+      358.0,
+      153.0,
+      295.0
+    ],
+    "pivot": [
+      50.81656,
+      45.91327
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 2,
+    "sprite": "WeaponAction_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      592.0,
+      353.0,
+      140.0,
+      311.0
+    ],
+    "pivot": [
+      52.7533569,
+      48.1306763
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 3,
+    "sprite": "WeaponAction_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      865.0,
+      339.0,
+      112.0,
+      317.0
+    ],
+    "pivot": [
+      51.84662,
+      46.209198
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 4,
+    "sprite": "WeaponAction_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1108.0,
+      347.0,
+      136.0,
+      308.0
+    ],
+    "pivot": [
+      52.8795166,
+      49.0740662
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "up",
+    "index": 5,
+    "sprite": "WeaponAction_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1343.0,
+      318.0,
+      149.0,
+      244.0
+    ],
+    "pivot": [
+      99.8999,
+      45.1825867
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      128.0,
+      324.0,
+      184.0,
+      343.0
+    ],
+    "pivot": [
+      92.0,
+      61.74
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      512.0,
+      324.0,
+      184.0,
+      343.0
+    ],
+    "pivot": [
+      92.0,
+      61.74
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      896.0,
+      324.0,
+      184.0,
+      345.0
+    ],
+    "pivot": [
+      92.0,
+      62.1000023
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      1280.0,
+      324.0,
+      184.0,
+      343.0
+    ],
+    "pivot": [
+      92.0,
+      61.74
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      400.0,
+      1026.0,
+      233.0,
+      228.0
+    ],
+    "pivot": [
+      116.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      391.0,
+      1280.0,
+      243.0,
+      237.0
+    ],
+    "pivot": [
+      121.5,
+      237.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      503.0,
+      32.0,
+      315.0,
+      328.0
+    ],
+    "pivot": [
+      157.5,
+      164.0
+    ],
+    "ppu": 713.043457,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      520.0,
+      382.0,
+      270.0,
+      234.0
+    ],
+    "pivot": [
+      135.0,
+      117.0
+    ],
+    "ppu": 468.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      394.0,
+      526.0,
+      239.0,
+      243.0
+    ],
+    "pivot": [
+      119.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      393.0,
+      790.0,
+      240.0,
+      216.0
+    ],
+    "pivot": [
+      120.0,
+      216.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      499.0,
+      33.0,
+      325.0,
+      327.0
+    ],
+    "pivot": [
+      162.5,
+      163.5
+    ],
+    "ppu": 710.869568,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      518.0,
+      380.0,
+      282.0,
+      240.0
+    ],
+    "pivot": [
+      141.0,
+      120.0
+    ],
+    "ppu": 480.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      388.0,
+      40.0,
+      249.0,
+      257.0
+    ],
+    "pivot": [
+      124.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Armor_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      381.0,
+      319.0,
+      260.0,
+      207.0
+    ],
+    "pivot": [
+      130.0,
+      207.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-chest",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      476.0,
+      36.0,
+      362.0,
+      324.0
+    ],
+    "pivot": [
+      181.0,
+      162.0
+    ],
+    "ppu": 704.347839,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-helmet",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      503.0,
+      384.0,
+      310.0,
+      258.0
+    ],
+    "pivot": [
+      155.0,
+      129.0
+    ],
+    "ppu": 516.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "torso",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Body_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      403.0,
+      804.0,
+      218.0,
+      220.0
+    ],
+    "pivot": [
+      109.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "left-arm",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Body_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      442.0,
+      341.0,
+      137.0,
+      220.0
+    ],
+    "pivot": [
+      77.7894745,
+      201.868027
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "right-arm",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Body_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      463.0,
+      561.0,
+      121.0,
+      223.0
+    ],
+    "pivot": [
+      41.7728081,
+      204.222778
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "standing-legs",
+    "direction": "up",
+    "index": 0,
+    "sprite": "FittedLegs_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      386.0,
+      1313.0,
+      243.0,
+      232.0
+    ],
+    "pivot": [
+      121.5,
+      232.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "head",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Body_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      398.0,
+      1054.0,
+      229.0,
+      206.0
+    ],
+    "pivot": [
+      114.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "hair",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Body_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      396.0,
+      1277.0,
+      239.0,
+      225.0
+    ],
+    "pivot": [
+      119.5,
+      225.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "closed-head",
+    "direction": "up",
+    "index": 0,
+    "sprite": "ClosedEyes_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ClosedEyesHeads.png",
+    "rect": [
+      807.0,
+      97.0,
+      575.0,
+      503.0
+    ],
+    "pivot": [
+      287.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "head",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Female_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      411.0,
+      312.0,
+      224.0,
+      196.0
+    ],
+    "pivot": [
+      112.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "hair",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Female_0_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      416.0,
+      536.0,
+      218.0,
+      280.0
+    ],
+    "pivot": [
+      109.0,
+      280.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "closed-head",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Female_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      410.0,
+      85.0,
+      227.0,
+      196.0
+    ],
+    "pivot": [
+      113.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "support-arm-and-bag",
+    "direction": "up",
+    "index": 0,
+    "sprite": "PickupBag_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupBag.png",
+    "rect": [
+      772.0,
+      41.0,
+      337.0,
+      736.0
+    ],
+    "pivot": [
+      162.96875,
+      663.366943
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1881,
+    "textureHeight": 836
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Punch_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      54.0,
+      306.0,
+      121.0,
+      194.0
+    ],
+    "pivot": [
+      68.7664,
+      16.72151
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Student defeat 1:0",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      0.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      198.64
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Pickup_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      73.0,
+      376.0,
+      84.0,
+      297.0
+    ],
+    "pivot": [
+      41.87606,
+      39.8335571
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 0,
+    "sprite": "Fertilizing arm 1-0",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      119.0,
+      297.0,
+      104.0,
+      295.0
+    ],
+    "pivot": [
+      52.0,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 1,
+    "sprite": "Punch_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      351.0,
+      306.0,
+      131.0,
+      218.0
+    ],
+    "pivot": [
+      80.84091,
+      19.0960541
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 1,
+    "sprite": "Student defeat 1:1",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      512.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      198.64
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 1,
+    "sprite": "Pickup_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      268.0,
+      396.0,
+      235.0,
+      274.0
+    ],
+    "pivot": [
+      36.3217468,
+      42.7101135
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 1,
+    "sprite": "Fertilizing arm 1-1",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      362.0,
+      297.0,
+      186.0,
+      295.0
+    ],
+    "pivot": [
+      53.0,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 2,
+    "sprite": "Punch_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      665.0,
+      306.0,
+      115.0,
+      234.0
+    ],
+    "pivot": [
+      64.35837,
+      20.15158
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 2,
+    "sprite": "Student defeat 1:2",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      1024.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      198.64
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 2,
+    "sprite": "Pickup_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      520.0,
+      396.0,
+      202.0,
+      273.0
+    ],
+    "pivot": [
+      37.26935,
+      44.1616821
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 2,
+    "sprite": "Fertilizing arm 1-2",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      666.0,
+      297.0,
+      218.0,
+      295.0
+    ],
+    "pivot": [
+      53.5,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 3,
+    "sprite": "Punch_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      990.0,
+      306.0,
+      119.0,
+      259.0
+    ],
+    "pivot": [
+      52.0968552,
+      22.41937
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 3,
+    "sprite": "Student defeat 1:3",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      0.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      245.64
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 3,
+    "sprite": "Pickup_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      767.0,
+      396.0,
+      220.0,
+      249.0
+    ],
+    "pivot": [
+      34.75238,
+      41.03769
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 3,
+    "sprite": "Fertilizing arm 1-3",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      968.0,
+      297.0,
+      212.0,
+      295.0
+    ],
+    "pivot": [
+      52.0,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 4,
+    "sprite": "Punch_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      1292.0,
+      306.0,
+      131.0,
+      208.0
+    ],
+    "pivot": [
+      50.3846855,
+      17.9271717
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 4,
+    "sprite": "Student defeat 1:4",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      512.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      263.639984
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 4,
+    "sprite": "Pickup_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1026.0,
+      396.0,
+      266.0,
+      254.0
+    ],
+    "pivot": [
+      37.5240479,
+      41.66794
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 4,
+    "sprite": "Fertilizing arm 1-4",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1180.0,
+      297.0,
+      245.0,
+      295.0
+    ],
+    "pivot": [
+      149.0,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "up",
+    "index": 5,
+    "sprite": "Punch_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      1599.0,
+      306.0,
+      121.0,
+      194.0
+    ],
+    "pivot": [
+      52.072628,
+      16.677866
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "up",
+    "index": 5,
+    "sprite": "Student defeat 1:5",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Up-v2.png",
+    "rect": [
+      1024.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      273.5,
+      264.64
+    ],
+    "ppu": 324.8,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "up",
+    "index": 5,
+    "sprite": "Pickup_1_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1379.0,
+      376.0,
+      86.0,
+      297.0
+    ],
+    "pivot": [
+      42.7038574,
+      39.9101563
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "up",
+    "index": 5,
+    "sprite": "Fertilizing arm 1-5",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1587.0,
+      297.0,
+      101.0,
+      295.0
+    ],
+    "pivot": [
+      49.5,
+      0.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "up",
+    "index": 0,
+    "sprite": "EquipmentHand_1_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      445.0,
+      1273.0,
+      114.0,
+      249.0
+    ],
+    "pivot": [
+      46.4192543,
+      227.555084
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "up",
+    "index": 1,
+    "sprite": "EquipmentHand_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      406.0,
+      1051.0,
+      218.0,
+      201.0
+    ],
+    "pivot": [
+      50.42648,
+      183.4984
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "up",
+    "index": 2,
+    "sprite": "EquipmentHand_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      435.0,
+      769.0,
+      117.0,
+      282.0
+    ],
+    "pivot": [
+      49.10701,
+      24.4159565
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "up",
+    "index": 3,
+    "sprite": "EquipmentHand_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      412.0,
+      513.0,
+      202.0,
+      233.0
+    ],
+    "pivot": [
+      55.0202179,
+      212.602875
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "up",
+    "index": 4,
+    "sprite": "EquipmentHand_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      422.0,
+      346.0,
+      197.0,
+      150.0
+    ],
+    "pivot": [
+      52.48176,
+      137.020218
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "up",
+    "index": 0,
+    "sprite": "FittedLegs_1_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      397.0,
+      999.0,
+      214.0,
+      252.0
+    ],
+    "pivot": [
+      107.0,
+      252.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      0.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      173.5,
+      163.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "up",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      0.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.0,
+      162.84
+    ],
+    "ppu": 268.8,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "up",
+    "index": 1,
+    "sprite": "FittedLegs_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      400.0,
+      696.0,
+      214.0,
+      247.0
+    ],
+    "pivot": [
+      107.0,
+      247.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      362.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      173.5,
+      163.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "up",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      362.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.0,
+      162.84
+    ],
+    "ppu": 268.8,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "up",
+    "index": 2,
+    "sprite": "FittedLegs_1_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      380.0,
+      388.0,
+      234.0,
+      248.0
+    ],
+    "pivot": [
+      117.0,
+      248.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      724.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      173.5,
+      163.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "up",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      724.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.0,
+      162.84
+    ],
+    "ppu": 268.8,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "up",
+    "index": 3,
+    "sprite": "FittedLegs_1_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedLegs.png",
+    "rect": [
+      392.0,
+      75.0,
+      212.0,
+      254.0
+    ],
+    "pivot": [
+      106.0,
+      254.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 972,
+    "textureHeight": 1619
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      1086.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      173.5,
+      163.96
+    ],
+    "ppu": 267.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "up",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      1086.0,
+      362.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      177.0,
+      162.84
+    ],
+    "ppu": 268.8,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Weapon_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      767.0,
+      1152.0,
+      69.0,
+      357.0
+    ],
+    "pivot": [
+      34.5,
+      82.11
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 0,
+    "sprite": "WeaponAction_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      79.0,
+      26.0,
+      81.0,
+      255.0
+    ],
+    "pivot": [
+      31.6729355,
+      224.95929
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 1,
+    "sprite": "WeaponAction_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      274.0,
+      121.0,
+      154.0,
+      214.0
+    ],
+    "pivot": [
+      126.832886,
+      36.06575
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 2,
+    "sprite": "WeaponAction_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      561.0,
+      128.0,
+      131.0,
+      237.0
+    ],
+    "pivot": [
+      89.01666,
+      34.7923126
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 3,
+    "sprite": "WeaponAction_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      765.0,
+      126.0,
+      296.0,
+      85.0
+    ],
+    "pivot": [
+      30.94409,
+      45.24266
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 4,
+    "sprite": "WeaponAction_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1083.0,
+      49.0,
+      268.0,
+      164.0
+    ],
+    "pivot": [
+      32.111084,
+      130.074
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 5,
+    "sprite": "WeaponAction_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/TubeAction.png",
+    "rect": [
+      1359.0,
+      20.0,
+      81.0,
+      259.0
+    ],
+    "pivot": [
+      32.4425049,
+      229.157
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      51.0,
+      59.0,
+      265.0,
+      257.0
+    ],
+    "pivot": [
+      37.1,
+      221.02
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      405.0,
+      71.0,
+      268.0,
+      270.0
+    ],
+    "pivot": [
+      230.480011,
+      37.8
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      735.0,
+      155.0,
+      351.0,
+      81.0
+    ],
+    "pivot": [
+      49.14,
+      40.5
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "plastic-tube",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Tube-Attack-v2.png",
+    "rect": [
+      1086.0,
+      60.0,
+      312.0,
+      257.0
+    ],
+    "pivot": [
+      43.68,
+      221.02
+    ],
+    "ppu": 505.801575,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Weapon_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      783.0,
+      787.0,
+      148.0,
+      365.0
+    ],
+    "pivot": [
+      74.0,
+      302.949982
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 0,
+    "sprite": "WeaponAction_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      65.0,
+      22.0,
+      123.0,
+      299.0
+    ],
+    "pivot": [
+      44.7965546,
+      273.512268
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 1,
+    "sprite": "WeaponAction_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      218.0,
+      31.0,
+      247.0,
+      279.0
+    ],
+    "pivot": [
+      220.065582,
+      252.129547
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 2,
+    "sprite": "WeaponAction_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      508.0,
+      112.0,
+      202.0,
+      242.0
+    ],
+    "pivot": [
+      112.462883,
+      38.69525
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 3,
+    "sprite": "WeaponAction_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      742.0,
+      129.0,
+      297.0,
+      122.0
+    ],
+    "pivot": [
+      26.3893433,
+      72.7359161
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 4,
+    "sprite": "WeaponAction_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1064.0,
+      36.0,
+      272.0,
+      267.0
+    ],
+    "pivot": [
+      27.6790771,
+      241.144531
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 5,
+    "sprite": "WeaponAction_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BroomAction.png",
+    "rect": [
+      1361.0,
+      22.0,
+      120.0,
+      298.0
+    ],
+    "pivot": [
+      38.3499756,
+      273.439972
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      51.0,
+      27.0,
+      328.0,
+      288.0
+    ],
+    "pivot": [
+      45.920002,
+      247.680008
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      414.0,
+      42.0,
+      312.0,
+      282.0
+    ],
+    "pivot": [
+      268.32,
+      39.48
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      784.0,
+      88.0,
+      350.0,
+      165.0
+    ],
+    "pivot": [
+      49.0,
+      82.5
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "recycle-broom",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Broom-Attack-v2.png",
+    "rect": [
+      1181.0,
+      27.0,
+      329.0,
+      288.0
+    ],
+    "pivot": [
+      46.06,
+      247.680008
+    ],
+    "ppu": 412.637146,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Weapon_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      771.0,
+      384.0,
+      92.0,
+      376.0
+    ],
+    "pivot": [
+      46.0,
+      312.08
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 0,
+    "sprite": "WeaponAction_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      49.0,
+      25.0,
+      111.0,
+      287.0
+    ],
+    "pivot": [
+      28.6782074,
+      259.537659
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 1,
+    "sprite": "WeaponAction_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      249.0,
+      159.0,
+      216.0,
+      197.0
+    ],
+    "pivot": [
+      27.15274,
+      101.818947
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 2,
+    "sprite": "WeaponAction_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      516.0,
+      185.0,
+      229.0,
+      163.0
+    ],
+    "pivot": [
+      68.59906,
+      29.251709
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 3,
+    "sprite": "WeaponAction_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      772.0,
+      159.0,
+      294.0,
+      97.0
+    ],
+    "pivot": [
+      27.4550171,
+      65.1421661
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 4,
+    "sprite": "WeaponAction_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1075.0,
+      45.0,
+      255.0,
+      237.0
+    ],
+    "pivot": [
+      26.2888184,
+      211.407471
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 5,
+    "sprite": "WeaponAction_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/SwordAction.png",
+    "rect": [
+      1408.0,
+      26.0,
+      77.0,
+      286.0
+    ],
+    "pivot": [
+      30.6517334,
+      261.074371
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      45.0,
+      46.0,
+      280.0,
+      285.0
+    ],
+    "pivot": [
+      59.36,
+      224.58
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      387.0,
+      46.0,
+      337.0,
+      294.0
+    ],
+    "pivot": [
+      265.556,
+      62.328
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      724.0,
+      125.0,
+      362.0,
+      139.0
+    ],
+    "pivot": [
+      76.7439957,
+      69.5
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "mighty-sword",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Sword-Attack-v2.png",
+    "rect": [
+      1086.0,
+      45.0,
+      321.0,
+      292.0
+    ],
+    "pivot": [
+      68.052,
+      230.096
+    ],
+    "ppu": 398.1319,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Weapon_3_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentWeapons.png",
+    "rect": [
+      703.0,
+      53.0,
+      284.0,
+      331.0
+    ],
+    "pivot": [
+      71.0,
+      72.82
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 0,
+    "sprite": "WeaponAction_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      46.0,
+      63.0,
+      223.0,
+      153.0
+    ],
+    "pivot": [
+      29.8631134,
+      123.390747
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 1,
+    "sprite": "WeaponAction_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      270.0,
+      115.0,
+      248.0,
+      132.0
+    ],
+    "pivot": [
+      28.1723938,
+      78.47316
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 2,
+    "sprite": "WeaponAction_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      518.0,
+      118.0,
+      244.0,
+      123.0
+    ],
+    "pivot": [
+      25.4767456,
+      74.54266
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 3,
+    "sprite": "WeaponAction_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      777.0,
+      107.0,
+      243.0,
+      138.0
+    ],
+    "pivot": [
+      29.2107544,
+      83.6379547
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 4,
+    "sprite": "WeaponAction_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1046.0,
+      115.0,
+      231.0,
+      126.0
+    ],
+    "pivot": [
+      26.0301514,
+      70.6603851
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "modular-arm-and-weapon",
+    "direction": "right",
+    "index": 5,
+    "sprite": "WeaponAction_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/GunAction.png",
+    "rect": [
+      1312.0,
+      63.0,
+      210.0,
+      158.0
+    ],
+    "pivot": [
+      31.9195538,
+      129.782349
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      47.0,
+      26.0,
+      329.0,
+      269.0
+    ],
+    "pivot": [
+      59.22,
+      53.8
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      430.0,
+      25.0,
+      330.0,
+      271.0
+    ],
+    "pivot": [
+      59.4,
+      54.2
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      812.0,
+      24.0,
+      336.0,
+      272.0
+    ],
+    "pivot": [
+      60.4800034,
+      54.4
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "weapons",
+    "item": "air-gun",
+    "variant": "fallback-held",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Gun-Fire-v2.png",
+    "rect": [
+      1198.0,
+      25.0,
+      329.0,
+      271.0
+    ],
+    "pivot": [
+      59.22,
+      54.2
+    ],
+    "ppu": 598.1818,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      758.0,
+      1027.0,
+      193.0,
+      226.0
+    ],
+    "pivot": [
+      96.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "modular-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      710.0,
+      1269.0,
+      244.0,
+      248.0
+    ],
+    "pivot": [
+      122.0,
+      248.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      965.0,
+      22.0,
+      263.0,
+      338.0
+    ],
+    "pivot": [
+      131.5,
+      169.0
+    ],
+    "ppu": 734.7826,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "plastic-armor",
+    "variant": "fallback-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Plastic-Armor-v1.png",
+    "rect": [
+      938.0,
+      378.0,
+      286.0,
+      233.0
+    ],
+    "pivot": [
+      143.0,
+      116.5
+    ],
+    "ppu": 466.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      754.0,
+      526.0,
+      197.0,
+      243.0
+    ],
+    "pivot": [
+      98.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "modular-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      736.0,
+      783.0,
+      230.0,
+      221.0
+    ],
+    "pivot": [
+      115.0,
+      221.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      962.0,
+      28.0,
+      276.0,
+      332.0
+    ],
+    "pivot": [
+      138.0,
+      166.0
+    ],
+    "ppu": 721.739136,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "metal-armor",
+    "variant": "fallback-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Metal-Armor-v1.png",
+    "rect": [
+      939.0,
+      378.0,
+      297.0,
+      236.0
+    ],
+    "pivot": [
+      148.5,
+      118.0
+    ],
+    "ppu": 472.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      738.0,
+      37.0,
+      227.0,
+      260.0
+    ],
+    "pivot": [
+      113.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "modular-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Armor_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ArmorParts.png",
+    "rect": [
+      735.0,
+      311.0,
+      235.0,
+      215.0
+    ],
+    "pivot": [
+      117.5,
+      215.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-chest",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      965.0,
+      33.0,
+      315.0,
+      327.0
+    ],
+    "pivot": [
+      157.5,
+      163.5
+    ],
+    "ppu": 710.869568,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "armor",
+    "item": "energy-armor",
+    "variant": "fallback-helmet",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Energy-Armor-v1.png",
+    "rect": [
+      950.0,
+      378.0,
+      321.0,
+      260.0
+    ],
+    "pivot": [
+      160.5,
+      130.0
+    ],
+    "ppu": 520.0,
+    "textureWidth": 1312,
+    "textureHeight": 1199
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "torso",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Body_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      787.0,
+      804.0,
+      159.0,
+      220.0
+    ],
+    "pivot": [
+      79.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "left-arm",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Body_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      759.0,
+      341.0,
+      150.0,
+      220.0
+    ],
+    "pivot": [
+      104.161934,
+      201.61795
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "right-arm",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Body_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      795.0,
+      561.0,
+      151.0,
+      223.0
+    ],
+    "pivot": [
+      42.51821,
+      204.26149
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "standing-legs",
+    "direction": "right",
+    "index": 0,
+    "sprite": "SideLegs_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedSideLegs.png",
+    "rect": [
+      155.0,
+      193.0,
+      267.0,
+      284.0
+    ],
+    "pivot": [
+      133.5,
+      284.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "head",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Body_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      746.0,
+      1040.0,
+      203.0,
+      220.0
+    ],
+    "pivot": [
+      101.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "hair",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Body_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/BodyParts.png",
+    "rect": [
+      718.0,
+      1277.0,
+      260.0,
+      212.0
+    ],
+    "pivot": [
+      130.0,
+      212.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "male",
+    "variant": "closed-head",
+    "direction": "right",
+    "index": 0,
+    "sprite": "ClosedEyes_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/ClosedEyesHeads.png",
+    "rect": [
+      1554.0,
+      85.0,
+      492.0,
+      515.0
+    ],
+    "pivot": [
+      246.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "head",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Female_1_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      746.0,
+      311.0,
+      183.0,
+      197.0
+    ],
+    "pivot": [
+      91.5,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "hair",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Female_0_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      721.0,
+      528.0,
+      239.0,
+      288.0
+    ],
+    "pivot": [
+      119.5,
+      288.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "female",
+    "variant": "closed-head",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Female_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FemaleStudent.png",
+    "rect": [
+      746.0,
+      82.0,
+      184.0,
+      198.0
+    ],
+    "pivot": [
+      92.0,
+      0.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "support-arm-and-bag",
+    "direction": "right",
+    "index": 0,
+    "sprite": "PickupBag_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupBag.png",
+    "rect": [
+      1335.0,
+      41.0,
+      455.0,
+      728.0
+    ],
+    "pivot": [
+      75.0839844,
+      655.7495
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1881,
+    "textureHeight": 836
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Punch_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      42.0,
+      70.0,
+      191.0,
+      162.0
+    ],
+    "pivot": [
+      22.92,
+      105.299995
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Student defeat 2:0",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      0.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      190.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Pickup_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      45.0,
+      40.0,
+      110.0,
+      315.0
+    ],
+    "pivot": [
+      33.4482422,
+      287.698425
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 0,
+    "sprite": "Fertilizing side isolated v3-0",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      25.0,
+      84.0,
+      250.0,
+      110.0
+    ],
+    "pivot": [
+      27.25,
+      50.0
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 1,
+    "sprite": "Punch_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      350.0,
+      76.0,
+      187.0,
+      156.0
+    ],
+    "pivot": [
+      22.4399986,
+      101.399994
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 1,
+    "sprite": "Student defeat 2:1",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      512.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      190.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 1,
+    "sprite": "Pickup_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      237.0,
+      39.0,
+      271.0,
+      319.0
+    ],
+    "pivot": [
+      32.26419,
+      286.822021
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 1,
+    "sprite": "Fertilizing side isolated v3-1",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      325.0,
+      91.0,
+      266.0,
+      126.0
+    ],
+    "pivot": [
+      29.75,
+      49.5
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 2,
+    "sprite": "Punch_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      614.0,
+      103.0,
+      240.0,
+      115.0
+    ],
+    "pivot": [
+      28.8,
+      74.75
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 2,
+    "sprite": "Student defeat 2:2",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      1024.0,
+      492.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      190.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 2,
+    "sprite": "Pickup_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      508.0,
+      55.0,
+      265.0,
+      300.0
+    ],
+    "pivot": [
+      33.0309448,
+      270.4626
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 2,
+    "sprite": "Fertilizing side isolated v3-2",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      623.0,
+      49.0,
+      264.0,
+      146.0
+    ],
+    "pivot": [
+      28.5,
+      96.5
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 3,
+    "sprite": "Punch_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      904.0,
+      111.0,
+      278.0,
+      105.0
+    ],
+    "pivot": [
+      33.36,
+      68.25
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 3,
+    "sprite": "Student defeat 2:3",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      0.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      240.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 3,
+    "sprite": "Pickup_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      783.0,
+      88.0,
+      235.0,
+      270.0
+    ],
+    "pivot": [
+      42.3255,
+      246.028015
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 3,
+    "sprite": "Fertilizing side isolated v3-3",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      924.0,
+      49.0,
+      258.0,
+      146.0
+    ],
+    "pivot": [
+      28.25,
+      96.5
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 4,
+    "sprite": "Punch_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      1182.0,
+      76.0,
+      279.0,
+      147.0
+    ],
+    "pivot": [
+      33.48,
+      95.5499954
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 4,
+    "sprite": "Student defeat 2:4",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      512.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      240.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 4,
+    "sprite": "Pickup_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1052.0,
+      48.0,
+      301.0,
+      304.0
+    ],
+    "pivot": [
+      34.3964844,
+      272.0188
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 4,
+    "sprite": "Fertilizing side isolated v3-4",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1217.0,
+      92.0,
+      244.0,
+      112.0
+    ],
+    "pivot": [
+      27.5,
+      50.5
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "punch-arm",
+    "direction": "right",
+    "index": 5,
+    "sprite": "Punch_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PunchArms.png",
+    "rect": [
+      1560.0,
+      69.0,
+      180.0,
+      162.0
+    ],
+    "pivot": [
+      21.6,
+      105.299995
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "fallback-defeat",
+    "direction": "right",
+    "index": 5,
+    "sprite": "Student defeat 2:5",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Student-Defeat-Right-v2.png",
+    "rect": [
+      1024.0,
+      0.0,
+      512.0,
+      532.0
+    ],
+    "pivot": [
+      278.0,
+      240.76001
+    ],
+    "ppu": 323.2,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "grabber-and-bag",
+    "variant": "grabber-arm",
+    "direction": "right",
+    "index": 5,
+    "sprite": "Pickup_2_5",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/PickupArm.png",
+    "rect": [
+      1393.0,
+      40.0,
+      109.0,
+      315.0
+    ],
+    "pivot": [
+      34.22754,
+      286.7574
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1536,
+    "textureHeight": 1024
+  },
+  {
+    "category": "equipment",
+    "item": "fertilizer",
+    "variant": "pouring-arm",
+    "direction": "right",
+    "index": 5,
+    "sprite": "Fertilizing side isolated v3-5",
+    "source": "Assets/Game/Content/Resources/TreeCare/fertilizing-arm.png",
+    "rect": [
+      1495.0,
+      87.0,
+      255.0,
+      107.0
+    ],
+    "pivot": [
+      28.75,
+      50.5
+    ],
+    "ppu": 100.0,
+    "textureWidth": 1774,
+    "textureHeight": 887
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "right",
+    "index": 0,
+    "sprite": "EquipmentHand_2_0",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      750.0,
+      1275.0,
+      158.0,
+      247.0
+    ],
+    "pivot": [
+      50.45205,
+      225.476227
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "right",
+    "index": 1,
+    "sprite": "EquipmentHand_2_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      750.0,
+      1051.0,
+      223.0,
+      203.0
+    ],
+    "pivot": [
+      51.4012947,
+      185.412659
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "right",
+    "index": 2,
+    "sprite": "EquipmentHand_2_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      756.0,
+      763.0,
+      162.0,
+      288.0
+    ],
+    "pivot": [
+      53.2153053,
+      25.06075
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "right",
+    "index": 3,
+    "sprite": "EquipmentHand_2_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      736.0,
+      512.0,
+      255.0,
+      232.0
+    ],
+    "pivot": [
+      52.9464569,
+      211.3559
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "equipment",
+    "item": "shared-weapon-hands",
+    "variant": "fallback-hand",
+    "direction": "right",
+    "index": 4,
+    "sprite": "EquipmentHand_2_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/EquipmentHands.png",
+    "rect": [
+      728.0,
+      349.0,
+      260.0,
+      147.0
+    ],
+    "pivot": [
+      49.43915,
+      134.01561
+    ],
+    "ppu": 256.0,
+    "textureWidth": 1024,
+    "textureHeight": 1536
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "right",
+    "index": 0,
+    "sprite": "SideLegs_1",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedSideLegs.png",
+    "rect": [
+      547.0,
+      197.0,
+      331.0,
+      280.0
+    ],
+    "pivot": [
+      165.5,
+      280.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      0.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      178.5,
+      164.6
+    ],
+    "ppu": 272.0,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "right",
+    "index": 0,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      0.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      179.5,
+      163.16
+    ],
+    "ppu": 271.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "right",
+    "index": 1,
+    "sprite": "SideLegs_2",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedSideLegs.png",
+    "rect": [
+      987.0,
+      197.0,
+      249.0,
+      280.0
+    ],
+    "pivot": [
+      124.5,
+      280.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      362.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      178.5,
+      164.6
+    ],
+    "ppu": 272.0,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "right",
+    "index": 1,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      362.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      179.5,
+      163.16
+    ],
+    "ppu": 271.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "right",
+    "index": 2,
+    "sprite": "SideLegs_3",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedSideLegs.png",
+    "rect": [
+      1344.0,
+      200.0,
+      348.0,
+      277.0
+    ],
+    "pivot": [
+      174.0,
+      277.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      724.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      178.5,
+      164.6
+    ],
+    "ppu": 272.0,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "right",
+    "index": 2,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      724.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      179.5,
+      163.16
+    ],
+    "ppu": 271.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "players",
+    "item": "shared",
+    "variant": "walk-legs",
+    "direction": "right",
+    "index": 3,
+    "sprite": "SideLegs_4",
+    "source": "Assets/Game/Content/Characters/Player/Art/ModularRigV3/FittedSideLegs.png",
+    "rect": [
+      1790.0,
+      195.0,
+      243.0,
+      282.0
+    ],
+    "pivot": [
+      121.5,
+      282.0
+    ],
+    "ppu": 256.0,
+    "textureWidth": 2172,
+    "textureHeight": 724
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "melee-body",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-Melee-v1.png",
+    "rect": [
+      1086.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      178.5,
+      164.6
+    ],
+    "ppu": 272.0,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "shared-fallback",
+    "variant": "gun-body",
+    "direction": "right",
+    "index": 3,
+    "sprite": "",
+    "source": "Assets/Game/Content/Equipment/Art/Student-AirGun-v1.png",
+    "rect": [
+      1086.0,
+      0.0,
+      362.0,
+      362.0
+    ],
+    "pivot": [
+      179.5,
+      163.16
+    ],
+    "ppu": 271.2,
+    "textureWidth": 1448,
+    "textureHeight": 1086
+  },
+  {
+    "category": "equipment",
+    "item": "unarmed",
+    "variant": "punch-vfx",
+    "direction": "all",
+    "index": 0,
+    "sprite": "White punch impact 0",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Punch-Impact-A-v1.png",
+    "rect": [
+      0.0,
+      627.0,
+      627.0,
+      627.0
+    ],
+    "pivot": [
+      376.5,
+      262.0
+    ],
+    "ppu": 454.545441,
+    "textureWidth": 1254,
+    "textureHeight": 1254
+  },
+  {
+    "category": "equipment",
+    "item": "unarmed",
+    "variant": "punch-vfx",
+    "direction": "all",
+    "index": 1,
+    "sprite": "White punch impact 1",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Punch-Impact-A-v1.png",
+    "rect": [
+      627.0,
+      627.0,
+      627.0,
+      627.0
+    ],
+    "pivot": [
+      282.0,
+      269.0
+    ],
+    "ppu": 454.545441,
+    "textureWidth": 1254,
+    "textureHeight": 1254
+  },
+  {
+    "category": "equipment",
+    "item": "unarmed",
+    "variant": "punch-vfx",
+    "direction": "all",
+    "index": 2,
+    "sprite": "White punch impact 2",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Punch-Impact-A-v1.png",
+    "rect": [
+      0.0,
+      0.0,
+      627.0,
+      627.0
+    ],
+    "pivot": [
+      369.500031,
+      354.5
+    ],
+    "ppu": 454.545441,
+    "textureWidth": 1254,
+    "textureHeight": 1254
+  },
+  {
+    "category": "equipment",
+    "item": "unarmed",
+    "variant": "punch-vfx",
+    "direction": "all",
+    "index": 3,
+    "sprite": "White punch impact 3",
+    "source": "Assets/Game/Content/Characters/Player/Feedback/Task12/Punch-Impact-A-v1.png",
+    "rect": [
+      627.0,
+      0.0,
+      627.0,
+      627.0
+    ],
+    "pivot": [
+      306.5,
+      346.5
+    ],
+    "ppu": 454.545441,
+    "textureWidth": 1254,
+    "textureHeight": 1254
+  }
+]

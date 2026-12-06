@@ -1,0 +1,2157 @@
+{
+  "entries": [
+    {
+      "id": "menu.start-game",
+      "en": "Start Game",
+      "vi": "Chơi mới"
+    },
+    {
+      "id": "menu.new-game",
+      "en": "New Game",
+      "vi": "Chơi mới"
+    },
+    {
+      "id": "menu.continue",
+      "en": "Continue",
+      "vi": "Tiếp tục"
+    },
+    {
+      "id": "menu.resume",
+      "en": "Resume",
+      "vi": "Chơi tiếp"
+    },
+    {
+      "id": "menu.settings",
+      "en": "Settings",
+      "vi": "Cài đặt"
+    },
+    {
+      "id": "menu.settings.2",
+      "en": "SETTINGS",
+      "vi": "CÀI ĐẶT"
+    },
+    {
+      "id": "menu.controls",
+      "en": "Controls",
+      "vi": "Điều khiển"
+    },
+    {
+      "id": "menu.controls.2",
+      "en": "CONTROLS",
+      "vi": "ĐIỀU KHIỂN"
+    },
+    {
+      "id": "menu.credits",
+      "en": "Credits",
+      "vi": "Ghi công"
+    },
+    {
+      "id": "menu.credits.2",
+      "en": "CREDITS",
+      "vi": "GHI CÔNG"
+    },
+    {
+      "id": "menu.quit",
+      "en": "Quit",
+      "vi": "Thoát"
+    },
+    {
+      "id": "menu.paused",
+      "en": "PAUSED",
+      "vi": "TẠM DỪNG"
+    },
+    {
+      "id": "menu.back",
+      "en": "Back",
+      "vi": "Quay lại"
+    },
+    {
+      "id": "menu.close",
+      "en": "Close",
+      "vi": "Đóng"
+    },
+    {
+      "id": "menu.cancel",
+      "en": "Cancel",
+      "vi": "Hủy"
+    },
+    {
+      "id": "menu.confirm",
+      "en": "Confirm",
+      "vi": "Xác nhận"
+    },
+    {
+      "id": "menu.choose-character",
+      "en": "Choose Character",
+      "vi": "Chọn nhân vật"
+    },
+    {
+      "id": "menu.choose-your-character",
+      "en": "CHOOSE YOUR CHARACTER",
+      "vi": "CHỌN NHÂN VẬT"
+    },
+    {
+      "id": "menu.male-student",
+      "en": "Male student",
+      "vi": "Nam sinh"
+    },
+    {
+      "id": "menu.female-student",
+      "en": "Female student",
+      "vi": "Nữ sinh"
+    },
+    {
+      "id": "menu.return-to-title",
+      "en": "Return to title",
+      "vi": "Về menu chính"
+    },
+    {
+      "id": "menu.opening-comic",
+      "en": "Opening Comic",
+      "vi": "Truyện mở đầu"
+    },
+    {
+      "id": "menu.no-saved-campaign-to-continue",
+      "en": "No saved campaign to continue",
+      "vi": "Chưa có bản lưu để tiếp tục"
+    },
+    {
+      "id": "menu.new-game-unavailable",
+      "en": "New game is unavailable. Try again.",
+      "vi": "Chưa thể bắt đầu chơi mới. Hãy thử lại."
+    },
+    {
+      "id": "menu.start-a-new-campaign",
+      "en": "Start a new campaign?",
+      "vi": "Bắt đầu chiến dịch mới?"
+    },
+    {
+      "id": "menu.start-a-new-campaign-this-replaces-your-saved",
+      "en": "Start a new campaign? This replaces your saved campaign progress.",
+      "vi": "Bắt đầu chiến dịch mới? Tiến độ đã lưu sẽ bị thay thế."
+    },
+    {
+      "id": "menu.this-replaces-your-saved-campaign-progress-continue-keeps",
+      "en": "This replaces your saved campaign progress. Continue keeps your existing campaign.",
+      "vi": "Tiến độ đã lưu sẽ bị thay thế. Chọn Tiếp tục để chơi bản lưu hiện tại."
+    },
+    {
+      "id": "menu.return-to-title-banked-progress-is-saved-the",
+      "en": "Return to title? Banked progress is saved. The unfinished map and its unsorted pickups will reset.",
+      "vi": "Về menu chính? Tiến độ đã lưu vẫn được giữ. Khu vực đang chơi và vật phẩm chưa mang về sẽ được đặt lại."
+    },
+    {
+      "id": "menu.master-volume",
+      "en": "Master volume",
+      "vi": "Âm lượng tổng"
+    },
+    {
+      "id": "menu.fullscreen-on",
+      "en": "Fullscreen: On",
+      "vi": "Toàn màn hình: Bật"
+    },
+    {
+      "id": "menu.fullscreen-off",
+      "en": "Fullscreen: Off",
+      "vi": "Toàn màn hình: Tắt"
+    },
+    {
+      "id": "menu.esc-pause-controls",
+      "en": "Esc: pause / controls",
+      "vi": "Esc: tạm dừng / điều khiển"
+    },
+    {
+      "id": "menu.continue-e-enter",
+      "en": "Continue (E / Enter)",
+      "vi": "Tiếp tục (E / Enter)"
+    },
+    {
+      "id": "menu.collect-sort-prepare-restore",
+      "en": "Collect. Sort. Prepare. Restore.",
+      "vi": "Thu gom. Phân loại. Chuẩn bị. Phục hồi."
+    },
+    {
+      "id": "menu.progress-saves-when-you-return-sort-upgrade-or",
+      "en": "Progress saves when you return, sort, upgrade, or spend a resource.",
+      "vi": "Tiến độ được lưu khi bạn trở về, phân loại, nâng cấp hoặc dùng tài nguyên."
+    },
+    {
+      "id": "menu.wasd-move-left-click-space-attack-right-click",
+      "en": "WASD: move   |   Left click / Space: attack\nRight click: collect nearby trash\nE: interact / return; inventory at school only\n1 / 2 / 3: select bus destination   |   Click Travel to board\nDrag items to sort or prepare crafting\nEsc: close or pause",
+      "vi": "WASD: di chuyển  |  Chuột trái / Space: tấn công\nChuột phải: nhặt rác gần bạn\nE: tương tác / trở về hoặc mở túi đồ ở trường\n1 / 2 / 3: chọn điểm đến  |  Bấm Lên xe để đi\nKéo thả để phân loại rác hoặc chuẩn bị chế tạo\nEsc: đóng hoặc tạm dừng"
+    },
+    {
+      "id": "menu.wasd-move-right-mouse-collect-nearby-trash-with",
+      "en": "WASD  -  Move\nRight mouse  -  Collect nearby trash with the grabber\nSpace / Left mouse  -  Swing in your last movement direction\nE  -  Bus, collection station, completed-map return\n1 / 2 / 3  -  Select an unlocked bus destination; click Travel\nH  -  Heal with an organic treatment charge\nF  -  Talk near the student group at home\nLeft mouse drag  -  Sort an item into a labeled bin\nEsc  -  Close an interaction or pause\n\nClear every enemy AND every waste item before returning.",
+      "vi": "WASD: di chuyển\nChuột phải: dùng kẹp nhặt rác gần bạn\nSpace / Chuột trái: tấn công theo hướng di chuyển gần nhất\nE: tương tác hoặc trở về khi dọn xong\n1 / 2 / 3: chọn điểm đến đã mở. Bấm Lên xe để đi.\nH: dùng lượt hồi máu hữu cơ\nF: nói chuyện với nhóm sinh viên ở trường\nKéo chuột trái: phân loại rác vào thùng\nEsc: đóng tương tác hoặc tạm dừng\n\nHạ hết quái và nhặt hết rác trước khi trở về."
+    },
+    {
+      "id": "menu.recycle-knight-a-unity-game-programming-assignment-hcmut",
+      "en": "Recycle Knight\nA Unity game-programming assignment\nHCMUT environmental volunteers\nOriginal game artwork and generated pixel art\n\nThank you for playing!",
+      "vi": "Recycle Knight\nĐồ án lập trình game bằng Unity\nNhóm sinh viên tình nguyện vì môi trường HCMUT\nĐồ họa gốc của game và minh họa pixel\n\nCảm ơn bạn đã chơi!"
+    },
+    {
+      "id": "menu.recycle-knight-a-unity-game-programming-assignment-prototype",
+      "en": "Recycle Knight\nA Unity game-programming assignment prototype\n\nSetting: HCMUT student environmental volunteers\nDesign: supplied Game Design Document\nPrototype visuals and audio: generated in project code\n\nThank you for playing and caring for the environment.",
+      "vi": "Recycle Knight\nĐồ án lập trình game bằng Unity\n\nBối cảnh: sinh viên HCMUT tình nguyện vì môi trường\nThiết kế dựa trên tài liệu thiết kế trò chơi\n\nCảm ơn bạn đã chơi và quan tâm đến môi trường."
+    },
+    {
+      "id": "settings.language",
+      "en": "Language",
+      "vi": "Ngôn ngữ"
+    },
+    {
+      "id": "settings.sound-effects",
+      "en": "Sound effects",
+      "vi": "Âm hiệu"
+    },
+    {
+      "id": "settings.music",
+      "en": "Music",
+      "vi": "Nhạc"
+    },
+    {
+      "id": "settings.mute",
+      "en": "Mute",
+      "vi": "Tắt tiếng"
+    },
+    {
+      "id": "settings.unmute",
+      "en": "Unmute",
+      "vi": "Bật tiếng"
+    },
+    {
+      "id": "comic.finish",
+      "en": "Finish ›",
+      "vi": "Hoàn tất ›"
+    },
+    {
+      "id": "comic.next",
+      "en": "Next ›",
+      "vi": "Tiếp ›"
+    },
+    {
+      "id": "comic.close-preview",
+      "en": "Close preview",
+      "vi": "Đóng bản xem"
+    },
+    {
+      "id": "comic.return-to-campus",
+      "en": "Return to campus",
+      "vi": "Về trường"
+    },
+    {
+      "id": "comic.thank-you-for-playing",
+      "en": "Thank you for playing!",
+      "vi": "Cảm ơn bạn đã chơi!"
+    },
+    {
+      "id": "comic.please-don-t-litter-sort-your-waste-and",
+      "en": "Please don't litter.\nSort your waste and recycle whenever you can.",
+      "vi": "Hãy bỏ rác đúng nơi quy định.\nPhân loại và tái chế rác khi có thể."
+    },
+    {
+      "id": "comic.ending-comic-artwork-is-unavailable-victory-remains-saved",
+      "en": "Ending comic artwork is unavailable. Victory remains saved.",
+      "vi": "Không mở được truyện kết. Chiến thắng của bạn đã được lưu."
+    },
+    {
+      "id": "flow.the-city-can-breathe-again",
+      "en": "THE CITY CAN BREATHE AGAIN",
+      "vi": "THÀNH PHỐ LẠI SẠCH ĐẸP"
+    },
+    {
+      "id": "flow.see-the-ending-e",
+      "en": "See the ending (E)",
+      "vi": "Xem đoạn kết (E)"
+    },
+    {
+      "id": "flow.together-the-hcmut-volunteer-group-cleared-both-cleanup",
+      "en": "Together, the HCMUT volunteer group cleared both cleanup areas and defeated the giant waste spirit.\n\nEvery small act of collection and careful sorting made the difference. The city still needs care, and now the team is ready.\n\nCampaign complete. Your progress has been saved.",
+      "vi": "Nhóm tình nguyện HCMUT đã dọn sạch cả hai khu vực và đánh bại quái vật rác khổng lồ.\n\nMỗi món rác được nhặt và phân loại đúng đều góp phần làm thành phố sạch hơn. Hành trình bảo vệ môi trường vẫn tiếp tục.\n\nChiến dịch hoàn tất. Tiến độ của bạn đã được lưu."
+    },
+    {
+      "id": "flow.the-city-is-cleaner-thank-you-for-volunteering",
+      "en": "The city is cleaner. Thank you for volunteering!",
+      "vi": "Thành phố đã sạch hơn. Cảm ơn bạn đã tình nguyện!"
+    },
+    {
+      "id": "flow.final-destination-unlocked-prepare-then-take-the-bus",
+      "en": "Final destination unlocked. Prepare, then take the bus.",
+      "vi": "Đã mở điểm đến cuối. Hãy chuẩn bị rồi lên xe buýt."
+    },
+    {
+      "id": "flow.map-2-unlocked-sort-your-bag-or-continue",
+      "en": "Map 2 unlocked. Sort your bag or continue at the bus.",
+      "vi": "Đã mở Bản đồ 2. Hãy phân loại rác hoặc ra trạm xe buýt."
+    },
+    {
+      "id": "flow.approach-the-bus-to-begin-map-1",
+      "en": "Approach the bus to begin Map 1.",
+      "vi": "Đến trạm xe buýt để bắt đầu Bản đồ 1."
+    },
+    {
+      "id": "flow.the-saved-game-could-not-be-read-new",
+      "en": "The saved game could not be read. New Game will create a fresh save.",
+      "vi": "Không đọc được bản lưu. Chọn Chơi mới để tạo bản lưu khác."
+    },
+    {
+      "id": "flow.recovered-the-previous-safe-save",
+      "en": "Recovered the previous safe save.",
+      "vi": "Đã khôi phục bản lưu dự phòng."
+    },
+    {
+      "id": "flow.a-friend-from-the-volunteer-group",
+      "en": "A friend from the volunteer group",
+      "vi": "Một người bạn trong nhóm tình nguyện"
+    },
+    {
+      "id": "bus.hcmut-campus",
+      "en": "HCMUT Campus",
+      "vi": "Khuôn viên HCMUT"
+    },
+    {
+      "id": "bus.polluted-park",
+      "en": "Polluted Park",
+      "vi": "Công viên ô nhiễm"
+    },
+    {
+      "id": "bus.toxic-wetland",
+      "en": "Toxic Wetland",
+      "vi": "Đầm lầy nhiễm độc"
+    },
+    {
+      "id": "bus.landfill",
+      "en": "Landfill",
+      "vi": "Bãi rác"
+    },
+    {
+      "id": "bus.your-current-stop",
+      "en": "Your current stop.",
+      "vi": "Điểm dừng hiện tại."
+    },
+    {
+      "id": "bus.defeat-the-scrap-overlord",
+      "en": "Defeat the Scrap Overlord.",
+      "vi": "Đánh bại Chúa Tể Phế Liệu."
+    },
+    {
+      "id": "bus.bus-destinations",
+      "en": "Bus destinations",
+      "vi": "Điểm đến xe buýt"
+    },
+    {
+      "id": "bus.travel",
+      "en": "Travel",
+      "vi": "Lên xe"
+    },
+    {
+      "id": "bus.bus-stop",
+      "en": "BUS STOP",
+      "vi": "TRẠM XE BUÝT"
+    },
+    {
+      "id": "bus.bus-stop.2",
+      "en": "Bus stop",
+      "vi": "Trạm xe buýt"
+    },
+    {
+      "id": "bus.choose-destination-e",
+      "en": "Choose destination (E)",
+      "vi": "Chọn điểm đến (E)"
+    },
+    {
+      "id": "bus.this-destination-is-unavailable-choose-another-route",
+      "en": "This destination is unavailable. Choose another route.",
+      "vi": "Không thể đến điểm này. Hãy chọn tuyến khác."
+    },
+    {
+      "id": "bus.your-bus-is-arriving",
+      "en": "Your bus is arriving…",
+      "vi": "Xe buýt đang đến…"
+    },
+    {
+      "id": "bus.boarding",
+      "en": "Boarding…",
+      "vi": "Đang lên xe…"
+    },
+    {
+      "id": "bus.the-trip-could-not-start-please-choose-your",
+      "en": "The trip could not start. Please choose your destination again.",
+      "vi": "Chuyến xe chưa thể khởi hành. Hãy chọn lại điểm đến."
+    },
+    {
+      "id": "bus.arriving",
+      "en": "Arriving…",
+      "vi": "Sắp đến nơi…"
+    },
+    {
+      "id": "bus.on-the-road",
+      "en": "On the road…",
+      "vi": "Đang trên đường…"
+    },
+    {
+      "id": "bus.preparing-your-destination",
+      "en": "Preparing your destination…",
+      "vi": "Đang chuẩn bị khu vực…"
+    },
+    {
+      "id": "hud.campaign-complete-keep-recycling",
+      "en": "Campaign complete. Keep recycling!",
+      "vi": "Chiến dịch hoàn tất. Hãy tiếp tục tái chế!"
+    },
+    {
+      "id": "hud.prepare-for-the-final-boss-then-take-the",
+      "en": "Prepare for the final boss, then take the bus.",
+      "vi": "Chuẩn bị đối đầu trùm cuối rồi lên xe buýt."
+    },
+    {
+      "id": "hud.take-the-bus-to-map-2",
+      "en": "Take the bus to Map 2.",
+      "vi": "Đi xe buýt đến Bản đồ 2."
+    },
+    {
+      "id": "hud.take-the-bus-to-map-1",
+      "en": "Take the bus to Map 1.",
+      "vi": "Đi xe buýt đến Bản đồ 1."
+    },
+    {
+      "id": "hud.quests",
+      "en": "QUESTS",
+      "vi": "NHIỆM VỤ"
+    },
+    {
+      "id": "hud.quest",
+      "en": "QUEST",
+      "vi": "NHIỆM VỤ"
+    },
+    {
+      "id": "hud.ranged",
+      "en": "Ranged",
+      "vi": "Tầm xa"
+    },
+    {
+      "id": "hud.laser",
+      "en": "Laser",
+      "vi": "Laser"
+    },
+    {
+      "id": "hud.melee",
+      "en": "Melee",
+      "vi": "Cận chiến"
+    },
+    {
+      "id": "hud.water",
+      "en": "Water",
+      "vi": "Nước"
+    },
+    {
+      "id": "hud.boss",
+      "en": "Boss",
+      "vi": "Trùm"
+    },
+    {
+      "id": "hud.ranged-monster",
+      "en": "Ranged monster",
+      "vi": "Quái tầm xa"
+    },
+    {
+      "id": "hud.melee-monster",
+      "en": "Melee monster",
+      "vi": "Quái cận chiến"
+    },
+    {
+      "id": "hud.n",
+      "en": "↑ N",
+      "vi": "↑ B"
+    },
+    {
+      "id": "hud.recycling",
+      "en": "Recycling",
+      "vi": "Tái chế"
+    },
+    {
+      "id": "hud.magical-tree",
+      "en": "Magical tree",
+      "vi": "Cây thần"
+    },
+    {
+      "id": "hud.crafting",
+      "en": "Crafting",
+      "vi": "Chế tạo"
+    },
+    {
+      "id": "hud.you",
+      "en": "You",
+      "vi": "Bạn"
+    },
+    {
+      "id": "combat.scrap-overlord",
+      "en": "Scrap Overlord",
+      "vi": "Chúa Tể Phế Liệu"
+    },
+    {
+      "id": "combat.scrap-overlord-dodge-marked-attacks-then-strike-during",
+      "en": "Scrap Overlord: dodge marked attacks, then strike during recovery.",
+      "vi": "Chúa Tể Phế Liệu: né vùng cảnh báo và phản công khi trùm nghỉ."
+    },
+    {
+      "id": "combat.phase-2-five-spoke-toxic-wheel-unlocked",
+      "en": "Phase 2: five-spoke toxic wheel unlocked!",
+      "vi": "Giai đoạn 2: trùm bắt đầu dùng vòng laser độc năm tia!"
+    },
+    {
+      "id": "combat.the-overlord-is-defeated-the-neighborhood-is-safe",
+      "en": "The Overlord is defeated. The neighborhood is safe!",
+      "vi": "Đã đánh bại Chúa Tể Phế Liệu. Khu vực đã an toàn!"
+    },
+    {
+      "id": "combat.defeated",
+      "en": "DEFEATED",
+      "vi": "THẤT BẠI"
+    },
+    {
+      "id": "combat.watch-the-warnings-and-strike-during-recovery",
+      "en": "Watch the warnings and strike during recovery.",
+      "vi": "Chú ý vùng cảnh báo và tấn công lúc quái nghỉ."
+    },
+    {
+      "id": "combat.return-home",
+      "en": "Return home",
+      "vi": "Về trường"
+    },
+    {
+      "id": "combat.return-to-hcmut-e",
+      "en": "Return to HCMUT (E)",
+      "vi": "Về HCMUT (E)"
+    },
+    {
+      "id": "combat.armor-blocked-the-attack-invincible-for-1-second",
+      "en": "Armor blocked the attack. Invincible for 1 second.",
+      "vi": "Giáp đã chặn đòn. Bạn được bảo vệ trong 1 giây."
+    },
+    {
+      "id": "combat.no-armor-damage-reduced-health",
+      "en": "No armor; damage reduced health.",
+      "vi": "Không còn giáp. Bạn đã mất máu."
+    },
+    {
+      "id": "combat.health-is-full-charge-kept",
+      "en": "Health is full; charge kept.",
+      "vi": "Máu đã đầy. Lượt hồi máu được giữ lại."
+    },
+    {
+      "id": "combat.sort-organic-food-waste-for-a-charge",
+      "en": "Sort Organic / Food waste for a charge.",
+      "vi": "Phân loại rác hữu cơ để nhận lượt hồi máu."
+    },
+    {
+      "id": "combat.avoid-bubbling-acid-and-orange-aim-lines-pools",
+      "en": "Avoid bubbling acid and dashed aim lines. Pools turn safe as the area recovers.",
+      "vi": "Tránh hồ axit sủi bọt và vạch ngắm nét đứt của quái. Hồ sẽ an toàn khi khu vực được dọn sạch."
+    },
+    {
+      "id": "combat.right-click-nearby-trash-dodge-the-bag-monsters",
+      "en": "Right-click nearby trash. Dodge the bag monsters' orange bite warning.",
+      "vi": "Bấm chuột phải vào rác gần bạn. Né vùng cảnh báo khi quái túi rác sắp cắn."
+    },
+    {
+      "id": "combat.finish-your-current-action-first",
+      "en": "Finish your current action first.",
+      "vi": "Hãy hoàn tất thao tác đang làm."
+    },
+    {
+      "id": "combat.move-closer-with-a-clear-path-to-the",
+      "en": "Move closer with a clear path to the trash.",
+      "vi": "Đến gần món rác theo lối không có vật cản."
+    },
+    {
+      "id": "item.discarded-mask",
+      "en": "Discarded mask",
+      "vi": "Khẩu trang bỏ đi"
+    },
+    {
+      "id": "item.used-mask",
+      "en": "Used mask",
+      "vi": "Khẩu trang đã dùng"
+    },
+    {
+      "id": "item.used-tissues",
+      "en": "Used tissues",
+      "vi": "Khăn giấy đã dùng"
+    },
+    {
+      "id": "item.plastic-bottle",
+      "en": "Plastic bottle",
+      "vi": "Chai nhựa"
+    },
+    {
+      "id": "item.crushed-can",
+      "en": "Crushed can",
+      "vi": "Lon móp"
+    },
+    {
+      "id": "item.food-scraps",
+      "en": "Food scraps",
+      "vi": "Thức ăn thừa"
+    },
+    {
+      "id": "item.banana-peel",
+      "en": "Banana peel",
+      "vi": "Vỏ chuối"
+    },
+    {
+      "id": "item.apple-core",
+      "en": "Apple core",
+      "vi": "Lõi táo"
+    },
+    {
+      "id": "item.used-battery",
+      "en": "Used battery",
+      "vi": "Pin đã qua sử dụng"
+    },
+    {
+      "id": "item.broken-bulb",
+      "en": "Broken bulb",
+      "vi": "Bóng đèn vỡ"
+    },
+    {
+      "id": "item.recycled-plastic",
+      "en": "Recycled plastic",
+      "vi": "Nhựa tái chế"
+    },
+    {
+      "id": "item.aluminum-foil",
+      "en": "Aluminum foil",
+      "vi": "Giấy nhôm"
+    },
+    {
+      "id": "item.battery",
+      "en": "Battery",
+      "vi": "Pin"
+    },
+    {
+      "id": "item.gear",
+      "en": "Gear",
+      "vi": "Bánh răng"
+    },
+    {
+      "id": "item.plastic-tube",
+      "en": "Plastic tube",
+      "vi": "Ống nhựa"
+    },
+    {
+      "id": "item.recycle-broom",
+      "en": "Recycle broom",
+      "vi": "Chổi tái chế"
+    },
+    {
+      "id": "item.mighty-sword",
+      "en": "Mighty sword",
+      "vi": "Kiếm mạnh"
+    },
+    {
+      "id": "item.air-gun",
+      "en": "Air gun",
+      "vi": "Súng khí"
+    },
+    {
+      "id": "item.plastic-armor",
+      "en": "Plastic armor",
+      "vi": "Giáp nhựa"
+    },
+    {
+      "id": "item.metal-armor",
+      "en": "Metal armor",
+      "vi": "Giáp kim loại"
+    },
+    {
+      "id": "item.energy-armor",
+      "en": "Energy armor",
+      "vi": "Giáp năng lượng"
+    },
+    {
+      "id": "item.autosorting-machine",
+      "en": "Autosorting machine",
+      "vi": "Máy phân loại tự động"
+    },
+    {
+      "id": "item.fertilizer",
+      "en": "Fertilizer",
+      "vi": "Phân bón"
+    },
+    {
+      "id": "item.golden-apple",
+      "en": "Golden apple",
+      "vi": "Táo vàng"
+    },
+    {
+      "id": "item.diamond-apple",
+      "en": "Diamond apple",
+      "vi": "Táo kim cương"
+    },
+    {
+      "id": "item.legacy-recyclable-material",
+      "en": "Legacy recyclable material",
+      "vi": "Vật liệu tái chế cũ"
+    },
+    {
+      "id": "item.organic-healing-charge",
+      "en": "Organic healing charge",
+      "vi": "Lượt hồi máu hữu cơ"
+    },
+    {
+      "id": "inventory.select-equipment-then-its-matching-slot",
+      "en": "Select equipment, then its matching slot.",
+      "vi": "Chọn trang bị rồi chọn ô tương ứng."
+    },
+    {
+      "id": "inventory.stand-near-the-cleaned-magical-tree-and-right",
+      "en": "Stand near the cleaned magical tree and right-click to use fertilizer.",
+      "vi": "Đứng gần cây đã làm sạch và bấm chuột phải để bón phân."
+    },
+    {
+      "id": "inventory.maximum-health-permanently-increased-by-5",
+      "en": "Maximum health permanently increased by 5.",
+      "vi": "Máu tối đa tăng vĩnh viễn 5 điểm."
+    },
+    {
+      "id": "inventory.no-diamond-apple-available-or-maximum-bonus-reached",
+      "en": "No diamond apple available, or maximum bonus reached.",
+      "vi": "Không có táo kim cương hoặc đã đạt giới hạn cộng thêm."
+    },
+    {
+      "id": "inventory.maximum-health-permanently-increased-by-1",
+      "en": "Maximum health permanently increased by 1.",
+      "vi": "Máu tối đa tăng vĩnh viễn 1 điểm."
+    },
+    {
+      "id": "inventory.no-golden-apple-available-or-maximum-bonus-reached",
+      "en": "No golden apple available, or maximum bonus reached.",
+      "vi": "Không có táo vàng hoặc đã đạt giới hạn cộng thêm."
+    },
+    {
+      "id": "inventory.choose-the-matching-equipment-slot",
+      "en": "Choose the matching equipment slot.",
+      "vi": "Hãy chọn ô trang bị tương ứng."
+    },
+    {
+      "id": "inventory.equipment-selected",
+      "en": "Equipment selected.",
+      "vi": "Đã chọn trang bị."
+    },
+    {
+      "id": "inventory.that-item-is-no-longer-available",
+      "en": "That item is no longer available.",
+      "vi": "Vật phẩm đó không còn trong túi."
+    },
+    {
+      "id": "inventory.equipment-returned-to-backpack",
+      "en": "Equipment returned to backpack.",
+      "vi": "Đã cất trang bị vào ba lô."
+    },
+    {
+      "id": "inventory.select-a-matching-item-from-your-backpack-first",
+      "en": "Select a matching item from your backpack first.",
+      "vi": "Hãy chọn một vật phẩm phù hợp trong ba lô trước."
+    },
+    {
+      "id": "inventory.inventory",
+      "en": "INVENTORY",
+      "vi": "TÚI ĐỒ"
+    },
+    {
+      "id": "inventory.damage",
+      "en": "DAMAGE",
+      "vi": "SÁT THƯƠNG"
+    },
+    {
+      "id": "inventory.armor",
+      "en": "ARMOR",
+      "vi": "GIÁP"
+    },
+    {
+      "id": "inventory.weapon",
+      "en": "WEAPON",
+      "vi": "VŨ KHÍ"
+    },
+    {
+      "id": "inventory.eat-diamond-apple",
+      "en": "Eat diamond apple",
+      "vi": "Ăn táo kim cương"
+    },
+    {
+      "id": "inventory.eat-golden-apple",
+      "en": "Eat golden apple",
+      "vi": "Ăn táo vàng"
+    },
+    {
+      "id": "inventory.click-equipped-item-to-unequip",
+      "en": "Click equipped item to unequip.",
+      "vi": "Bấm vào trang bị để tháo."
+    },
+    {
+      "id": "inventory.trash-bag",
+      "en": "TRASH BAG",
+      "vi": "TÚI RÁC"
+    },
+    {
+      "id": "inventory.backpack",
+      "en": "BACKPACK",
+      "vi": "BA LÔ"
+    },
+    {
+      "id": "inventory.e-esc-close",
+      "en": "E / Esc: Close",
+      "vi": "E / Esc: Đóng"
+    },
+    {
+      "id": "inventory.e-esc-close.2",
+      "en": "E / Esc: close",
+      "vi": "E / Esc: Đóng"
+    },
+    {
+      "id": "inventory.equipped",
+      "en": "Equipped",
+      "vi": "Đã lắp"
+    },
+    {
+      "id": "inventory.item",
+      "en": "Item",
+      "vi": "Vật phẩm"
+    },
+    {
+      "id": "recycling.other-waste",
+      "en": "OTHER WASTE",
+      "vi": "RÁC KHÁC"
+    },
+    {
+      "id": "recycling.recyclable",
+      "en": "RECYCLABLE",
+      "vi": "RÁC TÁI CHẾ"
+    },
+    {
+      "id": "recycling.organic-food",
+      "en": "ORGANIC / FOOD",
+      "vi": "RÁC HỮU CƠ"
+    },
+    {
+      "id": "recycling.hazardous",
+      "en": "HAZARDOUS",
+      "vi": "RÁC NGUY HẠI"
+    },
+    {
+      "id": "recycling.finish-your-first-map-1-run-to-unlock",
+      "en": "Finish your first Map 1 run to unlock recycling.",
+      "vi": "Kết thúc lượt đầu ở Bản đồ 1 để mở trạm tái chế."
+    },
+    {
+      "id": "recycling.item-returned-to-the-bag-drag-out-through",
+      "en": "Item returned to the bag. Drag out through the top and drop into the matching bin.",
+      "vi": "Đã trả món rác vào túi. Kéo qua miệng túi rồi thả vào đúng thùng."
+    },
+    {
+      "id": "recycling.open-recycling-station-e",
+      "en": "Open recycling station (E)",
+      "vi": "Mở trạm tái chế (E)"
+    },
+    {
+      "id": "recycling.recycling-station",
+      "en": "RECYCLING STATION",
+      "vi": "TRẠM TÁI CHẾ"
+    },
+    {
+      "id": "recycling.auto-sort-up-to-5",
+      "en": "Auto Sort (up to 5)",
+      "vi": "Tự phân loại (tối đa 5)"
+    },
+    {
+      "id": "recycling.blocked-items-kept",
+      "en": "Blocked items kept. ",
+      "vi": "Các món chưa phân loại vẫn ở trong túi. "
+    },
+    {
+      "id": "recycling.press-again-for-the-next-batch",
+      "en": "Press again for the next batch.",
+      "vi": "Bấm lại để phân loại lượt tiếp theo."
+    },
+    {
+      "id": "recycling.all-trash-sorted",
+      "en": "All trash sorted.",
+      "vi": "Đã phân loại hết rác."
+    },
+    {
+      "id": "recycling.recycling-points-are-full-item-kept-in-your",
+      "en": "Recycling points are full. Item kept in your bag.",
+      "vi": "Điểm tái chế đã đầy. Món rác vẫn ở trong túi."
+    },
+    {
+      "id": "recycling.reward-queue-is-full-item-kept-in-your",
+      "en": "Reward queue is full. Item kept in your bag.",
+      "vi": "Hàng chờ phần thưởng đã đầy. Món rác vẫn ở trong túi."
+    },
+    {
+      "id": "recycling.bin-filled-output-queued-until-there-is-room",
+      "en": "Bin filled! Output queued until there is room in your inventory.",
+      "vi": "Thùng đã đầy! Phần thưởng sẽ được nhận khi túi đồ có chỗ trống."
+    },
+    {
+      "id": "crafting.choose-a-recipe-drag-materials-onto-the-table",
+      "en": "Choose a recipe. Drag materials onto the table.",
+      "vi": "Chọn công thức rồi kéo nguyên liệu lên bàn."
+    },
+    {
+      "id": "crafting.ch-u-will-introduce-crafting-in-a-later",
+      "en": "Châu will introduce crafting in a later guide quest.",
+      "vi": "Châu sẽ hướng dẫn chế tạo trong nhiệm vụ sau."
+    },
+    {
+      "id": "crafting.that-material-is-not-needed-or-the-recipe",
+      "en": "That material is not needed, or the recipe already has enough.",
+      "vi": "Công thức không cần nguyên liệu này hoặc đã có đủ."
+    },
+    {
+      "id": "crafting.ingredients-ready-click-the-table-to-hammer-until",
+      "en": "Ingredients ready. Click the table to hammer until green.",
+      "vi": "Đã đủ nguyên liệu. Bấm lên bàn để rèn đến vạch xanh."
+    },
+    {
+      "id": "crafting.add-the-remaining-recipe-materials",
+      "en": "Add the remaining recipe materials.",
+      "vi": "Thêm các nguyên liệu còn thiếu."
+    },
+    {
+      "id": "crafting.place-all-required-materials-before-hammering",
+      "en": "Place all required materials before hammering.",
+      "vi": "Hãy đặt đủ nguyên liệu trước khi rèn."
+    },
+    {
+      "id": "crafting.stock-changed-or-backpack-limit-reached-no-materials",
+      "en": "Stock changed or backpack limit reached. No materials consumed.",
+      "vi": "Túi đồ đã thay đổi hoặc đầy. Nguyên liệu vẫn còn."
+    },
+    {
+      "id": "crafting.crafting-station-press-e",
+      "en": "CRAFTING STATION  |  Press E",
+      "vi": "BÀN CHẾ TẠO  |  Bấm E"
+    },
+    {
+      "id": "crafting.crafting-station",
+      "en": "CRAFTING STATION",
+      "vi": "BÀN CHẾ TẠO"
+    },
+    {
+      "id": "crafting.drag-materials-onto-the-table-keep-hammering-to",
+      "en": "Drag materials onto the table. Keep hammering to beat the falling bar and reach green.",
+      "vi": "Kéo nguyên liệu lên bàn. Gõ búa liên tục để đưa thanh rèn lên vạch xanh."
+    },
+    {
+      "id": "crafting.forging",
+      "en": "FORGING",
+      "vi": "RÈN"
+    },
+    {
+      "id": "crafting.ready",
+      "en": "READY",
+      "vi": "SẴN SÀNG"
+    },
+    {
+      "id": "crafting.clear-table",
+      "en": "Clear table",
+      "vi": "Dọn bàn"
+    },
+    {
+      "id": "crafting.table-cleared-reserved-materials-are-available-again",
+      "en": "Table cleared. Reserved materials are available again.",
+      "vi": "Đã dọn bàn. Bạn có thể dùng lại nguyên liệu."
+    },
+    {
+      "id": "crafting.recipes",
+      "en": "RECIPES",
+      "vi": "CÔNG THỨC"
+    },
+    {
+      "id": "crafting.recipe-learned-place-the-required-materials",
+      "en": "Recipe learned. Place the required materials.",
+      "vi": "Đã học công thức. Hãy đặt đủ nguyên liệu."
+    },
+    {
+      "id": "crafting.not-enough-points",
+      "en": "Not enough points.",
+      "vi": "Chưa đủ điểm."
+    },
+    {
+      "id": "crafting.recipe-learned-add-ingredients-and-hammer-the-table",
+      "en": "Recipe learned. Add ingredients and hammer the table.",
+      "vi": "Đã học công thức. Thêm nguyên liệu rồi gõ búa trên bàn."
+    },
+    {
+      "id": "crafting.machine-installation-is-a-separate-pending-task",
+      "en": "Machine installation is a separate pending task.",
+      "vi": "Máy được lắp đặt trong nhiệm vụ riêng."
+    },
+    {
+      "id": "tree.b-nh-will-introduce-the-magical-tree-in",
+      "en": "Bình will introduce the magical tree in a later guide quest.",
+      "vi": "Bình sẽ giới thiệu cây thần trong nhiệm vụ sau."
+    },
+    {
+      "id": "tree.the-golden-tree-is-restored-stand-nearby-and",
+      "en": "The golden tree is restored! Stand nearby and right-click to fertilize it.",
+      "vi": "Cây lá vàng đã hồi phục! Đứng gần cây và bấm chuột phải để bón phân."
+    },
+    {
+      "id": "tree.right-click-near-the-tree-to-fertilize",
+      "en": "Right-click near the tree to fertilize",
+      "vi": "Bấm chuột phải gần cây để bón phân"
+    },
+    {
+      "id": "tree.hold-e-to-clean-the-polluted-tree",
+      "en": "Hold E to clean the polluted tree",
+      "vi": "Giữ E để làm sạch cây bị ô nhiễm"
+    },
+    {
+      "id": "tree.use-fertilizer-at-the-golden-tree-at-school",
+      "en": "Use fertilizer at the golden tree at school.",
+      "vi": "Hãy dùng phân bón ở cây lá vàng trong trường."
+    },
+    {
+      "id": "tree.meet-b-nh-before-tending-the-magical-tree",
+      "en": "Meet Bình before tending the magical tree.",
+      "vi": "Hãy gặp Bình trước khi chăm sóc cây thần."
+    },
+    {
+      "id": "tree.clean-the-polluted-tree-first",
+      "en": "Clean the polluted tree first.",
+      "vi": "Hãy làm sạch cây bị ô nhiễm trước."
+    },
+    {
+      "id": "tree.move-closer-to-the-restored-golden-tree-first",
+      "en": "Move closer to the restored golden tree first.",
+      "vi": "Hãy đến gần cây đã được phục hồi."
+    },
+    {
+      "id": "tree.you-need-fertilizer",
+      "en": "You need fertilizer.",
+      "vi": "Bạn cần phân bón."
+    },
+    {
+      "id": "tree.there-is-no-room-for-another-apple",
+      "en": "There is no room for another apple.",
+      "vi": "Túi đồ không còn chỗ cho táo."
+    },
+    {
+      "id": "tree.the-fertilizing-artwork-is-unavailable",
+      "en": "The fertilizing artwork is unavailable.",
+      "vi": "Không thể hiển thị hoạt ảnh bón phân."
+    },
+    {
+      "id": "tree.one-diamond-apple-added-to-your-backpack",
+      "en": "One diamond apple added to your Backpack.",
+      "vi": "Đã thêm một táo kim cương vào ba lô."
+    },
+    {
+      "id": "tree.one-golden-apple-added-to-your-backpack",
+      "en": "One golden apple added to your Backpack.",
+      "vi": "Đã thêm một táo vàng vào ba lô."
+    },
+    {
+      "id": "tree.fertilizing-cancelled-your-inventory-was-kept",
+      "en": "Fertilizing cancelled. Your inventory was kept.",
+      "vi": "Đã hủy bón phân. Túi đồ được giữ nguyên."
+    },
+    {
+      "id": "formats.master-volume-0",
+      "en": "Master volume: {0}%",
+      "vi": "Âm lượng tổng: {0}%",
+      "template": true
+    },
+    {
+      "id": "formats.recycling-points-0",
+      "en": "Recycling points  {0}",
+      "vi": "Điểm tái chế  {0}",
+      "template": true
+    },
+    {
+      "id": "formats.trash-to-recycle-0",
+      "en": "Trash to recycle  {0}",
+      "vi": "Rác cần tái chế  {0}",
+      "template": true
+    },
+    {
+      "id": "formats.recycling-points-0.2",
+      "en": "Recycling points: {0}",
+      "vi": "Điểm tái chế: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.scrap-overlord-0",
+      "en": "Scrap Overlord  ·  {0}",
+      "vi": "Chúa Tể Phế Liệu  ·  {0}",
+      "template": true
+    },
+    {
+      "id": "formats.defeat-0-enemies-and-collect-all-trash",
+      "en": "Defeat {0} enemies and collect all trash.",
+      "vi": "Hạ {0} quái và nhặt hết rác.",
+      "template": true
+    },
+    {
+      "id": "formats.next-stop-0",
+      "en": "Next stop: {0}",
+      "vi": "Điểm dừng tiếp theo: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.travelling-to-0",
+      "en": "Travelling to {0}",
+      "vi": "Đang đi đến {0}",
+      "template": true
+    },
+    {
+      "id": "formats.returning-to-0",
+      "en": "Returning to {0}",
+      "vi": "Đang trở về {0}",
+      "template": true
+    },
+    {
+      "id": "formats.travel-unavailable-0",
+      "en": "Travel unavailable. {0}",
+      "vi": "Không thể đi đến điểm này. {0}",
+      "template": true
+    },
+    {
+      "id": "formats.could-not-save-progress-0",
+      "en": "Could not save progress: {0}",
+      "vi": "Không lưu được tiến độ: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.collected-0-sort-it-at-home",
+      "en": "Collected {0} — sort it at home.",
+      "vi": "Đã nhặt {0}. Hãy mang về trường để phân loại.",
+      "template": true
+    },
+    {
+      "id": "formats.armor-absorbed-0-damage",
+      "en": "Armor absorbed {0} damage.",
+      "vi": "Giáp đã hấp thụ {0} sát thương.",
+      "template": true
+    },
+    {
+      "id": "formats.0-health",
+      "en": "+{0} health",
+      "vi": "+{0} máu",
+      "template": true
+    },
+    {
+      "id": "formats.0-home",
+      "en": "{0} (home)",
+      "vi": "{0} (ở trường)",
+      "template": true
+    },
+    {
+      "id": "formats.0-click-its-matching-equipment-slot",
+      "en": "{0} — click its matching equipment slot.",
+      "vi": "{0} — bấm vào ô trang bị tương ứng.",
+      "template": true
+    },
+    {
+      "id": "formats.0-click-to-unequip",
+      "en": "{0} — click to unequip",
+      "vi": "{0} — bấm để tháo.",
+      "template": true
+    },
+    {
+      "id": "formats.0-locked",
+      "en": "{0} [locked]",
+      "vi": "{0} [chưa học]",
+      "template": true
+    },
+    {
+      "id": "formats.recipe-selected-0",
+      "en": "Recipe selected: {0}",
+      "vi": "Đã chọn công thức: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.learn-recipe-0-points",
+      "en": "Learn recipe — {0} points",
+      "vi": "Học công thức — {0} điểm",
+      "template": true
+    },
+    {
+      "id": "formats.learn-this-recipe-first-0-recycling-points",
+      "en": "Learn this recipe first ({0} recycling points).",
+      "vi": "Hãy học công thức trước ({0} điểm tái chế).",
+      "template": true
+    },
+    {
+      "id": "formats.0-forged-equip-it-from-your-backpack",
+      "en": "{0} forged! Equip it from your backpack.",
+      "vi": "Đã rèn xong {0}! Hãy mở ba lô để trang bị.",
+      "template": true
+    },
+    {
+      "id": "formats.damage-0",
+      "en": "Damage: {0}",
+      "vi": "Sát thương: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.armor-points-0",
+      "en": "Armor points: {0}",
+      "vi": "Điểm giáp: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.fertilizer-0",
+      "en": "Fertilizer: {0}",
+      "vi": "Phân bón: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.diamond-apples-0",
+      "en": "Diamond apples: {0}",
+      "vi": "Táo kim cương: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.golden-apples-0",
+      "en": "Golden apples: {0}",
+      "vi": "Táo vàng: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.saved-item-credits-0",
+      "en": "Saved item credits: {0}",
+      "vi": "Điểm chờ nhận: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.queued-outputs-0",
+      "en": "Queued outputs: {0}",
+      "vi": "Phần thưởng chờ: {0}",
+      "template": true
+    },
+    {
+      "id": "formats.queued-recycling-rewards-delivered-latest-0",
+      "en": "Queued recycling rewards delivered. Latest: +{0}.",
+      "vi": "Đã nhận phần thưởng tái chế đang chờ. Mới nhất: +{0}.",
+      "template": true
+    },
+    {
+      "id": "formats.saved-recycling-rewards-delivered-latest-0",
+      "en": "Saved recycling rewards delivered. Latest: +{0}.",
+      "vi": "Đã nhận phần thưởng tái chế đã lưu. Mới nhất: +{0}.",
+      "template": true
+    },
+    {
+      "id": "formats.0-belongs-in-1-returned-to-the-bag",
+      "en": "{0} belongs in {1}. Returned to the bag.",
+      "vi": "{0} thuộc thùng {1}. Đã trả về túi.",
+      "template": true
+    },
+    {
+      "id": "formats.auto-sort-0-1-displayed-items-sorted-2",
+      "en": "Auto Sort: {0} / {1} displayed items sorted. {2}",
+      "vi": "Tự phân loại: đã xử lý {0} / {1} món trong khay. {2}",
+      "template": true
+    },
+    {
+      "id": "formats.blocked-items-kept-0",
+      "en": "Blocked items kept. {0}",
+      "vi": "Các món chưa phân loại vẫn ở trong túi. {0}",
+      "template": true
+    },
+    {
+      "id": "formats.0-recycling-point-s-total-1",
+      "en": "+{0} recycling point(s). Total: {1}.",
+      "vi": "{0} điểm tái chế. Tổng: {1}",
+      "template": true
+    },
+    {
+      "id": "formats.bin-filled-0",
+      "en": "Bin filled! +{0}.",
+      "vi": "Thùng đã đầy! +{0}",
+      "template": true
+    },
+    {
+      "id": "formats.0-sorted-1-toward-the-next-output",
+      "en": "{0} sorted. {1} toward the next output.",
+      "vi": "Đã phân loại {0}. Tiến độ nhận thưởng: {1}.",
+      "template": true
+    },
+    {
+      "id": "formats.0-fertilizer",
+      "en": "{0} fertilizer",
+      "vi": "{0} phân bón",
+      "template": true
+    },
+    {
+      "id": "formats.0-recycling-points",
+      "en": "{0} recycling points",
+      "vi": "{0} điểm tái chế",
+      "template": true
+    },
+    {
+      "id": "formats.restored-0-seed-1",
+      "en": "Restored {0}%\nSeed {1}",
+      "vi": "Đã phục hồi {0}%\nSeed {1}",
+      "template": true
+    },
+    {
+      "id": "inventory-formats.0-1",
+      "en": "{0} × {1}",
+      "vi": "{0} × {1}",
+      "template": true
+    },
+    {
+      "id": "inventory-formats.0-1.2",
+      "en": "{0} ({1})",
+      "vi": "{0} ({1})",
+      "template": true
+    },
+    {
+      "id": "recycling-formats.0-recycled-plastic",
+      "en": "{0} Recycled plastic",
+      "vi": "{0} nhựa tái chế",
+      "template": true
+    },
+    {
+      "id": "recycling-formats.0-aluminum-foil",
+      "en": "{0} Aluminum foil",
+      "vi": "{0} giấy nhôm",
+      "template": true
+    },
+    {
+      "id": "recycling-formats.0-battery",
+      "en": "{0} Battery",
+      "vi": "{0} pin",
+      "template": true
+    },
+    {
+      "id": "recycling-formats.0-gear",
+      "en": "{0} Gear",
+      "vi": "{0} bánh răng",
+      "template": true
+    },
+    {
+      "id": "legacy-guidance.a-friend-from-the-volunteer-group-0-other",
+      "en": "A friend from the volunteer group\n\n{0}\n\nOther Waste earns Cleanup Points. Recyclables improve your tool. Organic treatment provides healing. Hazardous items go to a separate safe point for protective progress.\n\nYou can travel without upgrading. Take care out there.",
+      "vi": "Một người bạn trong nhóm tình nguyện\n\n{0}\n\nPhân loại rác để lấy điểm và nguyên liệu. Mỗi loại rác có thùng riêng ở trạm tái chế.\n\nBạn có thể lên xe khi điểm đến đã mở. Cẩn thận nhé!",
+      "template": true
+    },
+    {
+      "id": "dialogue.player",
+      "en": "Player",
+      "vi": "Người chơi"
+    },
+    {
+      "id": "dialogue.reveal",
+      "en": "Reveal",
+      "vi": "Hiện hết"
+    },
+    {
+      "id": "tutorial.tutorial-move-with-wasd",
+      "en": "Tutorial: move with WASD",
+      "vi": "Hướng dẫn: di chuyển bằng WASD"
+    },
+    {
+      "id": "tutorial.let-s-start-with-movement-use-w-a",
+      "en": "Let's start with movement. Use W, A, S and D to move around.",
+      "vi": "Bắt đầu với cách di chuyển nhé. Dùng W, A, S và D để đi lại."
+    },
+    {
+      "id": "tutorial.tutorial-right-click-the-highlighted-trash",
+      "en": "Tutorial: right-click the highlighted trash",
+      "vi": "Hướng dẫn: bấm chuột phải vào rác được đánh dấu"
+    },
+    {
+      "id": "tutorial.see-that-piece-of-trash-move-close-to",
+      "en": "See that piece of trash? Move close to it, then right-click it to pick it up with your grabber and put it in your trash bag.",
+      "vi": "Bạn thấy món rác kia không? Đến gần, rồi bấm chuột phải để dùng kẹp nhặt và bỏ vào túi rác."
+    },
+    {
+      "id": "tutorial.hp-is-your-health-enemy-attacks-reduce-it",
+      "en": "HP is your health. Enemy attacks reduce it. You currently have {0} HP. Your attack damage is {1}. Damage tells you how much health each hit removes from an enemy.",
+      "vi": "HP là điểm máu của bạn. Quái tấn công sẽ làm bạn mất máu. Bạn đang có {0} HP. Mỗi đòn của bạn làm quái mất {1} máu.",
+      "template": true
+    },
+    {
+      "id": "tutorial.tutorial-defeat-the-1-hp-practice-monster",
+      "en": "Tutorial: defeat the 1 HP practice monster",
+      "vi": "Hướng dẫn: hạ quái tập có 1 HP"
+    },
+    {
+      "id": "tutorial.a-trash-monster-is-approaching-left-click-or",
+      "en": "A trash monster is approaching! Left-click or press Space to attack. This practice monster has only 1 HP. Keep your distance when it warns you before biting.",
+      "vi": "Quái rác đang đến! Bấm chuột trái hoặc Space để tấn công. Quái tập này chỉ có 1 HP. Lùi ra khi thấy cảnh báo nó sắp cắn."
+    },
+    {
+      "id": "tutorial.tutorial-finish-the-cleanup",
+      "en": "Tutorial: finish the cleanup",
+      "vi": "Hướng dẫn: hoàn tất dọn dẹp"
+    },
+    {
+      "id": "tutorial.defeat-every-monster-and-collect-all-the-trash",
+      "en": "Defeat every monster and collect all the trash, including the items monsters drop. Watch the remaining enemies and trash on your HUD. When both reach zero, press E to return to school. Your collected trash is kept even if you are defeated.",
+      "vi": "Hạ hết quái và nhặt hết rác, kể cả rác quái làm rơi. Theo dõi hai bộ đếm trên màn hình. Khi cả hai về 0, bấm E để về trường. Rác đã nhặt vẫn được giữ nếu bạn thua."
+    },
+    {
+      "id": "quest1.arriving-at-hcmut",
+      "en": "Arriving at HCMUT…",
+      "vi": "Đang đến HCMUT…"
+    },
+    {
+      "id": "quest1.talk-to-an-at-the-park",
+      "en": "Talk to An at the park.",
+      "vi": "Nói chuyện với An ở công viên."
+    },
+    {
+      "id": "quest1.quest-1-complete-recycling-is-now-available",
+      "en": "Quest 1 complete. Recycling is now available.",
+      "vi": "Hoàn thành nhiệm vụ 1. Đã mở trạm tái chế."
+    },
+    {
+      "id": "quest1.what-s-going-on-out-there-why-are",
+      "en": "What's going on out there? Why are trash monsters appearing everywhere?",
+      "vi": "Ngoài kia có chuyện gì vậy? Sao quái rác xuất hiện khắp nơi thế?"
+    },
+    {
+      "id": "quest1.people-have-been-littering-and-polluting-the-environment",
+      "en": "People have been littering and polluting the environment. All that pollution is causing trash monsters to appear.",
+      "vi": "Mọi người xả rác khiến môi trường bị ô nhiễm. Quái rác xuất hiện vì tình trạng đó."
+    },
+    {
+      "id": "quest1.but-why-aren-t-the-government-and-the",
+      "en": "But why aren't the government and the military taking action?",
+      "vi": "Sao chính quyền và quân đội chưa hành động?"
+    },
+    {
+      "id": "quest1.they-are-working-to-bring-the-situation-under",
+      "en": "They are working to bring the situation under control, but trash monsters are still appearing in some areas.",
+      "vi": "Họ đang kiểm soát tình hình, nhưng quái rác vẫn xuất hiện ở một số nơi."
+    },
+    {
+      "id": "quest1.so-what-should-we-do-now",
+      "en": "So, what should we do now?",
+      "vi": "Vậy bây giờ chúng ta nên làm gì?"
+    },
+    {
+      "id": "quest1.we-can-start-by-not-littering-in-the",
+      "en": "We can start by not littering. In the spirit of HCMUT students, will you volunteer to help save the environment?",
+      "vi": "Trước hết, hãy bỏ rác đúng nơi quy định. Với tinh thần sinh viên HCMUT, bạn có muốn tình nguyện bảo vệ môi trường không?"
+    },
+    {
+      "id": "quest1.i-will",
+      "en": "I will!",
+      "vi": "Mình tham gia!"
+    },
+    {
+      "id": "quest1.great-let-s-take-the-bus-to-the",
+      "en": "Great! Let's take the bus to the first location and clean up the area.",
+      "vi": "Tuyệt! Mình cùng lên xe buýt đến khu vực đầu tiên để dọn rác nhé."
+    },
+    {
+      "id": "quest1.e-talk-to-an",
+      "en": "E — Talk to An",
+      "vi": "E — Nói chuyện với An"
+    },
+    {
+      "id": "quest1.e-talk-to-ch-u",
+      "en": "E — Talk to Châu",
+      "vi": "E — Nói chuyện với Châu"
+    },
+    {
+      "id": "quest2.talk-to-an-about-your-first-run",
+      "en": "Talk to An about your first run.",
+      "vi": "Kể cho An về lượt dọn dẹp đầu tiên."
+    },
+    {
+      "id": "quest2.follow-an-to-the-recycling-station",
+      "en": "Follow An to the recycling station.",
+      "vi": "Đi theo An đến trạm tái chế."
+    },
+    {
+      "id": "quest2.meet-an-at-the-recycling-station",
+      "en": "Meet An at the recycling station.",
+      "vi": "Gặp An tại trạm tái chế."
+    },
+    {
+      "id": "quest2.close-the-station-menu-step-away-then-press",
+      "en": "Close the station menu, step away, then press E to check your Backpack.",
+      "vi": "Đóng trạm, bước ra xa rồi bấm E để xem ba lô."
+    },
+    {
+      "id": "quest2.drag-a-piece-of-trash-into-its-matching",
+      "en": "Drag a piece of trash into its matching bin.",
+      "vi": "Kéo một món rác vào đúng thùng."
+    },
+    {
+      "id": "quest2.return-to-an-at-the-recycling-station",
+      "en": "Return to An at the recycling station.",
+      "vi": "Quay lại gặp An tại trạm tái chế."
+    },
+    {
+      "id": "quest2.talk-to-an-to-finish-the-recycling-lesson",
+      "en": "Talk to An to finish the recycling lesson.",
+      "vi": "Nói chuyện với An để hoàn thành hướng dẫn tái chế."
+    },
+    {
+      "id": "quest2.take-the-bus-to-map-1-for-another",
+      "en": "Take the bus to Map 1 for another cleanup run.",
+      "vi": "Đi xe buýt đến Bản đồ 1 để dọn dẹp lần nữa."
+    },
+    {
+      "id": "quest2.facing-trash-monsters-for-the-first-time-is",
+      "en": "Facing trash monsters for the first time is tough, isn't it? That's why we shouldn't litter—it only creates more of them.",
+      "vi": "Lần đầu đối mặt với quái rác khó thật nhỉ? Càng xả rác bừa bãi thì càng có thêm quái."
+    },
+    {
+      "id": "quest2.the-monsters-are-really-strong-how-can-i",
+      "en": "The monsters are really strong. How can I defeat them?",
+      "vi": "Quái mạnh quá. Làm sao mình đánh bại chúng được?"
+    },
+    {
+      "id": "quest2.i-ll-help-you-get-stronger-follow-me",
+      "en": "I'll help you get stronger. Follow me!",
+      "vi": "Mình sẽ giúp bạn mạnh hơn. Đi theo mình nhé!"
+    },
+    {
+      "id": "quest2.this-is-the-recycling-station-let-s-sort",
+      "en": "This is the recycling station. Let's sort the trash you collected.",
+      "vi": "Đây là trạm tái chế. Mình cùng phân loại rác bạn đã nhặt nhé."
+    },
+    {
+      "id": "quest2.drag-each-piece-of-trash-out-of-your",
+      "en": "Drag each piece of trash out of your bag and drop it into the matching open bin.",
+      "vi": "Kéo từng món rác ra khỏi túi rồi thả vào đúng thùng đang mở."
+    },
+    {
+      "id": "quest2.your-bag-shows-up-to-five-pieces-at",
+      "en": "Your bag shows up to five pieces at a time. When you sort one, another appears if you still have trash left.",
+      "vi": "Túi hiện tối đa năm món cùng lúc. Khi bạn phân loại một món, món tiếp theo sẽ xuất hiện nếu túi còn rác."
+    },
+    {
+      "id": "quest2.the-grey-bin-is-for-other-waste-each",
+      "en": "The grey bin is for other waste. Each piece you put in it earns recycling points. You'll use those points to learn recipes later.",
+      "vi": "Thùng xám dành cho rác khác. Mỗi món bỏ vào sẽ cho điểm tái chế để học công thức sau này."
+    },
+    {
+      "id": "quest2.the-blue-bin-is-for-recyclable-waste-when",
+      "en": "The blue bin is for recyclable waste. When its bar fills up, you'll receive either aluminum foil or recycled plastic.",
+      "vi": "Thùng xanh dương dành cho rác tái chế. Khi thanh đầy, bạn sẽ nhận giấy nhôm hoặc nhựa tái chế."
+    },
+    {
+      "id": "quest2.the-green-bin-is-for-organic-and-food",
+      "en": "The green bin is for organic and food waste. Fill its bar to receive fertilizer.",
+      "vi": "Thùng xanh lá dành cho rác hữu cơ và thức ăn thừa. Khi thanh đầy, bạn sẽ nhận phân bón."
+    },
+    {
+      "id": "quest2.the-yellow-bin-is-for-hazardous-waste-when",
+      "en": "The yellow bin is for hazardous waste. When its bar fills up, you'll receive either a battery or a gear.",
+      "vi": "Thùng vàng dành cho rác nguy hại. Khi thanh đầy, bạn sẽ nhận pin hoặc bánh răng."
+    },
+    {
+      "id": "quest2.keep-the-materials-you-earn-later-you-ll",
+      "en": "Keep the materials you earn. Later, you'll use them to craft weapons, armor and useful equipment. To check them, close the recycling menu, step away from the station, and press E to open your inventory. Look in your Backpack to see your materials. You can only open your inventory here at school.",
+      "vi": "Giữ lại nguyên liệu để chế tạo vũ khí, giáp và thiết bị. Để kiểm tra, hãy đóng trạm tái chế, lùi ra xa rồi bấm E mở túi đồ. Nguyên liệu nằm trong ba lô. Bạn chỉ mở được túi đồ ở trường."
+    },
+    {
+      "id": "quest2.move-a-little-closer-to-the-recycling-station",
+      "en": "Move a little closer to the recycling station, then talk to An.",
+      "vi": "Đến gần trạm tái chế hơn rồi nói chuyện với An."
+    },
+    {
+      "id": "quest2.your-bag-is-empty-for-now-bring-some",
+      "en": "Your bag is empty for now. Bring some trash back after your next run and try sorting it here.",
+      "vi": "Túi bạn đang trống. Sau lượt tới, hãy mang rác về đây để thử phân loại."
+    },
+    {
+      "id": "quest2.give-it-a-try-sort-a-piece-of",
+      "en": "Give it a try—sort a piece of trash into the correct bin.",
+      "vi": "Thử nhé! Hãy bỏ một món rác vào đúng thùng."
+    },
+    {
+      "id": "quest2.got-it-great-let-s-take-the-bus",
+      "en": "Got it? Great! Let's take the bus again and try cleaning up more of the area. Let's go!",
+      "vi": "Bạn hiểu rồi chứ? Tốt lắm! Mình cùng lên xe buýt quay lại dọn thêm nhé. Đi thôi!"
+    },
+    {
+      "id": "quest2.an-s-path-is-blocked-clear-the-way",
+      "en": "An's path is blocked. Clear the way, then press E near her to retry.",
+      "vi": "Đường của An đang bị chắn. Dọn lối rồi đến gần An và bấm E để thử lại."
+    },
+    {
+      "id": "quest3.talk-to-an-about-upgrading-your-gear",
+      "en": "Talk to An about upgrading your gear.",
+      "vi": "Hỏi An về nâng cấp trang bị."
+    },
+    {
+      "id": "quest3.follow-an-to-meet-b-nh-at-the",
+      "en": "Follow An to meet Bình at the magical tree.",
+      "vi": "Theo An đến gặp Bình ở cây thần."
+    },
+    {
+      "id": "quest3.meet-an-and-b-nh-at-the-magical",
+      "en": "Meet An and Bình at the magical tree.",
+      "vi": "Gặp An và Bình ở cây thần."
+    },
+    {
+      "id": "quest3.follow-an-to-meet-ch-u-at-the",
+      "en": "Follow An to meet Châu at the crafting station.",
+      "vi": "Theo An đến gặp Châu ở bàn chế tạo."
+    },
+    {
+      "id": "quest3.meet-an-and-ch-u-at-the-crafting",
+      "en": "Meet An and Châu at the crafting station.",
+      "vi": "Gặp An và Châu ở bàn chế tạo."
+    },
+    {
+      "id": "quest3.clear-map-1-successfully-for-quest-6",
+      "en": "Clear Map 1 successfully for Quest 6.",
+      "vi": "Dọn sạch Bản đồ 1 để mở nhiệm vụ 6."
+    },
+    {
+      "id": "quest3.talk-to-ch-u-about-the-autosorter",
+      "en": "Talk to Châu about the autosorter.",
+      "vi": "Hỏi Châu về máy phân loại tự động."
+    },
+    {
+      "id": "quest3.specialist-lessons-complete",
+      "en": "Specialist lessons complete.",
+      "vi": "Đã hoàn thành các hướng dẫn trang bị."
+    },
+    {
+      "id": "quest3.the-specialist-guides-are-unavailable-in-this-scene",
+      "en": "The specialist guides are unavailable in this scene.",
+      "vi": "Chưa thể gặp các bạn hướng dẫn ở khu vực này."
+    },
+    {
+      "id": "quest3.the-monsters-are-still-too-hard-to-defeat",
+      "en": "The monsters are still too hard to defeat.",
+      "vi": "Quái vẫn khó đánh bại quá."
+    },
+    {
+      "id": "quest3.sorry-i-forgot-to-explain-how-to-upgrade",
+      "en": "Sorry! I forgot to explain how to upgrade your weapons. Let me introduce you to someone who can help. Follow me!",
+      "vi": "Mình quên chỉ bạn cách nâng cấp vũ khí rồi! Để mình giới thiệu người có thể giúp. Đi theo mình nhé!"
+    },
+    {
+      "id": "quest3.hi-b-nh-this-is-our-new-volunteer",
+      "en": "Hi, Bình! This is our new volunteer. They're helping us clean up the polluted areas.",
+      "vi": "Chào Bình! Đây là tình nguyện viên mới, sẽ cùng chúng ta dọn các khu vực ô nhiễm."
+    },
+    {
+      "id": "quest3.great-nice-to-meet-you-i-look-after",
+      "en": "Great! Nice to meet you. I look after our school's magical tree. It's been affected by the pollution too. When you have time, come back and help me clean it up.",
+      "vi": "Rất vui được gặp bạn! Mình chăm cây thần của trường. Cây cũng bị ảnh hưởng bởi ô nhiễm. Khi nào rảnh, bạn quay lại giúp mình làm sạch cây nhé."
+    },
+    {
+      "id": "quest3.you-can-visit-b-nh-later-to-lend",
+      "en": "You can visit Bình later to lend a hand. He has some great advice about restoring the environment—trust me!",
+      "vi": "Bạn có thể quay lại giúp Bình. Cậu ấy biết nhiều cách phục hồi môi trường lắm!"
+    },
+    {
+      "id": "quest3.now-let-s-meet-someone-who-can-help",
+      "en": "Now, let's meet someone who can help you upgrade your gear.",
+      "vi": "Giờ mình đi gặp người có thể giúp bạn nâng cấp trang bị nhé."
+    },
+    {
+      "id": "quest3.hi-ch-u-meet-our-new-volunteer-they",
+      "en": "Hi, Châu! Meet our new volunteer. They're helping us clean up the polluted areas.",
+      "vi": "Chào Châu! Đây là tình nguyện viên mới, sẽ cùng chúng ta dọn các khu vực ô nhiễm."
+    },
+    {
+      "id": "quest3.hey-nice-to-meet-you-i-m-up",
+      "en": "Hey! Nice to meet you. I'm up to my goggles in engineering projects. Come back when you have time—I could use a hand building things!",
+      "vi": "Chào bạn! Rất vui được gặp bạn. Mình đang ngập trong đống đồ án kỹ thuật. Khi nào rảnh, bạn ghé giúp mình chế tạo vài món nhé!"
+    },
+    {
+      "id": "quest3.wait-did-you-take-the-faculty-of-mechanical",
+      "en": "Wait… did you take the Faculty of Mechanical Engineering's machine and bring it here?",
+      "vi": "Khoan… cậu mang máy của Khoa Cơ khí đến đây à?"
+    },
+    {
+      "id": "quest3.haha-anything-for-science",
+      "en": "Haha! Anything for science!",
+      "vi": "Ha ha! Tất cả vì khoa học!"
+    },
+    {
+      "id": "quest3.come-back-later-and-give-ch-u-a",
+      "en": "Come back later and give Châu a hand. She knows a lot about engineering—and turning recycled materials into useful gear. Trust me!",
+      "vi": "Khi nào rảnh, bạn quay lại giúp Châu nhé. Cậu ấy giỏi kỹ thuật và biết biến vật liệu tái chế thành trang bị hữu ích lắm!"
+    },
+    {
+      "id": "quest3.if-you-need-anything-else-you-can-find",
+      "en": "If you need anything else, you can find me at the recycling station. See you around!",
+      "vi": "Nếu cần gì thêm, cứ tìm mình ở trạm tái chế. Hẹn gặp lại!"
+    },
+    {
+      "id": "quest4.talk-to-b-nh-about-the-magical-tree",
+      "en": "Talk to Bình about the magical tree.",
+      "vi": "Hỏi Bình về cây thần."
+    },
+    {
+      "id": "quest4.clean-the-tree-stand-close-and-hold-e",
+      "en": "Clean the tree: stand close and hold E (3s).",
+      "vi": "Đứng gần cây và giữ E trong 3 giây để làm sạch."
+    },
+    {
+      "id": "quest4.right-click-near-the-clean-tree-to-fertilize",
+      "en": "Right-click near the clean tree to fertilize it.",
+      "vi": "Đứng gần cây đã sạch và bấm chuột phải để bón phân."
+    },
+    {
+      "id": "quest4.get-fertilizer-from-the-green-recycling-bin",
+      "en": "Get fertilizer from the green recycling bin.",
+      "vi": "Lấy phân bón từ thùng tái chế xanh lá."
+    },
+    {
+      "id": "quest4.talk-to-b-nh-about-your-apple",
+      "en": "Talk to Bình about your apple.",
+      "vi": "Nói chuyện với Bình về quả táo."
+    },
+    {
+      "id": "quest4.magical-tree-lesson-complete",
+      "en": "Magical tree lesson complete.",
+      "vi": "Đã hoàn thành hướng dẫn chăm cây thần."
+    },
+    {
+      "id": "quest4.hi-you-re-our-new-volunteer-right-i",
+      "en": "Hi! You're our new volunteer, right? I'm having trouble with the magical tree. The pollution has made it sick. Could you help me restore it?",
+      "vi": "Chào bạn! Bạn là tình nguyện viên mới phải không? Cây thần đang yếu vì ô nhiễm. Bạn giúp mình phục hồi cây được không?"
+    },
+    {
+      "id": "quest4.of-course-what-can-i-do-to-help",
+      "en": "Of course! What can I do to help?",
+      "vi": "Được chứ! Mình cần làm gì?"
+    },
+    {
+      "id": "quest4.you-ve-already-cleaned-away-the-pollution-thank",
+      "en": "You've already cleaned away the pollution—thank you! Let's help the tree grow golden apples.",
+      "vi": "Bạn đã làm sạch cây rồi. Cảm ơn nhé! Giờ mình giúp cây ra táo vàng."
+    },
+    {
+      "id": "quest4.first-we-need-to-clean-away-the-pollution",
+      "en": "First, we need to clean away the pollution. Stand close to the tree and hold E for three seconds. You only need to clean it once.",
+      "vi": "Trước tiên cần làm sạch cây. Đứng gần và giữ E trong ba giây. Chỉ cần làm một lần thôi."
+    },
+    {
+      "id": "quest4.look-at-those-golden-leaves-the-tree-is",
+      "en": "Look at those golden leaves! The tree is healthy again. Now we can help it grow golden apples.",
+      "vi": "Nhìn những chiếc lá vàng kìa! Cây đã khỏe lại. Giờ mình có thể giúp cây ra táo vàng."
+    },
+    {
+      "id": "quest4.you-ll-need-fertilizer-you-can-get-it",
+      "en": "You'll need fertilizer. You can get it by sorting organic and food waste into the green bin at the recycling station.",
+      "vi": "Bạn cần phân bón. Hãy phân loại rác hữu cơ và thức ăn thừa vào thùng xanh lá ở trạm tái chế."
+    },
+    {
+      "id": "quest4.once-you-have-some-fertilizer-in-your-bag",
+      "en": "Once you have some fertilizer in your bag, stand close to the clean tree and right-click. You don't need to open your inventory to use it.",
+      "vi": "Khi có phân bón trong túi, đứng gần cây đã làm sạch rồi bấm chuột phải. Bạn có thể bón ngay mà không cần mở túi đồ."
+    },
+    {
+      "id": "quest4.each-application-uses-one-fertilizer-and-adds-an",
+      "en": "Each application uses one fertilizer and adds an apple directly to your Backpack. At first, the tree gives golden apples.",
+      "vi": "Mỗi lần bón dùng một phần phân và thêm một quả táo thẳng vào ba lô. Ban đầu cây cho táo vàng."
+    },
+    {
+      "id": "quest4.after-ten-applications-it-becomes-a-diamond-tree",
+      "en": "After ten applications, it becomes a diamond tree! The blue bar beneath it shows your progress. Your tenth application gives the first diamond apple, and every application after that gives another.",
+      "vi": "Sau mười lần bón, cây sẽ thành cây kim cương! Thanh xanh bên dưới cho biết tiến độ. Từ lần thứ mười trở đi, mỗi lần bón sẽ cho một táo kim cương."
+    },
+    {
+      "id": "quest4.to-eat-an-apple-step-away-from-the",
+      "en": "To eat an apple, step away from the tree and anyone you can talk to, then press E to open your inventory. You'll find your apples in your Backpack.",
+      "vi": "Để ăn táo, hãy lùi khỏi cây và những người có thể trò chuyện, rồi bấm E mở túi đồ. Táo nằm trong ba lô."
+    },
+    {
+      "id": "quest4.eating-a-golden-apple-permanently-increases-your-maximum",
+      "en": "Eating a golden apple permanently increases your maximum health by one point. It helps you become tougher for future cleanup runs, but it doesn't refill your current health.",
+      "vi": "Ăn táo vàng tăng vĩnh viễn một điểm máu tối đa. Bạn sẽ trụ được lâu hơn trong những lượt sau. Máu hiện tại được giữ nguyên."
+    },
+    {
+      "id": "quest4.once-the-tree-upgrades-eat-its-diamond-apples",
+      "en": "Once the tree upgrades, eat its diamond apples the same way. Each one permanently adds five maximum health points, without refilling your current health.",
+      "vi": "Khi cây nâng cấp, bạn có thể ăn táo kim cương theo cách tương tự. Mỗi quả tăng vĩnh viễn năm điểm máu tối đa. Máu hiện tại được giữ nguyên."
+    },
+    {
+      "id": "quest4.so-the-waste-we-recycle-can-help-the",
+      "en": "So the waste we recycle can help the tree—and help us get stronger too!",
+      "vi": "Vậy là tái chế vừa giúp cây khỏe hơn, vừa giúp mình mạnh hơn!"
+    },
+    {
+      "id": "quest4.exactly-thank-you-so-much-for-helping-me",
+      "en": "Exactly! Thank you so much for helping me restore the tree. Keep fertilizing it to unlock diamond apples!",
+      "vi": "Đúng rồi! Cảm ơn bạn đã giúp mình phục hồi cây. Tiếp tục bón phân để nhận táo kim cương nhé!"
+    },
+    {
+      "id": "quest4.you-re-welcome-b-nh-i-m-glad",
+      "en": "You're welcome, Bình! I'm glad I could help.",
+      "vi": "Không có gì, Bình! Mình vui vì đã giúp được."
+    },
+    {
+      "id": "quest4.e-talk-to-b-nh",
+      "en": "E — Talk to Bình",
+      "vi": "E — Nói chuyện với Bình"
+    },
+    {
+      "id": "quest5.talk-to-ch-u-about-crafting",
+      "en": "Talk to Châu about crafting.",
+      "vi": "Hỏi Châu về chế tạo."
+    },
+    {
+      "id": "quest5.open-ch-u-s-workbench-with-e",
+      "en": "Open Châu's workbench with E.",
+      "vi": "Bấm E để mở bàn chế tạo của Châu."
+    },
+    {
+      "id": "quest5.recycle-trash-for-crafting-materials",
+      "en": "Recycle trash for crafting materials.",
+      "vi": "Tái chế rác để lấy nguyên liệu chế tạo."
+    },
+    {
+      "id": "quest5.forge-equipment-at-ch-u-s-workbench",
+      "en": "Forge equipment at Châu's workbench.",
+      "vi": "Rèn trang bị tại bàn của Châu."
+    },
+    {
+      "id": "quest5.return-to-ch-u-with-your-equipment",
+      "en": "Return to Châu with your equipment.",
+      "vi": "Mang trang bị đến gặp Châu."
+    },
+    {
+      "id": "quest5.crafting-lesson-complete",
+      "en": "Crafting lesson complete.",
+      "vi": "Đã hoàn thành hướng dẫn chế tạo."
+    },
+    {
+      "id": "quest5.hi-there-you-re-our-new-volunteer-right",
+      "en": "Hi there! You're our new volunteer, right? I've got a mountain of crafting projects to finish. Could you give me a hand?",
+      "vi": "Chào bạn! Bạn là tình nguyện viên mới phải không? Mình còn cả đống đồ phải chế tạo. Bạn giúp mình một tay nhé?"
+    },
+    {
+      "id": "quest5.sure-how-can-i-help",
+      "en": "Sure! How can I help?",
+      "vi": "Được chứ! Mình giúp bằng cách nào?"
+    },
+    {
+      "id": "quest5.let-s-turn-some-recycled-materials-into-equipment",
+      "en": "Let's turn some recycled materials into equipment! Walk up to the crafting station and press E to open the workbench.",
+      "vi": "Mình biến vật liệu tái chế thành trang bị nhé! Đến gần bàn chế tạo rồi bấm E để mở."
+    },
+    {
+      "id": "quest5.start-by-selecting-a-recipe-on-the-left",
+      "en": "Start by selecting a recipe on the left. The plastic tube recipe is already yours—you don't need to spend any recycling points to learn it.",
+      "vi": "Trước tiên, chọn công thức bên trái. Bạn đã có sẵn công thức ống nhựa và có thể dùng ngay."
+    },
+    {
+      "id": "quest5.for-other-equipment-use-recycling-points-to-learn",
+      "en": "For other equipment, use recycling points to learn its recipe. Once you've learned a recipe, you keep it. You'll still need its materials each time you craft an item.",
+      "vi": "Dùng điểm tái chế để học công thức cho những trang bị khác. Công thức học một lần là có mãi. Mỗi lần chế tạo vẫn cần đủ nguyên liệu."
+    },
+    {
+      "id": "quest5.below-the-recipe-list-you-ll-see-the",
+      "en": "Below the recipe list, you'll see the item's picture, the materials it needs, and its damage or armor points. Each number comes before its material icon.",
+      "vi": "Dưới danh sách công thức là hình trang bị, nguyên liệu cần dùng và chỉ số sát thương hoặc điểm giáp. Số lượng nằm trước biểu tượng nguyên liệu."
+    },
+    {
+      "id": "quest5.a-plastic-tube-needs-one-recycled-plastic-and",
+      "en": "A plastic tube needs one recycled plastic and one aluminum foil. If you're short on materials, sort more trash at the recycling station and come back.",
+      "vi": "Ống nhựa cần một nhựa tái chế và một giấy nhôm. Nếu thiếu, hãy phân loại thêm rác rồi quay lại."
+    },
+    {
+      "id": "quest5.drag-the-materials-from-the-bag-below-onto",
+      "en": "Drag the materials from the bag below onto the table, one piece at a time. Another piece of the same material will appear if you still have some left. Add the amounts shown in the recipe.",
+      "vi": "Kéo từng nguyên liệu từ túi bên dưới lên bàn. Nếu còn nguyên liệu cùng loại, món tiếp theo sẽ hiện ra. Hãy đặt đủ số lượng trong công thức."
+    },
+    {
+      "id": "quest5.when-all-the-materials-are-on-the-table",
+      "en": "When all the materials are on the table, move your mouse over it. Your cursor becomes a hammer! Click repeatedly to raise the forging bar.",
+      "vi": "Khi đủ nguyên liệu, đưa chuột lên bàn. Con trỏ sẽ biến thành búa! Bấm liên tục để nâng thanh rèn."
+    },
+    {
+      "id": "quest5.keep-hammering-the-bar-drops-between-hits-push",
+      "en": "Keep hammering—the bar drops between hits. Push it all the way up to green to finish your equipment.",
+      "vi": "Hãy gõ búa liên tục vì thanh rèn hạ dần giữa các lần gõ. Đưa thanh lên vạch xanh để hoàn tất trang bị."
+    },
+    {
+      "id": "quest5.don-t-worry-if-the-bar-falls-you",
+      "en": "Don't worry if the bar falls. You won't lose materials just for slowing down. They are only used when you finish crafting the item.",
+      "vi": "Nếu thanh tụt xuống, cứ tiếp tục gõ. Nguyên liệu chỉ được dùng khi bạn chế tạo xong."
+    },
+    {
+      "id": "quest5.nice-work-your-new-equipment-is-in-your",
+      "en": "Nice work! Your new equipment is in your Backpack. Close the workbench, step away from stations and anyone you can talk to, then press E to open your inventory.",
+      "vi": "Làm tốt lắm! Trang bị mới ở trong ba lô. Đóng bàn chế tạo, lùi khỏi trạm và những người có thể trò chuyện, rồi bấm E mở túi đồ."
+    },
+    {
+      "id": "quest5.click-your-weapon-then-click-the-weapon-slot",
+      "en": "Click your weapon, then click the weapon slot to equip it. Armor goes into the armor slot the same way.",
+      "vi": "Bấm vào vũ khí rồi bấm ô vũ khí để trang bị. Làm tương tự với ô giáp."
+    },
+    {
+      "id": "quest5.weapons-help-you-defeat-monsters-the-plastic-tube",
+      "en": "Weapons help you defeat monsters. The plastic tube deals two damage per hit. You can craft stronger weapons later, and the air gun lets you attack from a distance.",
+      "vi": "Vũ khí giúp hạ quái. Ống nhựa gây hai sát thương mỗi đòn. Sau này bạn có thể chế tạo vũ khí mạnh hơn, chẳng hạn súng khí để tấn công từ xa."
+    },
+    {
+      "id": "quest5.armor-protects-you-from-attacks-each-armor-point",
+      "en": "Armor protects you from attacks. Each armor point blocks one enemy attack, whatever its damage, and gives you one second of protection to get away.",
+      "vi": "Mỗi điểm giáp chặn trọn một đòn của quái và cho bạn một giây bảo vệ để lùi ra."
+    },
+    {
+      "id": "quest5.used-armor-points-won-t-return-during-a",
+      "en": "Used armor points won't return during a run. They refill when the run ends, even if you're defeated. Better armor gives you more points, and energy armor also reflects the damage of a blocked attack.",
+      "vi": "Điểm giáp đã dùng chỉ hồi khi lượt chơi kết thúc, kể cả khi bạn thua. Giáp tốt hơn có nhiều điểm hơn. Giáp năng lượng còn phản lại sát thương của đòn đã chặn."
+    },
+    {
+      "id": "quest5.so-sorting-trash-gives-us-the-materials-to",
+      "en": "So sorting trash gives us the materials to make better equipment. That should make the next cleanup easier!",
+      "vi": "Vậy phân loại rác cho nguyên liệu để làm trang bị tốt hơn. Lượt dọn dẹp tới sẽ dễ hơn rồi!"
+    },
+    {
+      "id": "quest5.exactly-thanks-for-helping-me-craft-some-equipment",
+      "en": "Exactly! Thanks for helping me craft some equipment. Come back whenever you're ready to make something new!",
+      "vi": "Đúng rồi! Cảm ơn bạn đã giúp mình chế tạo. Khi muốn làm thêm món mới thì cứ quay lại nhé!"
+    },
+    {
+      "id": "quest5.you-re-welcome-ch-u-thanks-for-showing",
+      "en": "You're welcome, Châu! Thanks for showing me how it works.",
+      "vi": "Không có gì, Châu! Cảm ơn bạn đã chỉ mình cách làm."
+    },
+    {
+      "id": "quest6.e-retry-ch-u-s-route",
+      "en": "E — Retry Châu's route",
+      "vi": "E — Thử lại đường đi của Châu"
+    },
+    {
+      "id": "quest6.e-give-materials-to-ch-u",
+      "en": "E — Give materials to Châu",
+      "vi": "E — Giao nguyên liệu cho Châu"
+    },
+    {
+      "id": "quest6.give-the-autosorter-materials-to-ch-u",
+      "en": "Give the autosorter materials to Châu.",
+      "vi": "Giao nguyên liệu làm máy cho Châu."
+    },
+    {
+      "id": "quest6.gather-2-plastic-2-foil-1-battery-1",
+      "en": "Gather 2 plastic, 2 foil, 1 battery, 1 gear.",
+      "vi": "Thu gom 2 nhựa, 2 giấy nhôm, 1 pin và 1 bánh răng."
+    },
+    {
+      "id": "quest6.clear-ch-u-s-path-e-near-her",
+      "en": "Clear Châu's path; E near her to retry.",
+      "vi": "Dọn lối cho Châu rồi bấm E khi đứng gần để thử lại."
+    },
+    {
+      "id": "quest6.ch-u-is-heading-to-the-recycling-platform",
+      "en": "Châu is heading to the recycling platform.",
+      "vi": "Châu đang đi đến bệ cạnh trạm tái chế."
+    },
+    {
+      "id": "quest6.ch-u-is-building-the-autosorter",
+      "en": "Châu is building the autosorter.",
+      "vi": "Châu đang lắp máy phân loại."
+    },
+    {
+      "id": "quest6.talk-to-ch-u-beside-the-new-machine",
+      "en": "Talk to Châu beside the new machine.",
+      "vi": "Nói chuyện với Châu bên máy mới."
+    },
+    {
+      "id": "quest6.ch-u-is-returning-to-the-crafting-station",
+      "en": "Châu is returning to the crafting station.",
+      "vi": "Châu đang quay lại bàn chế tạo."
+    },
+    {
+      "id": "quest6.autosorter-ready-keep-recycling",
+      "en": "Autosorter ready. Keep recycling!",
+      "vi": "Máy phân loại đã sẵn sàng. Hãy tiếp tục tái chế!"
+    },
+    {
+      "id": "quest6.you-look-like-something-s-bothering-you-what",
+      "en": "You look like something's bothering you. What's wrong?",
+      "vi": "Trông bạn có vẻ lo lắng. Có chuyện gì vậy?"
+    },
+    {
+      "id": "quest6.i-need-to-build-a-trash-sorting-machine",
+      "en": "I need to build a trash-sorting machine for my assignment, but I don't have enough materials to finish it.",
+      "vi": "Mình cần làm máy phân loại rác cho bài tập, nhưng vẫn còn thiếu nguyên liệu."
+    },
+    {
+      "id": "quest6.don-t-worry-let-me-help-you-gather",
+      "en": "Don't worry. Let me help you gather what you need!",
+      "vi": "Đừng lo. Mình sẽ giúp bạn tìm nguyên liệu!"
+    },
+    {
+      "id": "quest6.thank-you-bring-me-two-recycled-plastic-two",
+      "en": "Thank you! Bring me two recycled plastic, two aluminum foil, one battery and one gear. No recycling points are needed.",
+      "vi": "Cảm ơn! Mang cho mình hai nhựa tái chế, hai giấy nhôm, một pin và một bánh răng nhé. Bạn có thể giao nguyên liệu trực tiếp."
+    },
+    {
+      "id": "quest6.i-still-need-two-recycled-plastic-two-aluminum",
+      "en": "I still need two recycled plastic, two aluminum foil, one battery and one gear. You can get them by sorting trash at the recycling station.",
+      "vi": "Mình cần hai nhựa tái chế, hai giấy nhôm, một pin và một bánh răng. Bạn có thể nhận chúng khi phân loại rác ở trạm tái chế."
+    },
+    {
+      "id": "quest6.materials-handed-to-ch-u-she-s-heading",
+      "en": "Materials handed to Châu. She's heading to the recycling platform.",
+      "vi": "Đã giao nguyên liệu cho Châu. Châu đang đi đến bệ cạnh trạm tái chế."
+    },
+    {
+      "id": "quest6.ch-u-s-path-is-blocked-clear-the",
+      "en": "Châu's path is blocked. Clear the way and press E near her to retry.",
+      "vi": "Đường của Châu đang bị chắn. Dọn lối rồi đứng gần Châu và bấm E để thử lại."
+    },
+    {
+      "id": "quest6.autosorter-built-talk-to-ch-u-beside-the",
+      "en": "Autosorter built! Talk to Châu beside the machine.",
+      "vi": "Máy phân loại đã lắp xong! Hãy nói chuyện với Châu bên máy."
+    },
+    {
+      "id": "quest6.thank-you-so-much-now-i-can-write",
+      "en": "Thank you so much! Now I can write my report and show the machine to my lecturer.",
+      "vi": "Cảm ơn bạn nhiều! Giờ mình có thể viết báo cáo và trình bày máy với giảng viên."
+    },
+    {
+      "id": "quest6.to-use-it-open-the-recycling-station-menu",
+      "en": "To use it, open the recycling station menu and press Auto Sort. Each press sorts up to five displayed items.",
+      "vi": "Để dùng máy, mở trạm tái chế rồi bấm Tự phân loại. Mỗi lần bấm xử lý tối đa năm món đang hiện trong khay."
+    },
+    {
+      "id": "quest6.if-you-still-have-trash-left-the-next",
+      "en": "If you still have trash left, the next batch appears. Press Auto Sort again to sort those items too. Give it a try and tell me what you think!",
+      "vi": "Nếu còn rác, lượt tiếp theo sẽ hiện ra. Bấm Tự phân loại lần nữa để xử lý tiếp. Bạn dùng thử rồi góp ý cho mình nhé!"
+    },
+    {
+      "id": "quest6.wow-that-s-impressive-i-ll-try-it",
+      "en": "Wow, that's impressive! I'll try it out and let you know how it goes.",
+      "vi": "Hay quá! Mình sẽ dùng thử rồi góp ý cho bạn."
+    },
+    {
+      "id": "quest7.quest-7-take-the-bus-to-map-2",
+      "en": "Quest 7: Take the bus to Map 2 and clear it successfully.",
+      "vi": "Nhiệm vụ 7: Đi xe buýt đến Bản đồ 2 và dọn sạch khu vực."
+    },
+    {
+      "id": "quest7.quest-7-complete-map-2-cleared",
+      "en": "Quest 7 complete: Map 2 cleared!",
+      "vi": "Hoàn thành nhiệm vụ 7: Đã dọn sạch Bản đồ 2!"
+    },
+    {
+      "id": "quest8.quest-8-complete-the-final-boss-is-defeated",
+      "en": "Quest 8 complete: the final boss is defeated!",
+      "vi": "Hoàn thành nhiệm vụ 8: Đã đánh bại trùm cuối!"
+    },
+    {
+      "id": "quest8.quest-8-talk-to-an-about-the-final",
+      "en": "Quest 8: Talk to An about the final boss.",
+      "vi": "Nhiệm vụ 8: Hỏi An về trùm cuối."
+    },
+    {
+      "id": "quest8.quest-8-prepare-then-take-the-bus-to",
+      "en": "Quest 8: Prepare, then take the bus to the boss.",
+      "vi": "Nhiệm vụ 8: Chuẩn bị rồi đi xe buýt đến chỗ trùm."
+    },
+    {
+      "id": "quest8.wow-impressive-you-ve-cleaned-up-almost-all",
+      "en": "Wow, impressive! You've cleaned up almost all the polluted areas.",
+      "vi": "Giỏi quá! Bạn đã dọn sạch gần hết các khu vực ô nhiễm rồi."
+    },
+    {
+      "id": "quest8.but-there-s-still-one-threat-left-a",
+      "en": "But there's still one threat left—a powerful trash monster. Make sure you're well prepared before you face it.",
+      "vi": "Vẫn còn một mối nguy nữa: một quái rác rất mạnh. Hãy chuẩn bị kỹ trước khi đối đầu."
+    },
+    {
+      "id": "quest8.don-t-worry-i-ll-get-ready-and",
+      "en": "Don't worry. I'll get ready and face it to protect our environment!",
+      "vi": "Đừng lo. Mình sẽ chuẩn bị kỹ rồi đánh bại nó để bảo vệ môi trường!"
+    },
+    {
+      "id": "quest8.thank-you-so-much-break-a-leg-out",
+      "en": "Thank you so much! Break a leg out there!",
+      "vi": "Cảm ơn bạn nhiều! Chúc bạn may mắn!"
+    },
+    {
+      "id": "quest8.boss-destination-unlocked-prepare-your-equipment-then-take",
+      "en": "Boss destination unlocked. Prepare your equipment, then take the bus.",
+      "vi": "Đã mở điểm đến trùm cuối. Chuẩn bị trang bị rồi lên xe buýt."
+    },
+    {
+      "id": "hud.recycling-points",
+      "en": "Recycling points",
+      "vi": "Điểm tái chế"
+    },
+    {
+      "id": "hud.trash-to-recycle",
+      "en": "Trash to recycle",
+      "vi": "Rác cần tái chế"
+    },
+    {
+      "id": "hud.monsters",
+      "en": "Monsters",
+      "vi": "Quái vật"
+    },
+    {
+      "id": "hud.trash",
+      "en": "Trash",
+      "vi": "Rác"
+    },
+    {
+      "id": "hud.map",
+      "en": "MAP",
+      "vi": "BẢN ĐỒ"
+    },
+    {
+      "id": "hud.location-campus",
+      "en": "HCMUT campus",
+      "vi": "Khuôn viên HCMUT"
+    },
+    {
+      "id": "hud.location-map-1",
+      "en": "Map 1",
+      "vi": "Bản đồ 1"
+    },
+    {
+      "id": "hud.location-map-2",
+      "en": "Map 2",
+      "vi": "Bản đồ 2"
+    },
+    {
+      "id": "hud.location-boss",
+      "en": "Boss arena",
+      "vi": "Đấu trường trùm"
+    },
+    {
+      "id": "hud.compass-n",
+      "en": "N",
+      "vi": "B"
+    },
+    {
+      "id": "hud.compass-e",
+      "en": "E",
+      "vi": "Đ"
+    },
+    {
+      "id": "hud.compass-s",
+      "en": "S",
+      "vi": "N"
+    },
+    {
+      "id": "hud.compass-w",
+      "en": "W",
+      "vi": "T"
+    },
+    {
+      "id": "hud.poisoned",
+      "en": "Poisoned",
+      "vi": "Trúng độc"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8106a9e7af6ca47428f52f3914642169, type: 3}
+  m_Name: ModularStudentRigArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.ModularStudentRigArt
+  views:
+  - hair: {fileID: 1951686541, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    head: {fileID: -472751787, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    torso: {fileID: -623281149, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    leftArm: {fileID: 411660849, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    rightArm: {fileID: 1084848475, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    legs: {fileID: -103682598, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    punch:
+    - {fileID: -1461308840, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    - {fileID: 412108973, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    - {fileID: -113088512, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    - {fileID: -956607505, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    - {fileID: 1502505216, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    - {fileID: 379377204, guid: b43fa36734e233c42afda60b422819ef, type: 3}
+    walk:
+    - {fileID: -1137364852, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: -1501600880, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: 1244542451, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: 498466905, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    punchShoulders:
+    - {x: 0.5006058, y: 0.913657}
+    - {x: 0.50699633, y: 0.9140265}
+    - {x: 0.51123405, y: 0.9141787}
+    - {x: 0.50239307, y: 0.9151056}
+    - {x: 0.4944734, y: 0.91445434}
+    - {x: 0.5044977, y: 0.91444004}
+    hairHeight: 0.42
+    hairAnchor: {x: 0, y: 0.7}
+    headAnchor: {x: 0, y: 0.14}
+    shoulderY: 0.13
+    torsoHeight: 0.44
+    headHeight: 0.43
+    legHeight: 0.42
+    armHeight: 0.37
+    shoulderX: 0.2
+    sideShoulderX: 0.025
+    waistAnchor: {x: 0, y: -0.13}
+    torsoAnchor: {x: 0, y: -0.2}
+    armorTorso:
+    - {fileID: 2093492258, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: -1483891805, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: -1293551845, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    armorHelmet:
+    - {fileID: 1621506371, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 347803679, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 61310103, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+  - hair: {fileID: -1123658515, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    head: {fileID: 523748893, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    torso: {fileID: -1191272491, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    leftArm: {fileID: -1759469635, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    rightArm: {fileID: -1459539000, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    legs: {fileID: 321064876, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    punch:
+    - {fileID: -1228327772, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: -1795007173, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 1952781217, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: -833618626, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 627848192, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 836754675, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    walk:
+    - {fileID: 916321338, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: 984329709, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: 1900712239, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    - {fileID: -1776027474, guid: 247196c0437abf444bbe4a3794de71ad, type: 3}
+    punchShoulders:
+    - {x: 0.5683174, y: 0.086193345}
+    - {x: 0.6171062, y: 0.08759658}
+    - {x: 0.55963796, y: 0.08611786}
+    - {x: 0.4377887, y: 0.08656128}
+    - {x: 0.38461593, y: 0.086188324}
+    - {x: 0.4303523, y: 0.08596838}
+    hairHeight: 0.49
+    hairAnchor: {x: 0, y: 0.7}
+    headAnchor: {x: 0, y: 0.14}
+    shoulderY: 0.13
+    torsoHeight: 0.44
+    headHeight: 0.43
+    legHeight: 0.42
+    armHeight: 0.37
+    shoulderX: 0.2
+    sideShoulderX: 0.025
+    waistAnchor: {x: 0, y: -0.13}
+    torsoAnchor: {x: 0, y: -0.2}
+    armorTorso:
+    - {fileID: -186344745, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 2050969361, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: -371800323, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    armorHelmet:
+    - {fileID: 473720813, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: -1649647444, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 1109913355, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+  - hair: {fileID: -184748555, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    head: {fileID: 1294643418, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    torso: {fileID: 1718581206, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    leftArm: {fileID: 1434111002, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    rightArm: {fileID: 1443190358, guid: 9431b9d479790294ebd2d50b9d09c60c, type: 3}
+    legs: {fileID: -1597287813, guid: d5ae9f74d59682343af467eb6ecd8d1a, type: 3}
+    punch:
+    - {fileID: 518283411, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 86768294, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 1222166218, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 1867440731, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 914925803, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    - {fileID: 224888672, guid: 36961d1a42013b44392a1461639a8957, type: 3}
+    walk:
+    - {fileID: -1381531230, guid: d5ae9f74d59682343af467eb6ecd8d1a, type: 3}
+    - {fileID: 1328933, guid: d5ae9f74d59682343af467eb6ecd8d1a, type: 3}
+    - {fileID: -386916993, guid: d5ae9f74d59682343af467eb6ecd8d1a, type: 3}
+    - {fileID: 1877736876, guid: d5ae9f74d59682343af467eb6ecd8d1a, type: 3}
+    punchShoulders:
+    - {x: 0.12, y: 0.65}
+    - {x: 0.12, y: 0.65}
+    - {x: 0.12, y: 0.65}
+    - {x: 0.12, y: 0.65}
+    - {x: 0.12, y: 0.65}
+    - {x: 0.12, y: 0.65}
+    hairHeight: 0.42
+    hairAnchor: {x: 0, y: 0.7}
+    headAnchor: {x: 0, y: 0.14}
+    shoulderY: 0.13
+    torsoHeight: 0.44
+    headHeight: 0.43
+    legHeight: 0.42
+    armHeight: 0.37
+    shoulderX: 0.2
+    sideShoulderX: -0.04
+    waistAnchor: {x: 0, y: -0.13}
+    torsoAnchor: {x: 0, y: -0.2}
+    armorTorso:
+    - {fileID: -2144648726, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 179109396, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: -1179585526, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    armorHelmet:
+    - {fileID: -1547345127, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 885235702, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+    - {fileID: 504550183, guid: 0b23d1bf81f90d44e91615caae4f78f2, type: 3}
+  material: {fileID: 2100000, guid: f1cdfb5deecfefa49aac5342d0728986, type: 2}

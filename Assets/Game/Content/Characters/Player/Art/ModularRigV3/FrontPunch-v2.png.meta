@@ -1,0 +1,439 @@
+fileFormatVersion: 2
+guid: b43fa36734e233c42afda60b422819ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6191206987359732638
+    second: FrontPunch-v2_0
+  - first:
+      213: -1022345599050532551
+    second: FrontPunch-v2_1
+  - first:
+      213: -4264328868229565563
+    second: FrontPunch-v2_2
+  - first:
+      213: 6503189411735187461
+    second: FrontPunch-v2_3
+  - first:
+      213: -6079601142352232903
+    second: FrontPunch-v2_4
+  - first:
+      213: -6353001099914419909
+    second: FrontPunch-v2_5
+  - first:
+      213: -1584200469424116849
+    second: FrontPunch-v2_6
+  - first:
+      213: 8060220780877809128
+    second: FrontPunch-v2_7
+  - first:
+      213: 7644294315618942763
+    second: FrontPunch-v2_8
+  - first:
+      213: -3422463506219640760
+    second: FrontPunch-v2_9
+  - first:
+      213: -5127444518516064341
+    second: FrontPunch-v2_10
+  - first:
+      213: 6965300010723056048
+    second: FrontPunch-v2_11
+  - first:
+      213: 96170160874712065
+    second: FrontPunch-v2_12
+  - first:
+      213: -9113055814188993882
+    second: FrontPunch-v2_13
+  - first:
+      213: 7156597491895998935
+    second: FrontPunch-v2_14
+  - first:
+      213: 1264969487814463223
+    second: FrontPunch-v2_15
+  - first:
+      213: -7047108277949512612
+    second: FrontPunch-v2_16
+  - first:
+      213: 1876397612606906693
+    second: FrontPunch-v2_17
+  - first:
+      213: 2593791458182165630
+    second: FrontPunch-v2_18
+  - first:
+      213: -6935248776871884976
+    second: FrontPunch-v2_19
+  - first:
+      213: -4088998925625836531
+    second: FrontPunch-v2_20
+  - first:
+      213: 1863640625347872785
+    second: FrontPunch-v2_21
+  - first:
+      213: 2818171809004601780
+    second: FrontPunch-v2_22
+  - first:
+      213: -1894431820532607855
+    second: FrontPunch-v2_23
+  - first:
+      213: -4371017407494551940
+    second: FrontPunch-v2_24
+  - first:
+      213: 7607859572786951837
+    second: FrontPunch-v2_25
+  - first:
+      213: 2209257372220768327
+    second: FrontPunch-v2_26
+  - first:
+      213: 5276482246366619944
+    second: FrontPunch-v2_27
+  - first:
+      213: -2318543037286240952
+    second: FrontPunch-v2_28
+  - first:
+      213: 3352357345344921223
+    second: FrontPunch-v2_29
+  - first:
+      213: -163225632874062692
+    second: FrontPunch-v2_30
+  - first:
+      213: 6664692858799134895
+    second: FrontPunch-v2_31
+  - first:
+      213: 769348561309862896
+    second: FrontPunch-v2_32
+  - first:
+      213: -8918522000842030375
+    second: FrontPunch-v2_33
+  - first:
+      213: 7645960203210670460
+    second: FrontPunch-v2_34
+  - first:
+      213: 2069303776489001331
+    second: FrontPunch-v2_35
+  - first:
+      213: -5401315346248074485
+    second: FrontPunch-v2_36
+  - first:
+      213: 7688685221954413356
+    second: FrontPunch-v2_37
+  - first:
+      213: -3471971579752708199
+    second: FrontPunch-v2_38
+  - first:
+      213: 2128686492003888158
+    second: FrontPunch-v2_39
+  - first:
+      213: 4125979194136967568
+    second: FrontPunch-v2_40
+  - first:
+      213: -3313994712206271396
+    second: FrontPunch-v2_41
+  - first:
+      213: -5300072966290903913
+    second: FrontPunch-v2_42
+  - first:
+      213: -8289688226258965904
+    second: FrontPunch-v2_43
+  - first:
+      213: -4563270717923573394
+    second: FrontPunch-v2_44
+  - first:
+      213: -946516061903392823
+    second: FrontPunch-v2_45
+  - first:
+      213: 3133722077766483166
+    second: FrontPunch-v2_46
+  - first:
+      213: 4328672842493825798
+    second: FrontPunch-v2_47
+  - first:
+      213: -4925787781665903131
+    second: FrontPunch-v2_48
+  - first:
+      213: 4972650233757607601
+    second: FrontPunch-v2_49
+  - first:
+      213: -4691856846182604279
+    second: FrontPunch-v2_50
+  - first:
+      213: -2702454679292019139
+    second: FrontPunch-v2_51
+  - first:
+      213: 5809250226160127894
+    second: FrontPunch-v2_52
+  - first:
+      213: 7994498296577131726
+    second: FrontPunch-v2_53
+  - first:
+      213: -3371228541187254687
+    second: FrontPunch-v2_54
+  - first:
+      213: -2425373887989082099
+    second: FrontPunch-v2_55
+  - first:
+      213: -7744607788702710298
+    second: FrontPunch-v2_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrontPunch_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 192
+        width: 210
+        height: 360
+      alignment: 9
+      pivot: {x: 0.5006058, y: 0.913657}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26a6a3396c6fab4d89d01f7114c8799
+      internalID: -1461308840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrontPunch_1
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 233
+        width: 209
+        height: 319
+      alignment: 9
+      pivot: {x: 0.50699633, y: 0.9140265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae74963e0070614bb0047f7cdaa4a31
+      internalID: 412108973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrontPunch_2
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 173
+        width: 231
+        height: 379
+      alignment: 9
+      pivot: {x: 0.51123405, y: 0.9141787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f84b424f9f9d69e439f09d8ed643840f
+      internalID: -113088512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrontPunch_3
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 150
+        width: 288
+        height: 402
+      alignment: 9
+      pivot: {x: 0.50239307, y: 0.9151056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d153d1951cf7ec48a23596ef272bcc9
+      internalID: -956607505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrontPunch_4
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 178
+        width: 220
+        height: 374
+      alignment: 9
+      pivot: {x: 0.4944734, y: 0.91445434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477764db50fe44a41af4d307cda5ff8f
+      internalID: 1502505216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrontPunch_5
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 191
+        width: 211
+        height: 361
+      alignment: 9
+      pivot: {x: 0.5044977, y: 0.91444004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9ddd1d3a8b94e45b5e77a026f38aba
+      internalID: 379377204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5f08945599093694493dd22c88533071
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrontPunch_0: -1461308840
+      FrontPunch_1: 412108973
+      FrontPunch_2: -113088512
+      FrontPunch_3: -956607505
+      FrontPunch_4: 1502505216
+      FrontPunch_5: 379377204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

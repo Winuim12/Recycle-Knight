@@ -1,0 +1,3640 @@
+fileFormatVersion: 2
+guid: e51a12de30d231c4db2049391d662bf4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8705825352220992480
+    second: Litter-Overlays-v1_0
+  - first:
+      213: 6199818121730889367
+    second: Litter-Overlays-v1_1
+  - first:
+      213: -7444908999847256572
+    second: Litter-Overlays-v1_2
+  - first:
+      213: 3300585276407053056
+    second: Litter-Overlays-v1_3
+  - first:
+      213: -3280189366483489650
+    second: Litter-Overlays-v1_4
+  - first:
+      213: 8587058201771533175
+    second: Litter-Overlays-v1_5
+  - first:
+      213: -7028553090762309282
+    second: Litter-Overlays-v1_6
+  - first:
+      213: -5305482665564696737
+    second: Litter-Overlays-v1_7
+  - first:
+      213: 1377472532706157883
+    second: Litter-Overlays-v1_8
+  - first:
+      213: -3252160321649233931
+    second: Litter-Overlays-v1_9
+  - first:
+      213: -3638529338708137734
+    second: Litter-Overlays-v1_10
+  - first:
+      213: -2553928215715047824
+    second: Litter-Overlays-v1_11
+  - first:
+      213: -1371394660271146229
+    second: Litter-Overlays-v1_12
+  - first:
+      213: 4426806851385700218
+    second: Litter-Overlays-v1_13
+  - first:
+      213: -5682515674000209378
+    second: Litter-Overlays-v1_14
+  - first:
+      213: 8510722601607492621
+    second: Litter-Overlays-v1_15
+  - first:
+      213: -4492931986267096386
+    second: Litter-Overlays-v1_16
+  - first:
+      213: 3327035427338765226
+    second: Litter-Overlays-v1_17
+  - first:
+      213: -6690510433914836277
+    second: Litter-Overlays-v1_18
+  - first:
+      213: -5214976411389872961
+    second: Litter-Overlays-v1_19
+  - first:
+      213: 1275411164195225670
+    second: Litter-Overlays-v1_20
+  - first:
+      213: 8789261663945499516
+    second: Litter-Overlays-v1_21
+  - first:
+      213: 3589155810382286099
+    second: Litter-Overlays-v1_22
+  - first:
+      213: -3959441220875219162
+    second: Litter-Overlays-v1_23
+  - first:
+      213: 9099459929654460536
+    second: Litter-Overlays-v1_24
+  - first:
+      213: 7928735337263802712
+    second: Litter-Overlays-v1_25
+  - first:
+      213: -585348691461994076
+    second: Litter-Overlays-v1_26
+  - first:
+      213: 5034336768476653361
+    second: Litter-Overlays-v1_27
+  - first:
+      213: 6120458663574402582
+    second: Litter-Overlays-v1_28
+  - first:
+      213: -8558486837019285107
+    second: Litter-Overlays-v1_29
+  - first:
+      213: 3017611229045724670
+    second: Litter-Overlays-v1_30
+  - first:
+      213: 754163872984718360
+    second: Litter-Overlays-v1_31
+  - first:
+      213: 4869830277450205720
+    second: Litter-Overlays-v1_32
+  - first:
+      213: -2321503882729065307
+    second: Litter-Overlays-v1_33
+  - first:
+      213: -110284287843748689
+    second: Litter-Overlays-v1_34
+  - first:
+      213: -8536414469428436783
+    second: Litter-Overlays-v1_35
+  - first:
+      213: 5342745509413380305
+    second: Litter-Overlays-v1_36
+  - first:
+      213: 8158707230767068624
+    second: Litter-Overlays-v1_37
+  - first:
+      213: 1698846429559003144
+    second: Litter-Overlays-v1_38
+  - first:
+      213: -8349565091659811929
+    second: Litter-Overlays-v1_39
+  - first:
+      213: -2235606059527349699
+    second: Litter-Overlays-v1_40
+  - first:
+      213: 3050428935522080033
+    second: Litter-Overlays-v1_41
+  - first:
+      213: -8679668839553727537
+    second: Litter-Overlays-v1_42
+  - first:
+      213: -7605511822015431856
+    second: Litter-Overlays-v1_43
+  - first:
+      213: 2372569277103011239
+    second: Litter-Overlays-v1_44
+  - first:
+      213: 7780719685741961733
+    second: Litter-Overlays-v1_45
+  - first:
+      213: 964526843552538192
+    second: Litter-Overlays-v1_46
+  - first:
+      213: -5674651225583253216
+    second: Litter-Overlays-v1_47
+  - first:
+      213: -6436418220934403413
+    second: Litter-Overlays-v1_48
+  - first:
+      213: 6484327574131972887
+    second: Litter-Overlays-v1_49
+  - first:
+      213: -448729989560768760
+    second: Litter-Overlays-v1_50
+  - first:
+      213: -2598805239251594944
+    second: Litter-Overlays-v1_51
+  - first:
+      213: -3519334383589373164
+    second: Litter-Overlays-v1_52
+  - first:
+      213: -2981094946514528986
+    second: Litter-Overlays-v1_53
+  - first:
+      213: 6816777910489561128
+    second: Litter-Overlays-v1_54
+  - first:
+      213: 3525273407359892497
+    second: Litter-Overlays-v1_55
+  - first:
+      213: -3730095998329633559
+    second: Litter-Overlays-v1_56
+  - first:
+      213: 3134071303796390495
+    second: Litter-Overlays-v1_57
+  - first:
+      213: 5984391486026136442
+    second: Litter-Overlays-v1_58
+  - first:
+      213: 8637160202503934385
+    second: Litter-Overlays-v1_59
+  - first:
+      213: 3422946004593659021
+    second: Litter-Overlays-v1_60
+  - first:
+      213: -9029812860201520104
+    second: Litter-Overlays-v1_61
+  - first:
+      213: 3132094075367787278
+    second: Litter-Overlays-v1_62
+  - first:
+      213: 7338074060907123761
+    second: Litter-Overlays-v1_63
+  - first:
+      213: -2304681096829209577
+    second: Litter-Overlays-v1_64
+  - first:
+      213: 1707628238932978948
+    second: Litter-Overlays-v1_65
+  - first:
+      213: 3397350976286814641
+    second: Litter-Overlays-v1_66
+  - first:
+      213: 5238481842202018351
+    second: Litter-Overlays-v1_67
+  - first:
+      213: -5808271519493832692
+    second: Litter-Overlays-v1_68
+  - first:
+      213: -5715335562232331938
+    second: Litter-Overlays-v1_69
+  - first:
+      213: 8726041038233240883
+    second: Litter-Overlays-v1_70
+  - first:
+      213: 7486983593664805945
+    second: Litter-Overlays-v1_71
+  - first:
+      213: -7308747419544245808
+    second: Litter-Overlays-v1_72
+  - first:
+      213: -2757583380134344418
+    second: Litter-Overlays-v1_73
+  - first:
+      213: 1775440188994815062
+    second: Litter-Overlays-v1_74
+  - first:
+      213: 4589901674876253740
+    second: Litter-Overlays-v1_75
+  - first:
+      213: -8377935971023971169
+    second: Litter-Overlays-v1_76
+  - first:
+      213: 2551743791913707090
+    second: Litter-Overlays-v1_77
+  - first:
+      213: -4794916236285875798
+    second: Litter-Overlays-v1_78
+  - first:
+      213: 8067916157981857385
+    second: Litter-Overlays-v1_79
+  - first:
+      213: -4088935864627548054
+    second: Litter-Overlays-v1_80
+  - first:
+      213: -1243900745671559040
+    second: Litter-Overlays-v1_81
+  - first:
+      213: -6522072814296304481
+    second: Litter-Overlays-v1_82
+  - first:
+      213: 4090556770322720757
+    second: Litter-Overlays-v1_83
+  - first:
+      213: -8506362611331335688
+    second: Litter-Overlays-v1_84
+  - first:
+      213: 823429074518739992
+    second: Litter-Overlays-v1_85
+  - first:
+      213: -9117061336158969000
+    second: Litter-Overlays-v1_86
+  - first:
+      213: 6543749533728909336
+    second: Litter-Overlays-v1_87
+  - first:
+      213: -9118692119244541872
+    second: Litter-Overlays-v1_88
+  - first:
+      213: 7083461848287065014
+    second: Litter-Overlays-v1_89
+  - first:
+      213: 6713141059020974377
+    second: Litter-Overlays-v1_90
+  - first:
+      213: 4889486937012744490
+    second: Litter-Overlays-v1_91
+  - first:
+      213: 8582187843172653448
+    second: Litter-Overlays-v1_92
+  - first:
+      213: -4500413413813184918
+    second: Litter-Overlays-v1_93
+  - first:
+      213: -3256260999302737619
+    second: Litter-Overlays-v1_94
+  - first:
+      213: -1242931199348595811
+    second: Litter-Overlays-v1_95
+  - first:
+      213: -6535601773185419498
+    second: Litter-Overlays-v1_96
+  - first:
+      213: -1790984510674345581
+    second: Litter-Overlays-v1_97
+  - first:
+      213: -1904402708755337835
+    second: Litter-Overlays-v1_98
+  - first:
+      213: -1448030039790231069
+    second: Litter-Overlays-v1_99
+  - first:
+      213: 753371450754355583
+    second: Litter-Overlays-v1_100
+  - first:
+      213: 9150053918007615952
+    second: Litter-Overlays-v1_101
+  - first:
+      213: 2958135318604506066
+    second: Litter-Overlays-v1_102
+  - first:
+      213: -6835996703661303480
+    second: Litter-Overlays-v1_103
+  - first:
+      213: 4103454482606336975
+    second: Litter-Overlays-v1_104
+  - first:
+      213: 1613428528068086159
+    second: Litter-Overlays-v1_105
+  - first:
+      213: 6458784914494627460
+    second: Litter-Overlays-v1_106
+  - first:
+      213: 108045081745360364
+    second: Litter-Overlays-v1_107
+  - first:
+      213: -5246624710375264459
+    second: Litter-Overlays-v1_108
+  - first:
+      213: -8341272470951926910
+    second: Litter-Overlays-v1_109
+  - first:
+      213: 4061370488680211724
+    second: Litter-Overlays-v1_110
+  - first:
+      213: 3941537924886795024
+    second: Litter-Overlays-v1_111
+  - first:
+      213: -2080851595604769490
+    second: Litter-Overlays-v1_112
+  - first:
+      213: -6641434025088309372
+    second: Litter-Overlays-v1_113
+  - first:
+      213: 8846172846768171481
+    second: Litter-Overlays-v1_114
+  - first:
+      213: 151113890395125223
+    second: Litter-Overlays-v1_115
+  - first:
+      213: 2795394004531013251
+    second: Litter-Overlays-v1_116
+  - first:
+      213: -1624978830106221198
+    second: Litter-Overlays-v1_117
+  - first:
+      213: -8541280961216573203
+    second: Litter-Overlays-v1_118
+  - first:
+      213: -4180997338822557398
+    second: Litter-Overlays-v1_119
+  - first:
+      213: 1443398126593088734
+    second: Litter-Overlays-v1_120
+  - first:
+      213: 3887293090824878916
+    second: Litter-Overlays-v1_121
+  - first:
+      213: -1786111893985301890
+    second: Litter-Overlays-v1_122
+  - first:
+      213: 5515366999373003827
+    second: Litter-Overlays-v1_123
+  - first:
+      213: 606548086629832458
+    second: Litter-Overlays-v1_124
+  - first:
+      213: -4605362565528045907
+    second: Litter-Overlays-v1_125
+  - first:
+      213: 7213528031570185280
+    second: Litter-Overlays-v1_126
+  - first:
+      213: -8582795071854267031
+    second: Litter-Overlays-v1_127
+  - first:
+      213: -347504781576649516
+    second: Litter-Overlays-v1_128
+  - first:
+      213: 8729514560966685669
+    second: Litter-Overlays-v1_129
+  - first:
+      213: -6034134398233602103
+    second: Litter-Overlays-v1_130
+  - first:
+      213: 4534137378025873504
+    second: Litter-Overlays-v1_131
+  - first:
+      213: -299664926160795514
+    second: Litter-Overlays-v1_132
+  - first:
+      213: 5877696760276949189
+    second: Litter-Overlays-v1_133
+  - first:
+      213: 4101485522157575477
+    second: Litter-Overlays-v1_134
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 465
+        width: 561
+        height: 559
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3e8bb480e41d870800000000000000
+      internalID: 8705825352220992480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_1
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 962
+        width: 25
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7969cc1dbbd2a0650800000000000000
+      internalID: 6199818121730889367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_2
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1007
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40edefe95be5ea890800000000000000
+      internalID: -7444908999847256572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1013
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b702752d80ecd20800000000000000
+      internalID: 3300585276407053056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 975
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cecbe762d6a72d0800000000000000
+      internalID: -3280189366483489650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_5
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 991
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773623630fb5b2770800000000000000
+      internalID: 8587058201771533175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 991
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51832ce330957e90800000000000000
+      internalID: -7028553090762309282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_7
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 911
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f060510a32f56b0800000000000000
+      internalID: -5305482665564696737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_8
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 931
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35eec768f3cd1310800000000000000
+      internalID: 1377472532706157883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 939
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff2a7b0b610ed2d0800000000000000
+      internalID: -3252160321649233931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_10
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 876
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8e67d18d8518dc0800000000000000
+      internalID: -3638529338708137734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_11
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 875
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0761570b1df9e8cd0800000000000000
+      internalID: -2553928215715047824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_12
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 895
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bbbab82d3d7fce0800000000000000
+      internalID: -1371394660271146229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_13
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 941
+        width: 79
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f2c1a806d2f6d30800000000000000
+      internalID: 4426806851385700218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_14
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 574
+        width: 315
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ac0ac0a16a321b0800000000000000
+      internalID: -5682515674000209378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_15
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 835
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04f3ba4d192c1670800000000000000
+      internalID: 8510722601607492621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_16
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 927
+        width: 131
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba3f8eb926e5a1c0800000000000000
+      internalID: -4492931986267096386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_17
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 959
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3caa108110c2e20800000000000000
+      internalID: 3327035427338765226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_18
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 841
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca267c45388623a0800000000000000
+      internalID: -6690510433914836277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_19
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 813
+        width: 106
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4b01f759ea0a7b0800000000000000
+      internalID: -5214976411389872961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_20
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 870
+        width: 125
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6408c6842bb23b110800000000000000
+      internalID: 1275411164195225670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_21
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 375
+        width: 531
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c732e657aeab9f970800000000000000
+      internalID: 8789261663945499516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 863
+        width: 41
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d8d51813e3fc130800000000000000
+      internalID: 3589155810382286099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_23
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 929
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f81b8003d3d09c0800000000000000
+      internalID: -3959441220875219162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 895
+        width: 41
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87084f25896c74e70800000000000000
+      internalID: 9099459929654460536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 918
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85922bfe7c6880e60800000000000000
+      internalID: 7928735337263802712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_26
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 910
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a90ba7677c60e7f0800000000000000
+      internalID: -585348691461994076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_27
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 897
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1372dbc2e9e8dd540800000000000000
+      internalID: 5034336768476653361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_28
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 797
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61670d81abc30f450800000000000000
+      internalID: 6120458663574402582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_29
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 815
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89eb9801952a3980800000000000000
+      internalID: -8558486837019285107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_30
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 794
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef51081cc65b0e920800000000000000
+      internalID: 3017611229045724670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_31
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 501
+        width: 169
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cdfa7fb04577a00800000000000000
+      internalID: 754163872984718360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_32
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 811
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a8cdbf5dc159340800000000000000
+      internalID: 4869830277450205720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_33
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 777
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a47e3db48c58cfd0800000000000000
+      internalID: -2321503882729065307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_34
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 749
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa434c64601387ef0800000000000000
+      internalID: -110284287843748689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_35
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 749
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0a6369440988980800000000000000
+      internalID: -8536414469428436783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_36
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 662
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0e5e5dbbe352a40800000000000000
+      internalID: 5342745509413380305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_37
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 635
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5384ceffc893170800000000000000
+      internalID: 8158707230767068624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_38
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 617
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8081ec9a3d3839710800000000000000
+      internalID: 1698846429559003144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_39
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 477
+        width: 187
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a37d9a79c2602c80800000000000000
+      internalID: -8349565091659811929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_40
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 619
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a5924322889f0e0800000000000000
+      internalID: -2235606059527349699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_41
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 556
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125dd5a74fc455a20800000000000000
+      internalID: 3050428935522080033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_42
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 599
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc38f526d2f9b8780800000000000000
+      internalID: -8679668839553727537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_43
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 593
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b7cb92b4bc37690800000000000000
+      internalID: -7605511822015431856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_44
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 563
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5fab6ef2f0de020800000000000000
+      internalID: 2372569277103011239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_45
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 541
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502e985845baafb60800000000000000
+      internalID: 7780719685741961733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_46
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 549
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e174ecd00b26d00800000000000000
+      internalID: 964526843552538192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_47
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 573
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02900e2a6c69f31b0800000000000000
+      internalID: -5674651225583253216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_48
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 561
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6a5bcabf3da6a0800000000000000
+      internalID: -6436418220934403413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_49
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 570
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b186fb295fcf950800000000000000
+      internalID: 6484327574131972887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_50
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 546
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8076a24b37ac5c9f0800000000000000
+      internalID: -448729989560768760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_51
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 535
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0411cf967603febd0800000000000000
+      internalID: -2598805239251594944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_52
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 559
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b465c3600d82fc0800000000000000
+      internalID: -3519334383589373164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_53
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 541
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6251a4fc0f501a6d0800000000000000
+      internalID: -2981094946514528986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_54
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 541
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828b57b846f0a9e50800000000000000
+      internalID: 6816777910489561128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_55
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 541
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c31dd7c794ce030800000000000000
+      internalID: 3525273407359892497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_56
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 519
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4c471d3790c3cc0800000000000000
+      internalID: -3730095998329633559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_57
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 529
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a778bee357e7b20800000000000000
+      internalID: 3134071303796390495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_58
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 531
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bb5719954dc0350800000000000000
+      internalID: 5984391486026136442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_59
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 517
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1536a417b5dd770800000000000000
+      internalID: 8637160202503934385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_60
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 543
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cc521714fb08f20800000000000000
+      internalID: 3422946004593659021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_61
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 549
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8143f6fab09afa280800000000000000
+      internalID: -9029812860201520104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_62
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 517
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b076d87fe677b20800000000000000
+      internalID: 3132094075367787278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_63
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 527
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13490e7ca7316d560800000000000000
+      internalID: 7338074060907123761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_64
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 519
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714ffeec0c02400e0800000000000000
+      internalID: -2304681096829209577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_65
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 523
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40da60ef5d6b2b710800000000000000
+      internalID: 1707628238932978948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_66
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 501
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1f6e686b0d52f20800000000000000
+      internalID: 3397350976286814641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_67
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 501
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2209c61b73d2b840800000000000000
+      internalID: 5238481842202018351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_68
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 485
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c004d8993dfd46fa0800000000000000
+      internalID: -5808271519493832692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_69
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 479
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e510cf8569c0fa0b0800000000000000
+      internalID: -5715335562232331938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_70
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 487
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3358f5b7710291970800000000000000
+      internalID: 8726041038233240883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_71
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 460
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c719329eb17e760800000000000000
+      internalID: 7486983593664805945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 497
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9230102fc129a90800000000000000
+      internalID: -7308747419544245808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 417
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19429ca6881bb9d0800000000000000
+      internalID: -2757583380134344418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_74
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6540df8f171a3a810800000000000000
+      internalID: 1775440188994815062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_75
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 463
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2638f4414b92bf30800000000000000
+      internalID: 4589901674876253740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_76
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 465
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c16206f979bbb80800000000000000
+      internalID: -8377935971023971169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_77
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 447
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25623d2857d996320800000000000000
+      internalID: 2551743791913707090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_78
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 442
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa96d607619057db0800000000000000
+      internalID: -4794916236285875798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_79
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 432
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9669422000ff6ff60800000000000000
+      internalID: 8067916157981857385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_80
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 461
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a603587ce7e2147c0800000000000000
+      internalID: -4088935864627548054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_81
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 451
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088376ebcd6ccbee0800000000000000
+      internalID: -1243900745671559040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_82
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 505
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f2a0b451fc75a0800000000000000
+      internalID: -6522072814296304481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_83
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 415
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7a7acb5b394c830800000000000000
+      internalID: 4090556770322720757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_84
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 439
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f97eec064453f980800000000000000
+      internalID: -8506362611331335688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_85
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 0
+        width: 501
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c0b6c61686d6b00800000000000000
+      internalID: 823429074518739992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_86
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 417
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853ebced401b97180800000000000000
+      internalID: -9117061336158969000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_87
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 437
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8182a09d78110da50800000000000000
+      internalID: 6543749533728909336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_88
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 435
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050764894d5e37180800000000000000
+      internalID: -9118692119244541872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_89
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 435
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3be2f65038d4260800000000000000
+      internalID: 7083461848287065014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_90
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 411
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929e806b93ed92d50800000000000000
+      internalID: 6713141059020974377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_91
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 407
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21be8ea672fad340800000000000000
+      internalID: 4889486937012744490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_92
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 395
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8895bfb7f5e0a1770800000000000000
+      internalID: 8582187843172653448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_93
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 408
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66134728d15b81c0800000000000000
+      internalID: -4500413413813184918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_94
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 329
+        width: 35
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d211a90afdf6fc2d0800000000000000
+      internalID: -3256260999302737619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_95
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 382
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93a396d8a830cee0800000000000000
+      internalID: -1242931199348595811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_96
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 357
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617bedb70d0ec45a0800000000000000
+      internalID: -6535601773185419498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_97
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 275
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391670b93152527e0800000000000000
+      internalID: -1790984510674345581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_98
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 175
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59da85b83d33295e0800000000000000
+      internalID: -1904402708755337835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_99
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 129
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1653ec95097ebe0800000000000000
+      internalID: -1448030039790231069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_100
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 71
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71522ac753847a00800000000000000
+      internalID: 753371450754355583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_101
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 107
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1e3823f858bfe70800000000000000
+      internalID: 9150053918007615952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_102
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 43
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d365fe36686d0920800000000000000
+      internalID: 2958135318604506066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_103
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 67
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849d6887739a121a0800000000000000
+      internalID: -6835996703661303480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_104
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 47
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb2cb36c1662f830800000000000000
+      internalID: 4103454482606336975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_105
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 49
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89cafda2bc046610800000000000000
+      internalID: 1613428528068086159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_106
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 45
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e9a1dd8a632a950800000000000000
+      internalID: 6458784914494627460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_107
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 37
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5092ded6adf7100800000000000000
+      internalID: 108045081745360364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_108
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 83
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fab4caf9e3037b0800000000000000
+      internalID: -5246624710375264459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_109
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 81
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2836a22b1e8dd3c80800000000000000
+      internalID: -8341272470951926910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_110
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 61
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05e90ff0f2ec5830800000000000000
+      internalID: 4061370488680211724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_111
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 59
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0139b990cd723b630800000000000000
+      internalID: 3941537924886795024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_112
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e254ca5af745f13e0800000000000000
+      internalID: -2080851595604769490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_113
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 79
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4872b6721f2e4d3a0800000000000000
+      internalID: -6641434025088309372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_114
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 77
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9a259c55be3ca70800000000000000
+      internalID: 8846172846768171481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_115
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 35
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5f0ad584dd81200800000000000000
+      internalID: 151113890395125223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_116
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 71
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386e357590c3bc620800000000000000
+      internalID: 2795394004531013251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_117
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 62
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2752dff0d5ae279e0800000000000000
+      internalID: -1624978830106221198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_118
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 63
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de011eb2836477980800000000000000
+      internalID: -8541280961216573203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_119
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 53
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21c0ac721d1af5c0800000000000000
+      internalID: -4180997338822557398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_120
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 49
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc9b0dd2faf70410800000000000000
+      internalID: 1443398126593088734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_121
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b7278687072f530800000000000000
+      internalID: 3887293090824878916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_122
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 37
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ae7e512b47637e0800000000000000
+      internalID: -1786111893985301890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_123
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 46
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c3a8370158a8c40800000000000000
+      internalID: 5515366999373003827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_124
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 29
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0793ca6544ea6800800000000000000
+      internalID: 606548086629832458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_125
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 29
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6b1db95277610c0800000000000000
+      internalID: -4605362565528045907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_126
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 25
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c401b96899b1460800000000000000
+      internalID: 7213528031570185280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_127
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 36
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96537221b59c3e880800000000000000
+      internalID: -8582795071854267031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_128
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 31
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4cf580e3a6d2bf0800000000000000
+      internalID: -347504781576649516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_129
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 27
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3f4040e37752970800000000000000
+      internalID: 8729514560966685669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_130
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 19
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7125a2cb2724ca0800000000000000
+      internalID: -6034134398233602103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_131
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060ad042ced7cee30800000000000000
+      internalID: 4534137378025873504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_132
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 33
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688ca8c565067dbf0800000000000000
+      internalID: -299664926160795514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_133
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c895c5ef06c19150800000000000000
+      internalID: 5877696760276949189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Litter-Overlays-v1_134
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 22
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d1c9f0a576be830800000000000000
+      internalID: 4101485522157575477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Litter-Overlays-v1_0: 8705825352220992480
+      Litter-Overlays-v1_1: 6199818121730889367
+      Litter-Overlays-v1_10: -3638529338708137734
+      Litter-Overlays-v1_100: 753371450754355583
+      Litter-Overlays-v1_101: 9150053918007615952
+      Litter-Overlays-v1_102: 2958135318604506066
+      Litter-Overlays-v1_103: -6835996703661303480
+      Litter-Overlays-v1_104: 4103454482606336975
+      Litter-Overlays-v1_105: 1613428528068086159
+      Litter-Overlays-v1_106: 6458784914494627460
+      Litter-Overlays-v1_107: 108045081745360364
+      Litter-Overlays-v1_108: -5246624710375264459
+      Litter-Overlays-v1_109: -8341272470951926910
+      Litter-Overlays-v1_11: -2553928215715047824
+      Litter-Overlays-v1_110: 4061370488680211724
+      Litter-Overlays-v1_111: 3941537924886795024
+      Litter-Overlays-v1_112: -2080851595604769490
+      Litter-Overlays-v1_113: -6641434025088309372
+      Litter-Overlays-v1_114: 8846172846768171481
+      Litter-Overlays-v1_115: 151113890395125223
+      Litter-Overlays-v1_116: 2795394004531013251
+      Litter-Overlays-v1_117: -1624978830106221198
+      Litter-Overlays-v1_118: -8541280961216573203
+      Litter-Overlays-v1_119: -4180997338822557398
+      Litter-Overlays-v1_12: -1371394660271146229
+      Litter-Overlays-v1_120: 1443398126593088734
+      Litter-Overlays-v1_121: 3887293090824878916
+      Litter-Overlays-v1_122: -1786111893985301890
+      Litter-Overlays-v1_123: 5515366999373003827
+      Litter-Overlays-v1_124: 606548086629832458
+      Litter-Overlays-v1_125: -4605362565528045907
+      Litter-Overlays-v1_126: 7213528031570185280
+      Litter-Overlays-v1_127: -8582795071854267031
+      Litter-Overlays-v1_128: -347504781576649516
+      Litter-Overlays-v1_129: 8729514560966685669
+      Litter-Overlays-v1_13: 4426806851385700218
+      Litter-Overlays-v1_130: -6034134398233602103
+      Litter-Overlays-v1_131: 4534137378025873504
+      Litter-Overlays-v1_132: -299664926160795514
+      Litter-Overlays-v1_133: 5877696760276949189
+      Litter-Overlays-v1_134: 4101485522157575477
+      Litter-Overlays-v1_14: -5682515674000209378
+      Litter-Overlays-v1_15: 8510722601607492621
+      Litter-Overlays-v1_16: -4492931986267096386
+      Litter-Overlays-v1_17: 3327035427338765226
+      Litter-Overlays-v1_18: -6690510433914836277
+      Litter-Overlays-v1_19: -5214976411389872961
+      Litter-Overlays-v1_2: -7444908999847256572
+      Litter-Overlays-v1_20: 1275411164195225670
+      Litter-Overlays-v1_21: 8789261663945499516
+      Litter-Overlays-v1_22: 3589155810382286099
+      Litter-Overlays-v1_23: -3959441220875219162
+      Litter-Overlays-v1_24: 9099459929654460536
+      Litter-Overlays-v1_25: 7928735337263802712
+      Litter-Overlays-v1_26: -585348691461994076
+      Litter-Overlays-v1_27: 5034336768476653361
+      Litter-Overlays-v1_28: 6120458663574402582
+      Litter-Overlays-v1_29: -8558486837019285107
+      Litter-Overlays-v1_3: 3300585276407053056
+      Litter-Overlays-v1_30: 3017611229045724670
+      Litter-Overlays-v1_31: 754163872984718360
+      Litter-Overlays-v1_32: 4869830277450205720
+      Litter-Overlays-v1_33: -2321503882729065307
+      Litter-Overlays-v1_34: -110284287843748689
+      Litter-Overlays-v1_35: -8536414469428436783
+      Litter-Overlays-v1_36: 5342745509413380305
+      Litter-Overlays-v1_37: 8158707230767068624
+      Litter-Overlays-v1_38: 1698846429559003144
+      Litter-Overlays-v1_39: -8349565091659811929
+      Litter-Overlays-v1_4: -3280189366483489650
+      Litter-Overlays-v1_40: -2235606059527349699
+      Litter-Overlays-v1_41: 3050428935522080033
+      Litter-Overlays-v1_42: -8679668839553727537
+      Litter-Overlays-v1_43: -7605511822015431856
+      Litter-Overlays-v1_44: 2372569277103011239
+      Litter-Overlays-v1_45: 7780719685741961733
+      Litter-Overlays-v1_46: 964526843552538192
+      Litter-Overlays-v1_47: -5674651225583253216
+      Litter-Overlays-v1_48: -6436418220934403413
+      Litter-Overlays-v1_49: 6484327574131972887
+      Litter-Overlays-v1_5: 8587058201771533175
+      Litter-Overlays-v1_50: -448729989560768760
+      Litter-Overlays-v1_51: -2598805239251594944
+      Litter-Overlays-v1_52: -3519334383589373164
+      Litter-Overlays-v1_53: -2981094946514528986
+      Litter-Overlays-v1_54: 6816777910489561128
+      Litter-Overlays-v1_55: 3525273407359892497
+      Litter-Overlays-v1_56: -3730095998329633559
+      Litter-Overlays-v1_57: 3134071303796390495
+      Litter-Overlays-v1_58: 5984391486026136442
+      Litter-Overlays-v1_59: 8637160202503934385
+      Litter-Overlays-v1_6: -7028553090762309282
+      Litter-Overlays-v1_60: 3422946004593659021
+      Litter-Overlays-v1_61: -9029812860201520104
+      Litter-Overlays-v1_62: 3132094075367787278
+      Litter-Overlays-v1_63: 7338074060907123761
+      Litter-Overlays-v1_64: -2304681096829209577
+      Litter-Overlays-v1_65: 1707628238932978948
+      Litter-Overlays-v1_66: 3397350976286814641
+      Litter-Overlays-v1_67: 5238481842202018351
+      Litter-Overlays-v1_68: -5808271519493832692
+      Litter-Overlays-v1_69: -5715335562232331938
+      Litter-Overlays-v1_7: -5305482665564696737
+      Litter-Overlays-v1_70: 8726041038233240883
+      Litter-Overlays-v1_71: 7486983593664805945
+      Litter-Overlays-v1_72: -7308747419544245808
+      Litter-Overlays-v1_73: -2757583380134344418
+      Litter-Overlays-v1_74: 1775440188994815062
+      Litter-Overlays-v1_75: 4589901674876253740
+      Litter-Overlays-v1_76: -8377935971023971169
+      Litter-Overlays-v1_77: 2551743791913707090
+      Litter-Overlays-v1_78: -4794916236285875798
+      Litter-Overlays-v1_79: 8067916157981857385
+      Litter-Overlays-v1_8: 1377472532706157883
+      Litter-Overlays-v1_80: -4088935864627548054
+      Litter-Overlays-v1_81: -1243900745671559040
+      Litter-Overlays-v1_82: -6522072814296304481
+      Litter-Overlays-v1_83: 4090556770322720757
+      Litter-Overlays-v1_84: -8506362611331335688
+      Litter-Overlays-v1_85: 823429074518739992
+      Litter-Overlays-v1_86: -9117061336158969000
+      Litter-Overlays-v1_87: 6543749533728909336
+      Litter-Overlays-v1_88: -9118692119244541872
+      Litter-Overlays-v1_89: 7083461848287065014
+      Litter-Overlays-v1_9: -3252160321649233931
+      Litter-Overlays-v1_90: 6713141059020974377
+      Litter-Overlays-v1_91: 4889486937012744490
+      Litter-Overlays-v1_92: 8582187843172653448
+      Litter-Overlays-v1_93: -4500413413813184918
+      Litter-Overlays-v1_94: -3256260999302737619
+      Litter-Overlays-v1_95: -1242931199348595811
+      Litter-Overlays-v1_96: -6535601773185419498
+      Litter-Overlays-v1_97: -1790984510674345581
+      Litter-Overlays-v1_98: -1904402708755337835
+      Litter-Overlays-v1_99: -1448030039790231069
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 4fcc38ac966a32a428a777147198ed28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8010864539739320913
+    second: chau-build_0
+  - first:
+      213: 7344061317862404804
+    second: chau-build_1
+  - first:
+      213: 5524517319231127045
+    second: chau-build_2
+  - first:
+      213: 3585741080220158314
+    second: chau-build_3
+  - first:
+      213: 5778295252800529007
+    second: chau-build_4
+  - first:
+      213: -7787398338605789815
+    second: chau-build_5
+  - first:
+      213: 8105571883829019778
+    second: chau-build_6
+  - first:
+      213: 6209909496962128729
+    second: chau-build_7
+  - first:
+      213: -6118463747928644756
+    second: chau-build_8
+  - first:
+      213: -4321488288719866721
+    second: chau-build_9
+  - first:
+      213: -3966720992600442043
+    second: chau-build_10
+  - first:
+      213: -3630808341925576361
+    second: chau-build_11
+  - first:
+      213: 5826235211780788449
+    second: chau-build_12
+  - first:
+      213: 553213478368260328
+    second: chau-build_13
+  - first:
+      213: -4732390277955595256
+    second: chau-build_14
+  - first:
+      213: -8160992154884273963
+    second: chau-build_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chau-build_0
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 579
+        width: 219
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1527fe20bde4c2f60800000000000000
+      internalID: 8010864539739320913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_1
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 878
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c230ebabd85be560800000000000000
+      internalID: 7344061317862404804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 579
+        width: 223
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50eb3405b370bac40800000000000000
+      internalID: 5524517319231127045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_3
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 269
+        height: 862
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694c0fa38c13c130800000000000000
+      internalID: 3585741080220158314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 565
+        width: 231
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62608eeae0a03050800000000000000
+      internalID: 5778295252800529007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_5
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 565
+        width: 239
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d4fee687a9de390800000000000000
+      internalID: -7787398338605789815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_6
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 579
+        width: 218
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284c505eea6cc7070800000000000000
+      internalID: 8105571883829019778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_7
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 285
+        width: 217
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b90c539c70e2650800000000000000
+      internalID: 6209909496962128729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_8
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 0
+        width: 255
+        height: 555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63ab9563a9d61ba0800000000000000
+      internalID: -6118463747928644756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_9
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 279
+        width: 212
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9477d13c4df604c0800000000000000
+      internalID: -4321488288719866721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_10
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 279
+        width: 280
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b37f8164063f8c0800000000000000
+      internalID: -3966720992600442043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_11
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 285
+        width: 222
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7514004cc07cc9dc0800000000000000
+      internalID: -3630808341925576361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 10
+        width: 210
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e011107e02fad050800000000000000
+      internalID: 5826235211780788449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_13
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 0
+        width: 249
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0391f3ab86da700800000000000000
+      internalID: 553213478368260328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_14
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 12
+        width: 251
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804d1ff8d1c235eb0800000000000000
+      internalID: -4732390277955595256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chau-build_15
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 10
+        width: 205
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d88f59bfd45ebe80800000000000000
+      internalID: -8160992154884273963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chau-build_0: 8010864539739320913
+      chau-build_1: 7344061317862404804
+      chau-build_10: -3966720992600442043
+      chau-build_11: -3630808341925576361
+      chau-build_12: 5826235211780788449
+      chau-build_13: 553213478368260328
+      chau-build_14: -4732390277955595256
+      chau-build_15: -8160992154884273963
+      chau-build_2: 5524517319231127045
+      chau-build_3: 3585741080220158314
+      chau-build_4: 5778295252800529007
+      chau-build_5: -7787398338605789815
+      chau-build_6: 8105571883829019778
+      chau-build_7: 6209909496962128729
+      chau-build_8: -6118463747928644756
+      chau-build_9: -4321488288719866721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

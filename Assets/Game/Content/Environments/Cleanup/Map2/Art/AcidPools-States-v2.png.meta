@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: 9dec2ce4af526604e8fb439a4809eefc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6611409863284088148
+    second: AcidPools-States-v2_0
+  - first:
+      213: 7181751858297037040
+    second: AcidPools-States-v2_1
+  - first:
+      213: 4265577908557159192
+    second: AcidPools-States-v2_2
+  - first:
+      213: -9140975668642259113
+    second: AcidPools-States-v2_3
+  - first:
+      213: 6681221272119737481
+    second: AcidPools-States-v2_4
+  - first:
+      213: -1456814793135847854
+    second: AcidPools-States-v2_5
+  - first:
+      213: 3360430822491713249
+    second: AcidPools-States-v2_6
+  - first:
+      213: 2226190814179134748
+    second: AcidPools-States-v2_7
+  - first:
+      213: -7478145232913415207
+    second: AcidPools-States-v2_8
+  - first:
+      213: -2191415568354315708
+    second: AcidPools-States-v2_9
+  - first:
+      213: 7428186770082121527
+    second: AcidPools-States-v2_10
+  - first:
+      213: -4117327526548329815
+    second: AcidPools-States-v2_11
+  - first:
+      213: -8326228225865056711
+    second: AcidPools-States-v2_12
+  - first:
+      213: 8914851971013034212
+    second: AcidPools-States-v2_13
+  - first:
+      213: 6851903747129049521
+    second: AcidPools-States-v2_14
+  - first:
+      213: -7104816022760006038
+    second: AcidPools-States-v2_15
+  - first:
+      213: -3591098298449065252
+    second: AcidPools-States-v2_16
+  - first:
+      213: -1340914788020578710
+    second: AcidPools-States-v2_17
+  - first:
+      213: 4233198077469653225
+    second: AcidPools-States-v2_18
+  - first:
+      213: -1177238564955250860
+    second: AcidPools-States-v2_19
+  - first:
+      213: -685624862993915926
+    second: AcidPools-States-v2_20
+  - first:
+      213: -3195465284290062981
+    second: AcidPools-States-v2_21
+  - first:
+      213: -7696842099927020066
+    second: AcidPools-States-v2_22
+  - first:
+      213: 1538792134278772901
+    second: AcidPools-States-v2_23
+  - first:
+      213: -3520572535725599788
+    second: AcidPools-States-v2_24
+  - first:
+      213: 476866462842770812
+    second: AcidPools-States-v2_25
+  - first:
+      213: 6720854387937585985
+    second: AcidPools-States-v2_26
+  - first:
+      213: 5575454351399759671
+    second: AcidPools-States-v2_27
+  - first:
+      213: -1076531731411037132
+    second: AcidPools-States-v2_28
+  - first:
+      213: 3940814957518803648
+    second: AcidPools-States-v2_29
+  - first:
+      213: -4385835675751577804
+    second: AcidPools-States-v2_30
+  - first:
+      213: 4178484600569568825
+    second: AcidPools-States-v2_31
+  - first:
+      213: 3286824558062116314
+    second: AcidPools-States-v2_32
+  - first:
+      213: 8702077706129939226
+    second: AcidPools-States-v2_33
+  - first:
+      213: 1567615910829720051
+    second: AcidPools-States-v2_34
+  - first:
+      213: -3115541844537748274
+    second: AcidPools-States-v2_35
+  - first:
+      213: -15910063700823328
+    second: AcidPools-States-v2_36
+  - first:
+      213: -5188685925575657571
+    second: AcidPools-States-v2_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AcidPools-States-v2_0
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1143
+        width: 101
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2207212cd8f34a0800000000000000
+      internalID: -6611409863284088148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 731
+        width: 409
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0ebcab345baa360800000000000000
+      internalID: 7181751858297037040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_2
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 728
+        width: 401
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b9d410280623b30800000000000000
+      internalID: 4265577908557159192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_3
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1197
+        width: 84
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fd6127f0bb42180800000000000000
+      internalID: -9140975668642259113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 698
+        width: 393
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cfa7e295778bc50800000000000000
+      internalID: 6681221272119737481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1154
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2568a970aaa58cbe0800000000000000
+      internalID: -1456814793135847854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_6
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1142
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee64ea5706a2ae20800000000000000
+      internalID: 3360430822491713249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1116
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d826920c405ee10800000000000000
+      internalID: 2226190814179134748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_8
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1120
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d34a65188a483890800000000000000
+      internalID: -7478145232913415207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_9
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1118
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442faf4b6278691e0800000000000000
+      internalID: -2191415568354315708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_10
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1090
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737400cd288361760800000000000000
+      internalID: 7428186770082121527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1108
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa262cdd605cd6c0800000000000000
+      internalID: -4117327526548329815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_12
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1092
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e7b76fa8b437c80800000000000000
+      internalID: -8326228225865056711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_13
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1088
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e04c6d72aae7bb70800000000000000
+      internalID: 8914851971013034212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_14
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1064
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b18bc2b72ad61f50800000000000000
+      internalID: 6851903747129049521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1062
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ed2e0687f966d90800000000000000
+      internalID: -7104816022760006038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_16
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 883
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda0f6fbf1bd92ec0800000000000000
+      internalID: -3591098298449065252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_17
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 775
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6617f1da1d146de0800000000000000
+      internalID: -1340914788020578710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_18
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 787
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8f17719375fba30800000000000000
+      internalID: 4233198077469653225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_19
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 791
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f93ff23cb99afe0800000000000000
+      internalID: -1177238564955250860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_20
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 787
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef5218d1db2c76f0800000000000000
+      internalID: -685624862993915926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_21
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 773
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b755cc5114d67a3d0800000000000000
+      internalID: -3195465284290062981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 741
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd0495c3e25f2590800000000000000
+      internalID: -7696842099927020066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_23
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 738
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8f9d21b43ea5510800000000000000
+      internalID: 1538792134278772901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_24
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 417
+        width: 385
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3541a7ee9642fc0800000000000000
+      internalID: -3520572535725599788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_25
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 457
+        width: 371
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c755a0b758b2e9600800000000000000
+      internalID: 476866462842770812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_26
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 419
+        width: 373
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b252c0575454d50800000000000000
+      internalID: 6720854387937585985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_27
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 413
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fa69c413eff5d40800000000000000
+      internalID: 5575454351399759671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_28
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 21
+        width: 341
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4341fcf08146f01f0800000000000000
+      internalID: -1076531731411037132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_29
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 393
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c25474135690b630800000000000000
+      internalID: 3940814957518803648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_30
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 23
+        width: 377
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4378797a0b16223c0800000000000000
+      internalID: -4385835675751577804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_31
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 70
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e936c0b95fcf930800000000000000
+      internalID: 4178484600569568825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_32
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 63
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add925e65852d9d20800000000000000
+      internalID: 3286824558062116314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_33
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 35
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b98b1719df3c870800000000000000
+      internalID: 8702077706129939226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_34
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 37
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f181458d5a41c510800000000000000
+      internalID: 1567615910829720051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_35
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 23
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec45671033f53c4d0800000000000000
+      internalID: -3115541844537748274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_36
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e232c0a1e977cff0800000000000000
+      internalID: -15910063700823328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AcidPools-States-v2_37
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 39
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d977efa34a51ef7b0800000000000000
+      internalID: -5188685925575657571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AcidPools-States-v2_0: -6611409863284088148
+      AcidPools-States-v2_1: 7181751858297037040
+      AcidPools-States-v2_10: 7428186770082121527
+      AcidPools-States-v2_11: -4117327526548329815
+      AcidPools-States-v2_12: -8326228225865056711
+      AcidPools-States-v2_13: 8914851971013034212
+      AcidPools-States-v2_14: 6851903747129049521
+      AcidPools-States-v2_15: -7104816022760006038
+      AcidPools-States-v2_16: -3591098298449065252
+      AcidPools-States-v2_17: -1340914788020578710
+      AcidPools-States-v2_18: 4233198077469653225
+      AcidPools-States-v2_19: -1177238564955250860
+      AcidPools-States-v2_2: 4265577908557159192
+      AcidPools-States-v2_20: -685624862993915926
+      AcidPools-States-v2_21: -3195465284290062981
+      AcidPools-States-v2_22: -7696842099927020066
+      AcidPools-States-v2_23: 1538792134278772901
+      AcidPools-States-v2_24: -3520572535725599788
+      AcidPools-States-v2_25: 476866462842770812
+      AcidPools-States-v2_26: 6720854387937585985
+      AcidPools-States-v2_27: 5575454351399759671
+      AcidPools-States-v2_28: -1076531731411037132
+      AcidPools-States-v2_29: 3940814957518803648
+      AcidPools-States-v2_3: -9140975668642259113
+      AcidPools-States-v2_30: -4385835675751577804
+      AcidPools-States-v2_31: 4178484600569568825
+      AcidPools-States-v2_32: 3286824558062116314
+      AcidPools-States-v2_33: 8702077706129939226
+      AcidPools-States-v2_34: 1567615910829720051
+      AcidPools-States-v2_35: -3115541844537748274
+      AcidPools-States-v2_36: -15910063700823328
+      AcidPools-States-v2_37: -5188685925575657571
+      AcidPools-States-v2_4: 6681221272119737481
+      AcidPools-States-v2_5: -1456814793135847854
+      AcidPools-States-v2_6: 3360430822491713249
+      AcidPools-States-v2_7: 2226190814179134748
+      AcidPools-States-v2_8: -7478145232913415207
+      AcidPools-States-v2_9: -2191415568354315708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

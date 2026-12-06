@@ -1,0 +1,264 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13009f92b77ff1d409b61764fcdcf6f4, type: 3}
+  m_Name: ModularWeaponArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.ModularWeaponArt
+  hands:
+  - arms:
+    - {fileID: -1111659841, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: 4016226, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -823838417, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -1791640485, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -2032469546, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    grips:
+    - {x: 0.63124317, y: 0.11263194}
+    - {x: 0.6146244, y: 0.3410671}
+    - {x: 0.58629316, y: 0.9039639}
+    - {x: 0.8511762, y: 0.13680302}
+    - {x: 0.72847813, y: 0.13392383}
+  - arms:
+    - {fileID: -1137575494, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -1949263173, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -1060111399, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -2123758224, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: 2056752104, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    grips:
+    - {x: 0.62605274, y: 0.11283394}
+    - {x: 0.7337497, y: 0.40353563}
+    - {x: 0.6175562, y: 0.90057313}
+    - {x: 0.8182405, y: 0.14421092}
+    - {x: 0.8366629, y: 0.19656707}
+  - arms:
+    - {fileID: 565103574, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: 1204000346, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: 2016993855, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -713608316, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    - {fileID: -1905714630, guid: 639ea021e00f8634d82059c29c5c4525, type: 3}
+    grips:
+    - {x: 0.7512981, y: 0.11929073}
+    - {x: 0.8133383, y: 0.3998602}
+    - {x: 0.7661207, y: 0.90284085}
+    - {x: 0.87709564, y: 0.1657115}
+    - {x: 0.8348712, y: 0.28767782}
+  weapons:
+  - id: plastic-tube
+    views:
+    - {fileID: 1470492685, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: -1205639113, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: 527801714, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    forwardAngles:
+    - 90
+    - 90
+    - 90
+    span: 0.55
+    actions:
+    - frames:
+      - {fileID: 1862377445, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -695075898, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -1549109376, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -170280263, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -1655175758, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -121156696, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      scales:
+      - 0.67825925
+      - 0.67825925
+      - 0.67825925
+      - 0.67825925
+      - 0.67825925
+      - 0.67825925
+    - frames:
+      - {fileID: 1227741756, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 1122212268, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 1666650273, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 209763316, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 23822505, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 1120505522, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      scales:
+      - 0.54194665
+      - 0.54194665
+      - 0.54194665
+      - 0.54194665
+      - 0.54194665
+      - 0.54194665
+    - frames:
+      - {fileID: -905146007, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -2070266139, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 1148765540, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: 318749806, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -785330011, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      - {fileID: -1736667862, guid: d14c68bdabb365e45902f71bef813449, type: 3}
+      scales:
+      - 0.67940074
+      - 0.67940074
+      - 0.67940074
+      - 0.67940074
+      - 0.67940074
+      - 0.67940074
+  - id: recycle-broom
+    views:
+    - {fileID: 1694740142, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: -633323621, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: -234403215, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    forwardAngles:
+    - -90
+    - -90
+    - -90
+    span: 0.72
+    actions:
+    - frames:
+      - {fileID: -1834876384, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 576603364, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 1363810341, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 1417228125, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 108966071, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -995884292, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      scales:
+      - 0.77719307
+      - 0.77719307
+      - 0.77719307
+      - 0.77719307
+      - 0.77719307
+      - 0.77719307
+    - frames:
+      - {fileID: -1221246377, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -1269601075, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 552088103, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -80485999, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -1059195297, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 691204067, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      scales:
+      - 0.61184555
+      - 0.61184555
+      - 0.61184555
+      - 0.61184555
+      - 0.61184555
+      - 0.61184555
+    - frames:
+      - {fileID: -2035380048, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 379259470, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -646999029, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 139910716, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: -296397454, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      - {fileID: 754626095, guid: 258db505f29aa9e4b8eb8b8901603458, type: 3}
+      scales:
+      - 0.79369336
+      - 0.79369336
+      - 0.79369336
+      - 0.79369336
+      - 0.79369336
+      - 0.79369336
+  - id: mighty-sword
+    views:
+    - {fileID: 1635903218, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: -1438537596, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: 1049932355, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    forwardAngles:
+    - -90
+    - -90
+    - -90
+    span: 0.65
+    actions:
+    - frames:
+      - {fileID: -1839718428, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -176765909, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 969427741, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 435601159, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -476467750, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 224207402, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      scales:
+      - 0.7069277
+      - 0.7069277
+      - 0.7069277
+      - 0.7069277
+      - 0.7069277
+      - 0.7069277
+    - frames:
+      - {fileID: 2087946963, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -743719705, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 1917106910, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 908967474, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -1093474516, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 1953717406, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      scales:
+      - 0.71039104
+      - 0.71039104
+      - 0.71039104
+      - 0.71039104
+      - 0.71039104
+      - 0.71039104
+    - frames:
+      - {fileID: 1363374110, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -1681493950, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 1371585587, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: -961048127, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 1633153399, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      - {fileID: 140466753, guid: ae02bf17b963000418d40d3e2c0d39f9, type: 3}
+      scales:
+      - 0.7435369
+      - 0.7435369
+      - 0.7435369
+      - 0.7435369
+      - 0.7435369
+      - 0.7435369
+  - id: air-gun
+    views:
+    - {fileID: 633698917, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: 1766319233, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    - {fileID: 196556975, guid: 3fc985cd54f0aa94e884073b58b13131, type: 3}
+    forwardAngles:
+    - -90
+    - 90
+    - 0
+    span: 0.45
+    actions:
+    - frames:
+      - {fileID: -490522395, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -264177038, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 878246141, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -1688630706, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -1667230900, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 215225801, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      scales:
+      - 0.5322422
+      - 0.5322422
+      - 0.5322422
+      - 0.5322422
+      - 0.5322422
+      - 0.5322422
+    - frames:
+      - {fileID: 1253153962, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -896258799, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -734323588, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -1282482853, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -2010437005, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 1734371228, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      scales:
+      - 0.43333134
+      - 0.43333134
+      - 0.43333134
+      - 0.43333134
+      - 0.43333134
+      - 0.43333134
+    - frames:
+      - {fileID: -2062112197, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 1734809094, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 479608473, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: -973005674, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 912460596, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      - {fileID: 83918919, guid: af504408f277d3f438d94e8bd5517e5e, type: 3}
+      scales:
+      - 0.72686404
+      - 0.72686404
+      - 0.72686404
+      - 0.72686404
+      - 0.72686404
+      - 0.72686404

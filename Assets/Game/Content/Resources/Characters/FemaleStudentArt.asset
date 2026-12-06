@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 881d0207bd4e14a4db52ce3d97d6fa3d, type: 3}
+  m_Name: FemaleStudentArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.FemaleStudentArt
+  views:
+  - hair: {fileID: -1148389654, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    head: {fileID: -1407318432, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    closedHead: {fileID: -2017796124, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    hairHeight: 0.6186735
+    hairAnchor: {x: 0, y: 0.85}
+  - hair: {fileID: 1893058290, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    head: {fileID: -1200127965, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    closedHead: {fileID: 706622977, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    hairHeight: 0.6142857
+    hairAnchor: {x: 0, y: 0.85}
+  - hair: {fileID: -1559235939, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    head: {fileID: -990521546, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    closedHead: {fileID: -977665173, guid: 3ddca9f002f5fa0418883c4e11e273f9, type: 3}
+    hairHeight: 0.62862945
+    hairAnchor: {x: 0, y: 0.85}

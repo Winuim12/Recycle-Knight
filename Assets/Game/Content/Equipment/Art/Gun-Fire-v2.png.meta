@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: bf01116bca0a4f24f82c8a4986a8fcfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4586183046584359894
+    second: Gun-Fire-v2_0
+  - first:
+      213: -7580315910554293219
+    second: Gun-Fire-v2_1
+  - first:
+      213: 2303570797278228052
+    second: Gun-Fire-v2_2
+  - first:
+      213: -8420075244083532534
+    second: Gun-Fire-v2_3
+  - first:
+      213: 7264163458240251768
+    second: Gun-Fire-v2_4
+  - first:
+      213: 2054000216282700735
+    second: Gun-Fire-v2_5
+  - first:
+      213: 5635878185343427131
+    second: Gun-Fire-v2_6
+  - first:
+      213: 5076426103914526853
+    second: Gun-Fire-v2_7
+  - first:
+      213: -8431838234534334791
+    second: Gun-Fire-v2_8
+  - first:
+      213: -5614342815006136569
+    second: Gun-Fire-v2_9
+  - first:
+      213: -6865083017926938821
+    second: Gun-Fire-v2_10
+  - first:
+      213: 645816853999675473
+    second: Gun-Fire-v2_11
+  - first:
+      213: -2243665845800034845
+    second: Gun-Fire-v2_12
+  - first:
+      213: -7726819475826708615
+    second: Gun-Fire-v2_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gun-Fire-v2_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 684
+        width: 280
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24ab6951da9a50c0800000000000000
+      internalID: -4586183046584359894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 661
+        width: 405
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c6b2277de4dc690800000000000000
+      internalID: -7580315910554293219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_2
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 683
+        width: 280
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e6bbe6f6de7ff10800000000000000
+      internalID: 2303570797278228052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_3
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 686
+        width: 279
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d275e4d22e52b80800000000000000
+      internalID: -8420075244083532534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_4
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 1014
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87788c69d2e7fc460800000000000000
+      internalID: 7264163458240251768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_5
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 885
+        width: 6
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb1b1c6056418c10800000000000000
+      internalID: 2054000216282700735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 317
+        width: 340
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32a4c27959a63e40800000000000000
+      internalID: 5635878185343427131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_7
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 314
+        width: 207
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588785c35a6137640800000000000000
+      internalID: 5076426103914526853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 317
+        width: 282
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be260bacc71cfa80800000000000000
+      internalID: -8431838234534334791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_9
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 317
+        width: 227
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707ea40b4f8d512b0800000000000000
+      internalID: -5614342815006136569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 15
+        width: 365
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fe5e23e535ab0a0800000000000000
+      internalID: -6865083017926938821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_11
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 13
+        width: 356
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1586c9cc10766f800800000000000000
+      internalID: 645816853999675473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_12
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 13
+        width: 359
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed996afcc5ecd0e0800000000000000
+      internalID: -2243665845800034845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gun-Fire-v2_13
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 13
+        width: 368
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f67cb00a2d4c490800000000000000
+      internalID: -7726819475826708615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gun-Fire-v2_0: -4586183046584359894
+      Gun-Fire-v2_1: -7580315910554293219
+      Gun-Fire-v2_10: -6865083017926938821
+      Gun-Fire-v2_11: 645816853999675473
+      Gun-Fire-v2_12: -2243665845800034845
+      Gun-Fire-v2_13: -7726819475826708615
+      Gun-Fire-v2_2: 2303570797278228052
+      Gun-Fire-v2_3: -8420075244083532534
+      Gun-Fire-v2_4: 7264163458240251768
+      Gun-Fire-v2_5: 2054000216282700735
+      Gun-Fire-v2_6: 5635878185343427131
+      Gun-Fire-v2_7: 5076426103914526853
+      Gun-Fire-v2_8: -8431838234534334791
+      Gun-Fire-v2_9: -5614342815006136569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

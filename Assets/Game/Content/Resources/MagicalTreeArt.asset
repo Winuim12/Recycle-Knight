@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7274b7f2372b5c04698a1f24a2881988, type: 3}
+  m_Name: MagicalTreeArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.MagicalTreeArt
+  trees: {fileID: 2800000, guid: 760607a1f3d5d1743aeec636fe55d3ef, type: 3}
+  items: {fileID: 2800000, guid: d39d5c04f38bf3a45a56b24bece52995, type: 3}
+  material: {fileID: 2100000, guid: 4ceb53dda3608a544a5aec4946f21eca, type: 2}
+  polluted: {fileID: -8762556900818816768, guid: 979cbbb222a19864283e9dc8007200ab, type: 2}
+  restored: {fileID: -6736243026028981679, guid: 979cbbb222a19864283e9dc8007200ab, type: 2}

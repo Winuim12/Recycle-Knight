@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: c62ea574f2525f2409909f5d3fb244cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 394257564174092091
+    second: Wheelie-Ride-v1_0
+  - first:
+      213: 8629293165263856070
+    second: Wheelie-Ride-v1_1
+  - first:
+      213: -2863956413315249937
+    second: Wheelie-Ride-v1_2
+  - first:
+      213: -3461497415482481130
+    second: Wheelie-Ride-v1_3
+  - first:
+      213: -6097266586445897707
+    second: Wheelie-Ride-v1_4
+  - first:
+      213: 63474857132621860
+    second: Wheelie-Ride-v1_5
+  - first:
+      213: 2117737274416743685
+    second: Wheelie-Ride-v1_6
+  - first:
+      213: -5544924369601110101
+    second: Wheelie-Ride-v1_7
+  - first:
+      213: 4000044481270762168
+    second: Wheelie-Ride-v1_8
+  - first:
+      213: 1479806370633328002
+    second: Wheelie-Ride-v1_9
+  - first:
+      213: 8954189599857671551
+    second: Wheelie-Ride-v1_10
+  - first:
+      213: -6513275795007721868
+    second: Wheelie-Ride-v1_11
+  - first:
+      213: -2989213339327035115
+    second: Wheelie-Ride-v1_12
+  - first:
+      213: 6116263678940169138
+    second: Wheelie-Ride-v1_13
+  - first:
+      213: 6529708105393259949
+    second: Wheelie-Ride-v1_14
+  - first:
+      213: -8288275564358173606
+    second: Wheelie-Ride-v1_15
+  - first:
+      213: -4671869208080989225
+    second: Wheelie-Ride-v1_16
+  - first:
+      213: -3343399659537506561
+    second: Wheelie-Ride-v1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 383
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b378b9e6a2fa87500800000000000000
+      internalID: 394257564174092091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_1
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 724
+        width: 234
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c12242f96861c770800000000000000
+      internalID: 8629293165263856070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_2
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 726
+        width: 253
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe88424e0de2148d0800000000000000
+      internalID: -2863956413315249937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 795
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616eb3fb07a46ffc0800000000000000
+      internalID: -3461497415482481130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 651
+        width: 291
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510a8062858226ba0800000000000000
+      internalID: -6097266586445897707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 359
+        width: 251
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4200f87db0281e000800000000000000
+      internalID: 63474857132621860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_6
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 720
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505c631b4d6b36d10800000000000000
+      internalID: 2117737274416743685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_7
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 359
+        width: 365
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafd4830aa87c03b0800000000000000
+      internalID: -5544924369601110101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_8
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 631
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bac7e73343038730800000000000000
+      internalID: 4000044481270762168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_9
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 20
+        width: 392
+        height: 696
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285a5f1cd04598410800000000000000
+      internalID: 1479806370633328002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 363
+        width: 275
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d730feffba34c70800000000000000
+      internalID: 8954189599857671551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 589
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e2a6a5c223c95a0800000000000000
+      internalID: -6513275795007721868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_12
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 512
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5198d8f2e4e2486d0800000000000000
+      internalID: -2989213339327035115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_13
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 420
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b34adf196551e450800000000000000
+      internalID: 6116263678940169138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 371
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da544fc0dee2e9a50800000000000000
+      internalID: 6529708105393259949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_15
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 346
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c71e199412afc80800000000000000
+      internalID: -8288275564358173606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_16
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 17
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d34f3735bf2a2fb0800000000000000
+      internalID: -4671869208080989225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wheelie-Ride-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 0
+        width: 324
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffeda1749bbd991d0800000000000000
+      internalID: -3343399659537506561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wheelie-Ride-v1_0: 394257564174092091
+      Wheelie-Ride-v1_1: 8629293165263856070
+      Wheelie-Ride-v1_10: 8954189599857671551
+      Wheelie-Ride-v1_11: -6513275795007721868
+      Wheelie-Ride-v1_12: -2989213339327035115
+      Wheelie-Ride-v1_13: 6116263678940169138
+      Wheelie-Ride-v1_14: 6529708105393259949
+      Wheelie-Ride-v1_15: -8288275564358173606
+      Wheelie-Ride-v1_16: -4671869208080989225
+      Wheelie-Ride-v1_17: -3343399659537506561
+      Wheelie-Ride-v1_2: -2863956413315249937
+      Wheelie-Ride-v1_3: -3461497415482481130
+      Wheelie-Ride-v1_4: -6097266586445897707
+      Wheelie-Ride-v1_5: 63474857132621860
+      Wheelie-Ride-v1_6: 2117737274416743685
+      Wheelie-Ride-v1_7: -5544924369601110101
+      Wheelie-Ride-v1_8: 4000044481270762168
+      Wheelie-Ride-v1_9: 1479806370633328002
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

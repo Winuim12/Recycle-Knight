@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 7e54e8f045c1a9d449f7bf67f800abf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5491674675645487016
+    second: Student-Melee-v1_0
+  - first:
+      213: -4318266799713766834
+    second: Student-Melee-v1_1
+  - first:
+      213: -6442442737378509678
+    second: Student-Melee-v1_2
+  - first:
+      213: -5973811373357143458
+    second: Student-Melee-v1_3
+  - first:
+      213: -2339870739906304156
+    second: Student-Melee-v1_4
+  - first:
+      213: 3931271938872638357
+    second: Student-Melee-v1_5
+  - first:
+      213: -3938857730273363955
+    second: Student-Melee-v1_6
+  - first:
+      213: 8734641385138607782
+    second: Student-Melee-v1_7
+  - first:
+      213: -5140379275403917677
+    second: Student-Melee-v1_8
+  - first:
+      213: 7392822521832740766
+    second: Student-Melee-v1_9
+  - first:
+      213: -7399239482848305729
+    second: Student-Melee-v1_10
+  - first:
+      213: -4649288767594819270
+    second: Student-Melee-v1_11
+  - first:
+      213: 6215487353139499142
+    second: Student-Melee-v1_12
+  - first:
+      213: 1333739606047145500
+    second: Student-Melee-v1_13
+  - first:
+      213: 4740976078706733545
+    second: Student-Melee-v1_14
+  - first:
+      213: 2400999923368543684
+    second: Student-Melee-v1_15
+  - first:
+      213: 6355663021031153110
+    second: Student-Melee-v1_16
+  - first:
+      213: -5000412766364045332
+    second: Student-Melee-v1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Student-Melee-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 729
+        width: 365
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a79bd77509563c40800000000000000
+      internalID: 5491674675645487016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 331
+        width: 326
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42b2bd893f6214c0800000000000000
+      internalID: -4318266799713766834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 729
+        width: 275
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c32c0c678d796a0800000000000000
+      internalID: -6442442737378509678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_3
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 368
+        width: 241
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aebdfd432c81da0800000000000000
+      internalID: -5973811373357143458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_4
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 704
+        width: 411
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467ed8f85fb178fd0800000000000000
+      internalID: -2339870739906304156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_5
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 370
+        width: 295
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bf6f7effeae8630800000000000000
+      internalID: 3931271938872638357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 369
+        width: 339
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08314663cd5659c0800000000000000
+      internalID: -3938857730273363955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 728
+        width: 254
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6dc99cf0ea73970800000000000000
+      internalID: 8734641385138607782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_8
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 428
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39605cea844b9a8b0800000000000000
+      internalID: -5140379275403917677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_9
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 221
+        width: 69
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97195d2ae4989660800000000000000
+      internalID: 7392822521832740766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_10
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 388
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd18c8a4ee905990800000000000000
+      internalID: -7399239482848305729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 10
+        width: 215
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a311c45bf786a7fb0800000000000000
+      internalID: -4649288767594819270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_12
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 137
+        width: 61
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68010dd01d8d14650800000000000000
+      internalID: 6215487353139499142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_13
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 11
+        width: 217
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e3f41fa15628210800000000000000
+      internalID: 1333739606047145500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_14
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 371
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e170f3ff945bc140800000000000000
+      internalID: 4740976078706733545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 291
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c54f1295b0125120800000000000000
+      internalID: 2400999923368543684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 291
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddd5a808d9d33850800000000000000
+      internalID: 6355663021031153110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Melee-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 0
+        width: 215
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefea821517fa9ab0800000000000000
+      internalID: -5000412766364045332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Student-Melee-v1_0: 5491674675645487016
+      Student-Melee-v1_1: -4318266799713766834
+      Student-Melee-v1_10: -7399239482848305729
+      Student-Melee-v1_11: -4649288767594819270
+      Student-Melee-v1_12: 6215487353139499142
+      Student-Melee-v1_13: 1333739606047145500
+      Student-Melee-v1_14: 4740976078706733545
+      Student-Melee-v1_15: 2400999923368543684
+      Student-Melee-v1_16: 6355663021031153110
+      Student-Melee-v1_17: -5000412766364045332
+      Student-Melee-v1_2: -6442442737378509678
+      Student-Melee-v1_3: -5973811373357143458
+      Student-Melee-v1_4: -2339870739906304156
+      Student-Melee-v1_5: 3931271938872638357
+      Student-Melee-v1_6: -3938857730273363955
+      Student-Melee-v1_7: 8734641385138607782
+      Student-Melee-v1_8: -5140379275403917677
+      Student-Melee-v1_9: 7392822521832740766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

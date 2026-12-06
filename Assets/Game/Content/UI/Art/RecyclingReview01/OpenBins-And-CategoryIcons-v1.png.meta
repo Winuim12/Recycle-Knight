@@ -1,0 +1,2678 @@
+fileFormatVersion: 2
+guid: 75c7f7eda0927264eacc5bd95f29a55b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3169464739388886081
+    second: OpenBins-And-CategoryIcons-v1_0
+  - first:
+      213: -2749130351231388187
+    second: OpenBins-And-CategoryIcons-v1_1
+  - first:
+      213: -20666786021435034
+    second: OpenBins-And-CategoryIcons-v1_2
+  - first:
+      213: -506525362611789800
+    second: OpenBins-And-CategoryIcons-v1_3
+  - first:
+      213: 2475931627802440949
+    second: OpenBins-And-CategoryIcons-v1_4
+  - first:
+      213: 2470773790197966691
+    second: OpenBins-And-CategoryIcons-v1_5
+  - first:
+      213: -5116056390272669471
+    second: OpenBins-And-CategoryIcons-v1_6
+  - first:
+      213: -3949757962484591563
+    second: OpenBins-And-CategoryIcons-v1_7
+  - first:
+      213: -7491026547432978915
+    second: OpenBins-And-CategoryIcons-v1_8
+  - first:
+      213: 8298744022464552074
+    second: OpenBins-And-CategoryIcons-v1_9
+  - first:
+      213: 8889443360554495578
+    second: OpenBins-And-CategoryIcons-v1_10
+  - first:
+      213: 4599395939628789454
+    second: OpenBins-And-CategoryIcons-v1_11
+  - first:
+      213: 3602859988262051377
+    second: OpenBins-And-CategoryIcons-v1_12
+  - first:
+      213: 2979487224916792127
+    second: OpenBins-And-CategoryIcons-v1_13
+  - first:
+      213: 7524132283750289922
+    second: OpenBins-And-CategoryIcons-v1_14
+  - first:
+      213: -1244311805652654373
+    second: OpenBins-And-CategoryIcons-v1_15
+  - first:
+      213: 6079534747259571715
+    second: OpenBins-And-CategoryIcons-v1_16
+  - first:
+      213: 1208237208315475283
+    second: OpenBins-And-CategoryIcons-v1_17
+  - first:
+      213: 1877538614953127617
+    second: OpenBins-And-CategoryIcons-v1_18
+  - first:
+      213: -1346933699499861893
+    second: OpenBins-And-CategoryIcons-v1_19
+  - first:
+      213: -2777591390215584727
+    second: OpenBins-And-CategoryIcons-v1_20
+  - first:
+      213: -3760968341495562904
+    second: OpenBins-And-CategoryIcons-v1_21
+  - first:
+      213: -558724253748282008
+    second: OpenBins-And-CategoryIcons-v1_22
+  - first:
+      213: 8192143007063825962
+    second: OpenBins-And-CategoryIcons-v1_23
+  - first:
+      213: -4282697239761718566
+    second: OpenBins-And-CategoryIcons-v1_24
+  - first:
+      213: -6157532083520662018
+    second: OpenBins-And-CategoryIcons-v1_25
+  - first:
+      213: -6174411886640861330
+    second: OpenBins-And-CategoryIcons-v1_26
+  - first:
+      213: 2223395921724415522
+    second: OpenBins-And-CategoryIcons-v1_27
+  - first:
+      213: -7735280037266439056
+    second: OpenBins-And-CategoryIcons-v1_28
+  - first:
+      213: -8501025924491072778
+    second: OpenBins-And-CategoryIcons-v1_29
+  - first:
+      213: -7604697003533807631
+    second: OpenBins-And-CategoryIcons-v1_30
+  - first:
+      213: 3145708631906821996
+    second: OpenBins-And-CategoryIcons-v1_31
+  - first:
+      213: 8681078170072874440
+    second: OpenBins-And-CategoryIcons-v1_32
+  - first:
+      213: -3340643142793711452
+    second: OpenBins-And-CategoryIcons-v1_33
+  - first:
+      213: -695770543325527377
+    second: OpenBins-And-CategoryIcons-v1_34
+  - first:
+      213: -2712894107889798936
+    second: OpenBins-And-CategoryIcons-v1_35
+  - first:
+      213: -2461665198762103139
+    second: OpenBins-And-CategoryIcons-v1_36
+  - first:
+      213: 2522158448937353596
+    second: OpenBins-And-CategoryIcons-v1_37
+  - first:
+      213: 2234101425518046202
+    second: OpenBins-And-CategoryIcons-v1_38
+  - first:
+      213: -2305231933328708730
+    second: OpenBins-And-CategoryIcons-v1_39
+  - first:
+      213: 5202891603397006331
+    second: OpenBins-And-CategoryIcons-v1_40
+  - first:
+      213: 986141172748548755
+    second: OpenBins-And-CategoryIcons-v1_41
+  - first:
+      213: -3898629063912586792
+    second: OpenBins-And-CategoryIcons-v1_42
+  - first:
+      213: 6090059774650110994
+    second: OpenBins-And-CategoryIcons-v1_43
+  - first:
+      213: -255417587154780525
+    second: OpenBins-And-CategoryIcons-v1_44
+  - first:
+      213: -3305560867864382039
+    second: OpenBins-And-CategoryIcons-v1_45
+  - first:
+      213: -3369538439351872583
+    second: OpenBins-And-CategoryIcons-v1_46
+  - first:
+      213: 2543912131319417920
+    second: OpenBins-And-CategoryIcons-v1_47
+  - first:
+      213: 998689496419021881
+    second: OpenBins-And-CategoryIcons-v1_48
+  - first:
+      213: -5397066064846450120
+    second: OpenBins-And-CategoryIcons-v1_49
+  - first:
+      213: 4426047593185347294
+    second: OpenBins-And-CategoryIcons-v1_50
+  - first:
+      213: 6238431179543071412
+    second: OpenBins-And-CategoryIcons-v1_51
+  - first:
+      213: -2911849639074348472
+    second: OpenBins-And-CategoryIcons-v1_52
+  - first:
+      213: 8081187608726017888
+    second: OpenBins-And-CategoryIcons-v1_53
+  - first:
+      213: -4159893434403244237
+    second: OpenBins-And-CategoryIcons-v1_54
+  - first:
+      213: -3886445029986731255
+    second: OpenBins-And-CategoryIcons-v1_55
+  - first:
+      213: -8730468558267975254
+    second: OpenBins-And-CategoryIcons-v1_56
+  - first:
+      213: 2423832936871483685
+    second: OpenBins-And-CategoryIcons-v1_57
+  - first:
+      213: -4431359757726396366
+    second: OpenBins-And-CategoryIcons-v1_58
+  - first:
+      213: -6338395744607178133
+    second: OpenBins-And-CategoryIcons-v1_59
+  - first:
+      213: 3769876774033350290
+    second: OpenBins-And-CategoryIcons-v1_60
+  - first:
+      213: -691487485568258349
+    second: OpenBins-And-CategoryIcons-v1_61
+  - first:
+      213: 6294212214683755365
+    second: OpenBins-And-CategoryIcons-v1_62
+  - first:
+      213: -3058183788442870561
+    second: OpenBins-And-CategoryIcons-v1_63
+  - first:
+      213: 6532234884137203573
+    second: OpenBins-And-CategoryIcons-v1_64
+  - first:
+      213: -3968299772134971381
+    second: OpenBins-And-CategoryIcons-v1_65
+  - first:
+      213: 5454306900950172768
+    second: OpenBins-And-CategoryIcons-v1_66
+  - first:
+      213: -8580633866892702514
+    second: OpenBins-And-CategoryIcons-v1_67
+  - first:
+      213: 2539949632010349899
+    second: OpenBins-And-CategoryIcons-v1_68
+  - first:
+      213: 45915790469599683
+    second: OpenBins-And-CategoryIcons-v1_69
+  - first:
+      213: -7491025026031376852
+    second: OpenBins-And-CategoryIcons-v1_70
+  - first:
+      213: 8877286746767230755
+    second: OpenBins-And-CategoryIcons-v1_71
+  - first:
+      213: 8918077985460778550
+    second: OpenBins-And-CategoryIcons-v1_72
+  - first:
+      213: -5605282615425375560
+    second: OpenBins-And-CategoryIcons-v1_73
+  - first:
+      213: 4341907472918639438
+    second: OpenBins-And-CategoryIcons-v1_74
+  - first:
+      213: -3145344155642389428
+    second: OpenBins-And-CategoryIcons-v1_75
+  - first:
+      213: 1102446221772457488
+    second: OpenBins-And-CategoryIcons-v1_76
+  - first:
+      213: -1761576674847108472
+    second: OpenBins-And-CategoryIcons-v1_77
+  - first:
+      213: -7025310081389916403
+    second: OpenBins-And-CategoryIcons-v1_78
+  - first:
+      213: 5651233107101403489
+    second: OpenBins-And-CategoryIcons-v1_79
+  - first:
+      213: 2084813476576136260
+    second: OpenBins-And-CategoryIcons-v1_80
+  - first:
+      213: 6339980423791059321
+    second: OpenBins-And-CategoryIcons-v1_81
+  - first:
+      213: 922929826631656874
+    second: OpenBins-And-CategoryIcons-v1_82
+  - first:
+      213: -5119271476223678350
+    second: OpenBins-And-CategoryIcons-v1_83
+  - first:
+      213: 1814015049921315103
+    second: OpenBins-And-CategoryIcons-v1_84
+  - first:
+      213: -267222080513317855
+    second: OpenBins-And-CategoryIcons-v1_85
+  - first:
+      213: 3130029366376887320
+    second: OpenBins-And-CategoryIcons-v1_86
+  - first:
+      213: 4492375466028543462
+    second: OpenBins-And-CategoryIcons-v1_87
+  - first:
+      213: -940683497048963116
+    second: OpenBins-And-CategoryIcons-v1_88
+  - first:
+      213: -7794089571897637370
+    second: OpenBins-And-CategoryIcons-v1_89
+  - first:
+      213: 7629121124867278842
+    second: OpenBins-And-CategoryIcons-v1_90
+  - first:
+      213: -687757138627634529
+    second: OpenBins-And-CategoryIcons-v1_91
+  - first:
+      213: 3004450888139941327
+    second: OpenBins-And-CategoryIcons-v1_92
+  - first:
+      213: 4485199653814650721
+    second: OpenBins-And-CategoryIcons-v1_93
+  - first:
+      213: 3051398938281165561
+    second: OpenBins-And-CategoryIcons-v1_94
+  - first:
+      213: 7052499916234264415
+    second: OpenBins-And-CategoryIcons-v1_95
+  - first:
+      213: 1499276840780301591
+    second: OpenBins-And-CategoryIcons-v1_96
+  - first:
+      213: 3969654386460122374
+    second: OpenBins-And-CategoryIcons-v1_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.140625}
+  spritePixelsToUnits: 640
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 943
+        width: 173
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c866f43633cfb20800000000000000
+      internalID: 3169464739388886081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 927
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5bb95d28029d9d0800000000000000
+      internalID: -2749130351231388187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 977
+        width: 51
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6691b88eaa396bff0800000000000000
+      internalID: -20666786021435034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 929
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106ccbcdd578f8f0800000000000000
+      internalID: -506525362611789800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_4
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 991
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4b15b82b64c5220800000000000000
+      internalID: 2475931627802440949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_5
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 935
+        width: 191
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3676815eba3f94220800000000000000
+      internalID: 2470773790197966691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_6
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 919
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e82eeea1dd1009b0800000000000000
+      internalID: -5116056390272669471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_7
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 947
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534d5515f04af29c0800000000000000
+      internalID: -3949757962484591563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_8
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 905
+        width: 51
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d168c355b078a0890800000000000000
+      internalID: -7491026547432978915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_9
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 943
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c55e448bf0b2370800000000000000
+      internalID: 8298744022464552074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 891
+        width: 151
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2ecc53a5ad5b70800000000000000
+      internalID: 8889443360554495578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 645
+        width: 373
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecea2fa0d3654df30800000000000000
+      internalID: 4599395939628789454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 943
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ed3df021eeff130800000000000000
+      internalID: 3602859988262051377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 886
+        width: 57
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33daf558d3495920800000000000000
+      internalID: 2979487224916792127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_14
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 653
+        width: 385
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2021cff82761b6860800000000000000
+      internalID: 7524132283750289922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_15
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 892
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6af3261015bbee0800000000000000
+      internalID: -1244311805652654373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_16
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 899
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e0d0254a8de5450800000000000000
+      internalID: 6079534747259571715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 927
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355bd06e65584c010800000000000000
+      internalID: 1208237208315475283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 921
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce2c543c6b5e0a10800000000000000
+      internalID: 1877538614953127617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 661
+        width: 335
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78de49cfeabe4de0800000000000000
+      internalID: -1346933699499861893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_20
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 895
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924440fc8530479d0800000000000000
+      internalID: -2777591390215584727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 913
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dbaa9483b5ecbc0800000000000000
+      internalID: -3760968341495562904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 907
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d30ff50430f38f0800000000000000
+      internalID: -558724253748282008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 872
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e5d3d39a650b170800000000000000
+      internalID: 8192143007063825962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 881
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2f4771d8dc094c0800000000000000
+      internalID: -4282697239761718566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_25
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 881
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef51eaca13d0c8aa0800000000000000
+      internalID: -6157532083520662018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_26
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 645
+        width: 237
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f62df3a15105aa0800000000000000
+      internalID: -6174411886640861330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_27
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 897
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e9f6d8fc61bde10800000000000000
+      internalID: 2223395921724415522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_28
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 893
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07440941ac3c6a490800000000000000
+      internalID: -7735280037266439056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_29
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 867
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faa25846f9460a80800000000000000
+      internalID: -8501025924491072778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_30
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 871
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffc3efdd50b67690800000000000000
+      internalID: -7604697003533807631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_31
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 850
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67afa3855dc7ab20800000000000000
+      internalID: 3145708631906821996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_32
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 845
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd7792f992697870800000000000000
+      internalID: 8681078170072874440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_33
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 703
+        width: 65
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0bf68d2c6a3a1d0800000000000000
+      internalID: -3340643142793711452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_34
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 815
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2c6ef80602856f0800000000000000
+      internalID: -695770543325527377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_35
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 825
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e07af1be2dd95ad0800000000000000
+      internalID: -2712894107889798936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_36
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 845
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ee7df4b8866ddd0800000000000000
+      internalID: -2461665198762103139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_37
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 751
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7149201fb1800320800000000000000
+      internalID: 2522158448937353596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_38
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 137
+        width: 365
+        height: 495
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb6234e86f110f10800000000000000
+      internalID: 2234101425518046202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_39
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 369
+        height: 638
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b2e0135cb2200e0800000000000000
+      internalID: -2305231933328708730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_40
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 401
+        height: 639
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf35751e852643840800000000000000
+      internalID: 5202891603397006331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_41
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 0
+        width: 371
+        height: 644
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a701cfb2a7fad00800000000000000
+      internalID: 986141172748548755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_42
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 629
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d10a7ea58945e9c0800000000000000
+      internalID: -3898629063912586792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_43
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 471
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2145ae8391d348450800000000000000
+      internalID: 6090059774650110994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_44
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 135
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e7048ce03947cf0800000000000000
+      internalID: -255417587154780525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_45
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 117
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5f28f77e94022d0800000000000000
+      internalID: -3305560867864382039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_46
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 83
+        width: 73
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3586954aefc31d0800000000000000
+      internalID: -3369538439351872583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_47
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 109
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cc91fea9acd4320800000000000000
+      internalID: 2543912131319417920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_48
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 59
+        width: 75
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93438f24ece0cdd00800000000000000
+      internalID: 998689496419021881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_49
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 57
+        width: 51
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83213874205c915b0800000000000000
+      internalID: -5397066064846450120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_50
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 95
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed609c6f5da7c6d30800000000000000
+      internalID: 4426047593185347294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_51
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 111
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bac26cea1c539650800000000000000
+      internalID: 6238431179543071412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_52
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 107
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842cf9f4e280797d0800000000000000
+      internalID: -2911849639074348472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_53
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 99
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067176d6055262070800000000000000
+      internalID: 8081187608726017888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_54
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 19
+        width: 39
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3373ae226f61546c0800000000000000
+      internalID: -4159893434403244237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_55
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 83
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bfe8426d2901ac0800000000000000
+      internalID: -3886445029986731255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_56
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 95
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa978bd2a1527d680800000000000000
+      internalID: -8730468558267975254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_57
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 90
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529dd1dc63f23a120800000000000000
+      internalID: 2423832936871483685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_58
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 65
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d1c857c5a082c0800000000000000
+      internalID: -4431359757726396366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_59
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 51
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6277dc07ae7908a0800000000000000
+      internalID: -6338395744607178133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_60
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 63
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ed04bc3fa415430800000000000000
+      internalID: 3769876774033350290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_61
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 51
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de6318abc75766f0800000000000000
+      internalID: -691487485568258349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_62
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 79
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563662d39a8895750800000000000000
+      internalID: 6294212214683755365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_63
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 57
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc11002c062f85d0800000000000000
+      internalID: -3058183788442870561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_64
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 57
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577b962940927aa50800000000000000
+      internalID: 6532234884137203573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_65
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 51
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08a1a7d164cde8c0800000000000000
+      internalID: -3968299772134971381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_66
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 67
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064c81f6a3791bb40800000000000000
+      internalID: 5454306900950172768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_67
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 66
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc8c20d5f67be880800000000000000
+      internalID: -8580633866892702514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_68
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 65
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d6c5babb6bf3320800000000000000
+      internalID: 2539949632010349899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_69
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 61
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1958c0b2023a000800000000000000
+      internalID: 45915790469599683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_70
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 53
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26a6df8d688a0890800000000000000
+      internalID: -7491025026031376852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_71
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 46
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32708562345723b70800000000000000
+      internalID: 8877286746767230755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_72
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 59
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636fe928da063cb70800000000000000
+      internalID: 8918077985460778550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_73
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 55
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2e5e9c8290632b0800000000000000
+      internalID: -5605282615425375560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_74
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 13
+        width: 51
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43fdea97dd814c30800000000000000
+      internalID: 4341907472918639438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_75
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 32
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c959ab72e7954d0800000000000000
+      internalID: -3145344155642389428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_76
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 45
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01608b86ffcac4f00800000000000000
+      internalID: 1102446221772457488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_77
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 29
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882df13f85f9d87e0800000000000000
+      internalID: -1761576674847108472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_78
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 11
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f88c1e3b5118e90800000000000000
+      internalID: -7025310081389916403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_79
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 27
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169c4b3c1963d6e40800000000000000
+      internalID: 5651233107101403489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_80
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 31
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c8446afcebeec10800000000000000
+      internalID: 2084813476576136260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_81
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 33
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9712ff2da922cf750800000000000000
+      internalID: 6339980423791059321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_82
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 39
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa52ef499c7eecc00800000000000000
+      internalID: 922929826631656874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 150
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278e5e627b1b4f8b0800000000000000
+      internalID: -5119271476223678350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_84
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 31
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11c5cba31dac2910800000000000000
+      internalID: 1814015049921315103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_85
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 27
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124ecdefee2aa4cf0800000000000000
+      internalID: -267222080513317855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_86
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 31
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8147f670029107b20800000000000000
+      internalID: 3130029366376887320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_87
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 15
+        width: 46
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edaf4a4faf185e30800000000000000
+      internalID: 4492375466028543462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_88
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 26
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d70358e75502f2f0800000000000000
+      internalID: -940683497048963116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_89
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606077744d4d5d390800000000000000
+      internalID: -7794089571897637370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_90
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 15
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af784240e3510e960800000000000000
+      internalID: 7629121124867278842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_91
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 15
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a5c5cb6889476f0800000000000000
+      internalID: -687757138627634529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_92
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 7
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc520bc1a24f1b920800000000000000
+      internalID: 3004450888139941327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_93
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 0
+        width: 51
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167c3505251ae3e30800000000000000
+      internalID: 4485199653814650721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_94
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 0
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2c048da2fb85a20800000000000000
+      internalID: 3051398938281165561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_95
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 75
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f8d9dde438fd160800000000000000
+      internalID: 7052499916234264415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_96
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 7
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7150eaad7508ec410800000000000000
+      internalID: 1499276840780301591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenBins-And-CategoryIcons-v1_97
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 0
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dd602e1ab071730800000000000000
+      internalID: 3969654386460122374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OpenBins-And-CategoryIcons-v1_0: 3169464739388886081
+      OpenBins-And-CategoryIcons-v1_1: -2749130351231388187
+      OpenBins-And-CategoryIcons-v1_10: 8889443360554495578
+      OpenBins-And-CategoryIcons-v1_11: 4599395939628789454
+      OpenBins-And-CategoryIcons-v1_12: 3602859988262051377
+      OpenBins-And-CategoryIcons-v1_13: 2979487224916792127
+      OpenBins-And-CategoryIcons-v1_14: 7524132283750289922
+      OpenBins-And-CategoryIcons-v1_15: -1244311805652654373
+      OpenBins-And-CategoryIcons-v1_16: 6079534747259571715
+      OpenBins-And-CategoryIcons-v1_17: 1208237208315475283
+      OpenBins-And-CategoryIcons-v1_18: 1877538614953127617
+      OpenBins-And-CategoryIcons-v1_19: -1346933699499861893
+      OpenBins-And-CategoryIcons-v1_2: -20666786021435034
+      OpenBins-And-CategoryIcons-v1_20: -2777591390215584727
+      OpenBins-And-CategoryIcons-v1_21: -3760968341495562904
+      OpenBins-And-CategoryIcons-v1_22: -558724253748282008
+      OpenBins-And-CategoryIcons-v1_23: 8192143007063825962
+      OpenBins-And-CategoryIcons-v1_24: -4282697239761718566
+      OpenBins-And-CategoryIcons-v1_25: -6157532083520662018
+      OpenBins-And-CategoryIcons-v1_26: -6174411886640861330
+      OpenBins-And-CategoryIcons-v1_27: 2223395921724415522
+      OpenBins-And-CategoryIcons-v1_28: -7735280037266439056
+      OpenBins-And-CategoryIcons-v1_29: -8501025924491072778
+      OpenBins-And-CategoryIcons-v1_3: -506525362611789800
+      OpenBins-And-CategoryIcons-v1_30: -7604697003533807631
+      OpenBins-And-CategoryIcons-v1_31: 3145708631906821996
+      OpenBins-And-CategoryIcons-v1_32: 8681078170072874440
+      OpenBins-And-CategoryIcons-v1_33: -3340643142793711452
+      OpenBins-And-CategoryIcons-v1_34: -695770543325527377
+      OpenBins-And-CategoryIcons-v1_35: -2712894107889798936
+      OpenBins-And-CategoryIcons-v1_36: -2461665198762103139
+      OpenBins-And-CategoryIcons-v1_37: 2522158448937353596
+      OpenBins-And-CategoryIcons-v1_38: 2234101425518046202
+      OpenBins-And-CategoryIcons-v1_39: -2305231933328708730
+      OpenBins-And-CategoryIcons-v1_4: 2475931627802440949
+      OpenBins-And-CategoryIcons-v1_40: 5202891603397006331
+      OpenBins-And-CategoryIcons-v1_41: 986141172748548755
+      OpenBins-And-CategoryIcons-v1_42: -3898629063912586792
+      OpenBins-And-CategoryIcons-v1_43: 6090059774650110994
+      OpenBins-And-CategoryIcons-v1_44: -255417587154780525
+      OpenBins-And-CategoryIcons-v1_45: -3305560867864382039
+      OpenBins-And-CategoryIcons-v1_46: -3369538439351872583
+      OpenBins-And-CategoryIcons-v1_47: 2543912131319417920
+      OpenBins-And-CategoryIcons-v1_48: 998689496419021881
+      OpenBins-And-CategoryIcons-v1_49: -5397066064846450120
+      OpenBins-And-CategoryIcons-v1_5: 2470773790197966691
+      OpenBins-And-CategoryIcons-v1_50: 4426047593185347294
+      OpenBins-And-CategoryIcons-v1_51: 6238431179543071412
+      OpenBins-And-CategoryIcons-v1_52: -2911849639074348472
+      OpenBins-And-CategoryIcons-v1_53: 8081187608726017888
+      OpenBins-And-CategoryIcons-v1_54: -4159893434403244237
+      OpenBins-And-CategoryIcons-v1_55: -3886445029986731255
+      OpenBins-And-CategoryIcons-v1_56: -8730468558267975254
+      OpenBins-And-CategoryIcons-v1_57: 2423832936871483685
+      OpenBins-And-CategoryIcons-v1_58: -4431359757726396366
+      OpenBins-And-CategoryIcons-v1_59: -6338395744607178133
+      OpenBins-And-CategoryIcons-v1_6: -5116056390272669471
+      OpenBins-And-CategoryIcons-v1_60: 3769876774033350290
+      OpenBins-And-CategoryIcons-v1_61: -691487485568258349
+      OpenBins-And-CategoryIcons-v1_62: 6294212214683755365
+      OpenBins-And-CategoryIcons-v1_63: -3058183788442870561
+      OpenBins-And-CategoryIcons-v1_64: 6532234884137203573
+      OpenBins-And-CategoryIcons-v1_65: -3968299772134971381
+      OpenBins-And-CategoryIcons-v1_66: 5454306900950172768
+      OpenBins-And-CategoryIcons-v1_67: -8580633866892702514
+      OpenBins-And-CategoryIcons-v1_68: 2539949632010349899
+      OpenBins-And-CategoryIcons-v1_69: 45915790469599683
+      OpenBins-And-CategoryIcons-v1_7: -3949757962484591563
+      OpenBins-And-CategoryIcons-v1_70: -7491025026031376852
+      OpenBins-And-CategoryIcons-v1_71: 8877286746767230755
+      OpenBins-And-CategoryIcons-v1_72: 8918077985460778550
+      OpenBins-And-CategoryIcons-v1_73: -5605282615425375560
+      OpenBins-And-CategoryIcons-v1_74: 4341907472918639438
+      OpenBins-And-CategoryIcons-v1_75: -3145344155642389428
+      OpenBins-And-CategoryIcons-v1_76: 1102446221772457488
+      OpenBins-And-CategoryIcons-v1_77: -1761576674847108472
+      OpenBins-And-CategoryIcons-v1_78: -7025310081389916403
+      OpenBins-And-CategoryIcons-v1_79: 5651233107101403489
+      OpenBins-And-CategoryIcons-v1_8: -7491026547432978915
+      OpenBins-And-CategoryIcons-v1_80: 2084813476576136260
+      OpenBins-And-CategoryIcons-v1_81: 6339980423791059321
+      OpenBins-And-CategoryIcons-v1_82: 922929826631656874
+      OpenBins-And-CategoryIcons-v1_83: -5119271476223678350
+      OpenBins-And-CategoryIcons-v1_84: 1814015049921315103
+      OpenBins-And-CategoryIcons-v1_85: -267222080513317855
+      OpenBins-And-CategoryIcons-v1_86: 3130029366376887320
+      OpenBins-And-CategoryIcons-v1_87: 4492375466028543462
+      OpenBins-And-CategoryIcons-v1_88: -940683497048963116
+      OpenBins-And-CategoryIcons-v1_89: -7794089571897637370
+      OpenBins-And-CategoryIcons-v1_9: 8298744022464552074
+      OpenBins-And-CategoryIcons-v1_90: 7629121124867278842
+      OpenBins-And-CategoryIcons-v1_91: -687757138627634529
+      OpenBins-And-CategoryIcons-v1_92: 3004450888139941327
+      OpenBins-And-CategoryIcons-v1_93: 4485199653814650721
+      OpenBins-And-CategoryIcons-v1_94: 3051398938281165561
+      OpenBins-And-CategoryIcons-v1_95: 7052499916234264415
+      OpenBins-And-CategoryIcons-v1_96: 1499276840780301591
+      OpenBins-And-CategoryIcons-v1_97: 3969654386460122374
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

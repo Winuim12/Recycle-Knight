@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 34fd281e07ef4764c9cf363f88698f33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2940371002446813080
+    second: Fence-Components-v1_0
+  - first:
+      213: -8869109173897465820
+    second: Fence-Components-v1_1
+  - first:
+      213: -1293233401916985264
+    second: Fence-Components-v1_2
+  - first:
+      213: 2260285003887017629
+    second: Fence-Components-v1_3
+  - first:
+      213: -6040116725470796170
+    second: Fence-Components-v1_4
+  - first:
+      213: 2991595828404648575
+    second: Fence-Components-v1_5
+  - first:
+      213: 6897934168048167511
+    second: Fence-Components-v1_6
+  - first:
+      213: -6947809964156429051
+    second: Fence-Components-v1_7
+  - first:
+      213: 2203971255768376094
+    second: Fence-Components-v1_8
+  - first:
+      213: -86197068559532648
+    second: Fence-Components-v1_9
+  - first:
+      213: -5508874922298542632
+    second: Fence-Components-v1_10
+  - first:
+      213: 2799784872927788822
+    second: Fence-Components-v1_11
+  - first:
+      213: 3452516686628215923
+    second: Fence-Components-v1_12
+  - first:
+      213: 373654366619488735
+    second: Fence-Components-v1_13
+  - first:
+      213: 8920499498610718592
+    second: Fence-Components-v1_14
+  - first:
+      213: 8394480218030072228
+    second: Fence-Components-v1_15
+  - first:
+      213: 430984783525934944
+    second: Fence-Components-v1_16
+  - first:
+      213: 426497149665223403
+    second: Fence-Components-v1_17
+  - first:
+      213: -386195667887863159
+    second: Fence-Components-v1_18
+  - first:
+      213: 5226978405945095790
+    second: Fence-Components-v1_19
+  - first:
+      213: 5585051739354402943
+    second: Fence-Components-v1_20
+  - first:
+      213: -1581434065234750302
+    second: Fence-Components-v1_21
+  - first:
+      213: -2061090840765403033
+    second: Fence-Components-v1_22
+  - first:
+      213: -4717041190750535570
+    second: Fence-Components-v1_23
+  - first:
+      213: 8688754980537008091
+    second: Fence-Components-v1_24
+  - first:
+      213: -6616177326449398295
+    second: Fence-Components-v1_25
+  - first:
+      213: -829452700706322414
+    second: Fence-Components-v1_26
+  - first:
+      213: -1004110882130154833
+    second: Fence-Components-v1_27
+  - first:
+      213: -1748257092531815226
+    second: Fence-Components-v1_28
+  - first:
+      213: 7675700747110561754
+    second: Fence-Components-v1_29
+  - first:
+      213: 6848909175903617865
+    second: Fence-Components-v1_30
+  - first:
+      213: 5577026529631232412
+    second: Fence-Components-v1_31
+  - first:
+      213: -8023926920611217381
+    second: Fence-Components-v1_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fence-Components-v1_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 359
+        width: 713
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89793b419db4ec820800000000000000
+      internalID: 2940371002446813080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 945
+        width: 175
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420fea762389ae480800000000000000
+      internalID: -8869109173897465820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_2
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 961
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0507113a2138d0ee0800000000000000
+      internalID: -1293233401916985264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_3
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 958
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ef3db4c352e5f10800000000000000
+      internalID: 2260285003887017629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 530
+        width: 56
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676ea6017d13d2ca0800000000000000
+      internalID: -6040116725470796170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 311
+        width: 191
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a79974e88448920800000000000000
+      internalID: 2991595828404648575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 541
+        width: 259
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a6a8a34926abf50800000000000000
+      internalID: 6897934168048167511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_7
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 926
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d598f06ab649f90800000000000000
+      internalID: -6947809964156429051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_8
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 903
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13ee331e24169e10800000000000000
+      internalID: 2203971255768376094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_9
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 881
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d34db0934cdcef0800000000000000
+      internalID: -86197068559532648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_10
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 605
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d57658027b8c83b0800000000000000
+      internalID: -5508874922298542632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_11
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 467
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f7f5e0285dad620800000000000000
+      internalID: 2799784872927788822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_12
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 23
+        width: 55
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c559f52adc9ef20800000000000000
+      internalID: 3452516686628215923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 30
+        width: 105
+        height: 469
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d02faaac7f2500800000000000000
+      internalID: 373654366619488735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_14
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 439
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087fdb9f70bfbcb70800000000000000
+      internalID: 8920499498610718592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_15
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 430
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1e9bd484f2f7470800000000000000
+      internalID: 8394480218030072228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_16
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 411
+        width: 51
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06779ad806a2bf500800000000000000
+      internalID: 430984783525934944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_17
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 439
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2238fd5e83be500800000000000000
+      internalID: 426497149665223403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_18
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 415
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98acfb11615f3aaf0800000000000000
+      internalID: -386195667887863159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_19
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 405
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66befe9a25f98840800000000000000
+      internalID: 5226978405945095790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_20
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 405
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70956057f6128d40800000000000000
+      internalID: 5585051739354402943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_21
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 399
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a41bf1b81e9d0ae0800000000000000
+      internalID: -1581434065234750302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_22
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 398
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760fd5aecc88563e0800000000000000
+      internalID: -2061090840765403033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_23
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 399
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60cd6a6704b98eb0800000000000000
+      internalID: -4717041190750535570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 227
+        width: 73
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf705bae98a49870800000000000000
+      internalID: 8688754980537008091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 705
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed6dfd86cd9e24a0800000000000000
+      internalID: -6616177326449398295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_26
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 199
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2184960d9213d74f0800000000000000
+      internalID: -829452700706322414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_27
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 207
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa2783097ea012f0800000000000000
+      internalID: -1004110882130154833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_28
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 191
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc759fdf61fcb7e0800000000000000
+      internalID: -1748257092531815226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_29
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 66
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7b9b17921958a60800000000000000
+      internalID: 7675700747110561754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_30
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 79
+        width: 61
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94306a0cb963c0f50800000000000000
+      internalID: 6848909175903617865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 99
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9169919414956d40800000000000000
+      internalID: 5577026529631232412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fence-Components-v1_32
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 63
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1046417af845a090800000000000000
+      internalID: -8023926920611217381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fence-Components-v1_0: 2940371002446813080
+      Fence-Components-v1_1: -8869109173897465820
+      Fence-Components-v1_10: -5508874922298542632
+      Fence-Components-v1_11: 2799784872927788822
+      Fence-Components-v1_12: 3452516686628215923
+      Fence-Components-v1_13: 373654366619488735
+      Fence-Components-v1_14: 8920499498610718592
+      Fence-Components-v1_15: 8394480218030072228
+      Fence-Components-v1_16: 430984783525934944
+      Fence-Components-v1_17: 426497149665223403
+      Fence-Components-v1_18: -386195667887863159
+      Fence-Components-v1_19: 5226978405945095790
+      Fence-Components-v1_2: -1293233401916985264
+      Fence-Components-v1_20: 5585051739354402943
+      Fence-Components-v1_21: -1581434065234750302
+      Fence-Components-v1_22: -2061090840765403033
+      Fence-Components-v1_23: -4717041190750535570
+      Fence-Components-v1_24: 8688754980537008091
+      Fence-Components-v1_25: -6616177326449398295
+      Fence-Components-v1_26: -829452700706322414
+      Fence-Components-v1_27: -1004110882130154833
+      Fence-Components-v1_28: -1748257092531815226
+      Fence-Components-v1_29: 7675700747110561754
+      Fence-Components-v1_3: 2260285003887017629
+      Fence-Components-v1_30: 6848909175903617865
+      Fence-Components-v1_31: 5577026529631232412
+      Fence-Components-v1_32: -8023926920611217381
+      Fence-Components-v1_4: -6040116725470796170
+      Fence-Components-v1_5: 2991595828404648575
+      Fence-Components-v1_6: 6897934168048167511
+      Fence-Components-v1_7: -6947809964156429051
+      Fence-Components-v1_8: 2203971255768376094
+      Fence-Components-v1_9: -86197068559532648
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

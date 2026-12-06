@@ -1,0 +1,1742 @@
+fileFormatVersion: 2
+guid: beec6588abbadb64098d50e30f6577c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2010676339707454527
+    second: Crafting-Components-v1_0
+  - first:
+      213: 8592192898726653649
+    second: Crafting-Components-v1_1
+  - first:
+      213: -627674923547663081
+    second: Crafting-Components-v1_2
+  - first:
+      213: -2097191318936747846
+    second: Crafting-Components-v1_3
+  - first:
+      213: 4177875547671860601
+    second: Crafting-Components-v1_4
+  - first:
+      213: 3061869011046205028
+    second: Crafting-Components-v1_5
+  - first:
+      213: 2244903748334568549
+    second: Crafting-Components-v1_6
+  - first:
+      213: -2843665435022937623
+    second: Crafting-Components-v1_7
+  - first:
+      213: 8991715020567141738
+    second: Crafting-Components-v1_8
+  - first:
+      213: 402726653186958647
+    second: Crafting-Components-v1_9
+  - first:
+      213: 4044848981791974884
+    second: Crafting-Components-v1_10
+  - first:
+      213: -1486288689844023399
+    second: Crafting-Components-v1_11
+  - first:
+      213: -5162782615649801100
+    second: Crafting-Components-v1_12
+  - first:
+      213: 8454335539858245144
+    second: Crafting-Components-v1_13
+  - first:
+      213: -376891418750316197
+    second: Crafting-Components-v1_14
+  - first:
+      213: 8143430401701834795
+    second: Crafting-Components-v1_15
+  - first:
+      213: 6815932332129155356
+    second: Crafting-Components-v1_16
+  - first:
+      213: 4975348995165915424
+    second: Crafting-Components-v1_17
+  - first:
+      213: 2541400834182869440
+    second: Crafting-Components-v1_18
+  - first:
+      213: -3959318446263211396
+    second: Crafting-Components-v1_19
+  - first:
+      213: 4778831919134845014
+    second: Crafting-Components-v1_20
+  - first:
+      213: 644193528419194866
+    second: Crafting-Components-v1_21
+  - first:
+      213: 7232684104709385159
+    second: Crafting-Components-v1_22
+  - first:
+      213: 278966810921905215
+    second: Crafting-Components-v1_23
+  - first:
+      213: -6386478668954725523
+    second: Crafting-Components-v1_24
+  - first:
+      213: -8955468811295475641
+    second: Crafting-Components-v1_25
+  - first:
+      213: 7587503911858933327
+    second: Crafting-Components-v1_26
+  - first:
+      213: -5136021529023268512
+    second: Crafting-Components-v1_27
+  - first:
+      213: 3106168669856957367
+    second: Crafting-Components-v1_28
+  - first:
+      213: 7137186652992231213
+    second: Crafting-Components-v1_29
+  - first:
+      213: 845792726985600078
+    second: Crafting-Components-v1_30
+  - first:
+      213: -8661309095394003791
+    second: Crafting-Components-v1_31
+  - first:
+      213: -6818946702670637423
+    second: Crafting-Components-v1_32
+  - first:
+      213: 3006429102702818482
+    second: Crafting-Components-v1_33
+  - first:
+      213: 580629631207553655
+    second: Crafting-Components-v1_34
+  - first:
+      213: -3180063967954578816
+    second: Crafting-Components-v1_35
+  - first:
+      213: -7590383806770132546
+    second: Crafting-Components-v1_36
+  - first:
+      213: -8935321538152130236
+    second: Crafting-Components-v1_37
+  - first:
+      213: 3800353643349764101
+    second: Crafting-Components-v1_38
+  - first:
+      213: -3886828974336291598
+    second: Crafting-Components-v1_39
+  - first:
+      213: -7196023047756886589
+    second: Crafting-Components-v1_40
+  - first:
+      213: -6759704610211262226
+    second: Crafting-Components-v1_41
+  - first:
+      213: -7607248201813260186
+    second: Crafting-Components-v1_42
+  - first:
+      213: 5540120396887643377
+    second: Crafting-Components-v1_43
+  - first:
+      213: 7373648388783307128
+    second: Crafting-Components-v1_44
+  - first:
+      213: 4621497571590661473
+    second: Crafting-Components-v1_45
+  - first:
+      213: -7876821363434716984
+    second: Crafting-Components-v1_46
+  - first:
+      213: 5365221125260971896
+    second: Crafting-Components-v1_47
+  - first:
+      213: -1776130350121207742
+    second: Crafting-Components-v1_48
+  - first:
+      213: 6210342587791094272
+    second: Crafting-Components-v1_49
+  - first:
+      213: 631566789212884135
+    second: Crafting-Components-v1_50
+  - first:
+      213: 115232511254533753
+    second: Crafting-Components-v1_51
+  - first:
+      213: 3289470064276237760
+    second: Crafting-Components-v1_52
+  - first:
+      213: 1277068181938029748
+    second: Crafting-Components-v1_53
+  - first:
+      213: 7553380971291188298
+    second: Crafting-Components-v1_54
+  - first:
+      213: -8159849110549354522
+    second: Crafting-Components-v1_55
+  - first:
+      213: -6831312473078945364
+    second: Crafting-Components-v1_56
+  - first:
+      213: -9197734247486865473
+    second: Crafting-Components-v1_57
+  - first:
+      213: 127594924252315358
+    second: Crafting-Components-v1_58
+  - first:
+      213: 4773560976955825376
+    second: Crafting-Components-v1_59
+  - first:
+      213: -5647475154885655328
+    second: Crafting-Components-v1_60
+  - first:
+      213: 8599220365014693167
+    second: Crafting-Components-v1_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crafting-Components-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 985
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34ab8a5a7b57eb10800000000000000
+      internalID: 2010676339707454527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de6c320be99d3770800000000000000
+      internalID: 8592192898726653649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715658b8bfc0a47f0800000000000000
+      internalID: -627674923547663081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 243
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab00eb85b9745e2e0800000000000000
+      internalID: -2097191318936747846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_4
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 323
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97595cedcabcaf930800000000000000
+      internalID: 4177875547671860601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_5
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 326
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4668f20a4a1fd7a20800000000000000
+      internalID: 3061869011046205028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_6
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 305
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564cc6aa010872f10800000000000000
+      internalID: 2244903748334568549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_7
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 271
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1b66d6a554988d0800000000000000
+      internalID: -2843665435022937623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 319
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dd27acb2df8cc70800000000000000
+      internalID: 8991715020567141738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_9
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 306
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7356ac0e1c5c69500800000000000000
+      internalID: 402726653186958647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_10
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 0
+        width: 333
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5afc9e7b0322830800000000000000
+      internalID: 4044848981791974884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 23
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f8a20bf44af5be0800000000000000
+      internalID: -1486288689844023399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_12
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ca1ad809c1a58b0800000000000000
+      internalID: -5162782615649801100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_13
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 17
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81606396165d35570800000000000000
+      internalID: 8454335539858245144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_14
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 346
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b519e72604305caf0800000000000000
+      internalID: -376891418750316197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_15
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 239
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20fd8afdc6430170800000000000000
+      internalID: 8143430401701834795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_16
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 227
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1978adf75e079e50800000000000000
+      internalID: 6815932332129155356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_17
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 247
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0290672fc8dfb0540800000000000000
+      internalID: 4975348995165915424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_18
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 325
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1f951089ed44320800000000000000
+      internalID: 2541400834182869440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_19
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 291
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a64d9b9dcad09c0800000000000000
+      internalID: -3959318446263211396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_20
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 265
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658a455af42d15240800000000000000
+      internalID: 4778831919134845014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_21
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 265
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7180cd992a0f800800000000000000
+      internalID: 644193528419194866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_22
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 209
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb21d17fd7af5460800000000000000
+      internalID: 7232684104709385159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_23
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 257
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3caf1526d61fd300800000000000000
+      internalID: 278966810921905215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_24
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 231
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d631853dc7bae57a0800000000000000
+      internalID: -6386478668954725523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_25
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 274
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748b4a17098c7b380800000000000000
+      internalID: -8955468811295475641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_26
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 321
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e0d368b9a3c4960800000000000000
+      internalID: 7587503911858933327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_27
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 190
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0693fc391af29b8b0800000000000000
+      internalID: -5136021529023268512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_28
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 182
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b38543b2f35b1b20800000000000000
+      internalID: 3106168669856957367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_29
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 165
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27d24b42716c0360800000000000000
+      internalID: 7137186652992231213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_30
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 190
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ce595010cdcbb00800000000000000
+      internalID: 845792726985600078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_31
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 311
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b43e2f6449dcc780800000000000000
+      internalID: -8661309095394003791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_32
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 140
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196defc2a1c3e51a0800000000000000
+      internalID: -6818946702670637423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_33
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 241
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b47ff4175bf8b920800000000000000
+      internalID: 3006429102702818482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_34
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 255
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a3132c29fce0800800000000000000
+      internalID: 580629631207553655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_35
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 229
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0825c0b7ba42ed3d0800000000000000
+      internalID: -3180063967954578816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_36
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 265
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9c690b42a89a690800000000000000
+      internalID: -7590383806770132546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_37
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 180
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4499b84076c5ff380800000000000000
+      internalID: -8935321538152130236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_38
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 321
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50869b4e0819db430800000000000000
+      internalID: 3800353643349764101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_39
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 160
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc4df124a53f0ac0800000000000000
+      internalID: -3886828974336291598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_40
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 146
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd4dea0a27922c90800000000000000
+      internalID: -7196023047756886589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_41
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 239
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee099c1b874b032a0800000000000000
+      internalID: -6759704610211262226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_42
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 176
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66801bcb010ad6690800000000000000
+      internalID: -7607248201813260186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_43
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 0
+        width: 814
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4526de52672ec40800000000000000
+      internalID: 5540120396887643377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_44
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 33
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8797f007426745660800000000000000
+      internalID: 7373648388783307128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_45
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 71
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165edfc3e8bd22040800000000000000
+      internalID: 4621497571590661473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_46
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 29
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0044104b8efa290800000000000000
+      internalID: -7876821363434716984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_47
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 25
+        width: 295
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f0a90ff28157a40800000000000000
+      internalID: 5365221125260971896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_48
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 283
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2483c3e5bdae957e0800000000000000
+      internalID: -1776130350121207742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_49
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 247
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002b4c60ea19f2650800000000000000
+      internalID: 6210342587791094272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_50
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 241
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acc7fa06a6c3c800800000000000000
+      internalID: 631566789212884135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_51
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 213
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97617e3cb53699100800000000000000
+      internalID: 115232511254533753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_52
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 178
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd6778589b86ad20800000000000000
+      internalID: 3289470064276237760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_53
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 193
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4ce5acebe09b110800000000000000
+      internalID: 1277068181938029748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_54
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 231
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c910f49fff2d860800000000000000
+      internalID: 7553380971291188298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_55
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 279
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e72be8777462ce80800000000000000
+      internalID: -8159849110549354522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_56
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 110
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca92f64ef7d4231a0800000000000000
+      internalID: -6831312473078945364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_57
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 199
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfb9100f651b5080800000000000000
+      internalID: -9197734247486865473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_58
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 255
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edeb33758ee45c100800000000000000
+      internalID: 127594924252315358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_59
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 286
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec5e19ca681f3240800000000000000
+      internalID: 4773560976955825376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_60
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 339
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4423ba44320a1b0800000000000000
+      internalID: -5647475154885655328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crafting-Components-v1_61
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 304
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2571028c51965770800000000000000
+      internalID: 8599220365014693167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crafting-Components-v1_0: 2010676339707454527
+      Crafting-Components-v1_1: 8592192898726653649
+      Crafting-Components-v1_10: 4044848981791974884
+      Crafting-Components-v1_11: -1486288689844023399
+      Crafting-Components-v1_12: -5162782615649801100
+      Crafting-Components-v1_13: 8454335539858245144
+      Crafting-Components-v1_14: -376891418750316197
+      Crafting-Components-v1_15: 8143430401701834795
+      Crafting-Components-v1_16: 6815932332129155356
+      Crafting-Components-v1_17: 4975348995165915424
+      Crafting-Components-v1_18: 2541400834182869440
+      Crafting-Components-v1_19: -3959318446263211396
+      Crafting-Components-v1_2: -627674923547663081
+      Crafting-Components-v1_20: 4778831919134845014
+      Crafting-Components-v1_21: 644193528419194866
+      Crafting-Components-v1_22: 7232684104709385159
+      Crafting-Components-v1_23: 278966810921905215
+      Crafting-Components-v1_24: -6386478668954725523
+      Crafting-Components-v1_25: -8955468811295475641
+      Crafting-Components-v1_26: 7587503911858933327
+      Crafting-Components-v1_27: -5136021529023268512
+      Crafting-Components-v1_28: 3106168669856957367
+      Crafting-Components-v1_29: 7137186652992231213
+      Crafting-Components-v1_3: -2097191318936747846
+      Crafting-Components-v1_30: 845792726985600078
+      Crafting-Components-v1_31: -8661309095394003791
+      Crafting-Components-v1_32: -6818946702670637423
+      Crafting-Components-v1_33: 3006429102702818482
+      Crafting-Components-v1_34: 580629631207553655
+      Crafting-Components-v1_35: -3180063967954578816
+      Crafting-Components-v1_36: -7590383806770132546
+      Crafting-Components-v1_37: -8935321538152130236
+      Crafting-Components-v1_38: 3800353643349764101
+      Crafting-Components-v1_39: -3886828974336291598
+      Crafting-Components-v1_4: 4177875547671860601
+      Crafting-Components-v1_40: -7196023047756886589
+      Crafting-Components-v1_41: -6759704610211262226
+      Crafting-Components-v1_42: -7607248201813260186
+      Crafting-Components-v1_43: 5540120396887643377
+      Crafting-Components-v1_44: 7373648388783307128
+      Crafting-Components-v1_45: 4621497571590661473
+      Crafting-Components-v1_46: -7876821363434716984
+      Crafting-Components-v1_47: 5365221125260971896
+      Crafting-Components-v1_48: -1776130350121207742
+      Crafting-Components-v1_49: 6210342587791094272
+      Crafting-Components-v1_5: 3061869011046205028
+      Crafting-Components-v1_50: 631566789212884135
+      Crafting-Components-v1_51: 115232511254533753
+      Crafting-Components-v1_52: 3289470064276237760
+      Crafting-Components-v1_53: 1277068181938029748
+      Crafting-Components-v1_54: 7553380971291188298
+      Crafting-Components-v1_55: -8159849110549354522
+      Crafting-Components-v1_56: -6831312473078945364
+      Crafting-Components-v1_57: -9197734247486865473
+      Crafting-Components-v1_58: 127594924252315358
+      Crafting-Components-v1_59: 4773560976955825376
+      Crafting-Components-v1_6: 2244903748334568549
+      Crafting-Components-v1_60: -5647475154885655328
+      Crafting-Components-v1_61: 8599220365014693167
+      Crafting-Components-v1_7: -2843665435022937623
+      Crafting-Components-v1_8: 8991715020567141738
+      Crafting-Components-v1_9: 402726653186958647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

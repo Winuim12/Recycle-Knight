@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 247196c0437abf444bbe4a3794de71ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3447881826646411218
+    second: FittedLegs_0
+  - first:
+      213: -5602258351630148405
+    second: FittedLegs_1
+  - first:
+      213: 316666547860669612
+    second: FittedLegs_2
+  - first:
+      213: 2972903118234022403
+    second: FittedLegs_3
+  - first:
+      213: 4734736164883102117
+    second: FittedLegs_4
+  - first:
+      213: 7044005598426462448
+    second: FittedLegs_5
+  - first:
+      213: 8383830382882552265
+    second: FittedLegs_6
+  - first:
+      213: -6364843791642102099
+    second: FittedLegs_7
+  - first:
+      213: -7120874278646034416
+    second: FittedLegs_8
+  - first:
+      213: -323117117267036631
+    second: FittedLegs_9
+  - first:
+      213: -1425527764684254213
+    second: FittedLegs_10
+  - first:
+      213: 6526202549609256838
+    second: FittedLegs_11
+  - first:
+      213: -5033569711065963530
+    second: FittedLegs_12
+  - first:
+      213: 5506759210052608405
+    second: FittedLegs_13
+  - first:
+      213: 1161384867753910290
+    second: FittedLegs_14
+  - first:
+      213: 3699119656958240177
+    second: FittedLegs_15
+  - first:
+      213: 3676228430390541822
+    second: FittedLegs_16
+  - first:
+      213: -6809283346284046558
+    second: FittedLegs_17
+  - first:
+      213: 4390500212142941646
+    second: FittedLegs_18
+  - first:
+      213: 1593828491257558146
+    second: FittedLegs_19
+  - first:
+      213: -5903673070687110186
+    second: FittedLegs_20
+  - first:
+      213: -8922008088057264869
+    second: FittedLegs_21
+  - first:
+      213: -8464573587103258726
+    second: FittedLegs_22
+  - first:
+      213: 2274173257780039849
+    second: FittedLegs_23
+  - first:
+      213: 2609184378179983784
+    second: FittedLegs_24
+  - first:
+      213: 2612507713771731453
+    second: FittedLegs_25
+  - first:
+      213: 7006631615352069713
+    second: FittedLegs_26
+  - first:
+      213: -6582799248909778784
+    second: FittedLegs_27
+  - first:
+      213: 1900071876844287393
+    second: FittedLegs_28
+  - first:
+      213: -7349674633191476838
+    second: FittedLegs_29
+  - first:
+      213: 258190134782922896
+    second: FittedLegs_30
+  - first:
+      213: -1281911090994233930
+    second: FittedLegs_31
+  - first:
+      213: 6347309443178925225
+    second: FittedLegs_32
+  - first:
+      213: 8227868005153627542
+    second: FittedLegs_33
+  - first:
+      213: 5481150257101929059
+    second: FittedLegs_34
+  - first:
+      213: -2895012604679640579
+    second: FittedLegs_35
+  - first:
+      213: -1852030660094545323
+    second: FittedLegs_36
+  - first:
+      213: 6584270709080751846
+    second: FittedLegs_37
+  - first:
+      213: -1427610270296515256
+    second: FittedLegs_38
+  - first:
+      213: -4822278763300213661
+    second: FittedLegs_39
+  - first:
+      213: -4345011222466047610
+    second: FittedLegs_40
+  - first:
+      213: 9073961088172797647
+    second: FittedLegs_41
+  - first:
+      213: -3477068017634723132
+    second: FittedLegs_42
+  - first:
+      213: 7909459275489808418
+    second: FittedLegs_43
+  - first:
+      213: 2311086472539037564
+    second: FittedLegs_44
+  - first:
+      213: -6663823996822307441
+    second: FittedLegs_45
+  - first:
+      213: -5733420142523895149
+    second: FittedLegs_46
+  - first:
+      213: -7252826377838145219
+    second: FittedLegs_47
+  - first:
+      213: 5210773717887281642
+    second: FittedLegs_48
+  - first:
+      213: -710710563138885800
+    second: FittedLegs_49
+  - first:
+      213: 2836710232282103272
+    second: FittedLegs_50
+  - first:
+      213: 690470135207938220
+    second: FittedLegs_51
+  - first:
+      213: 2693100541330677373
+    second: FittedLegs_52
+  - first:
+      213: 3410760284450097811
+    second: FittedLegs_53
+  - first:
+      213: 7846478885668696867
+    second: FittedLegs_54
+  - first:
+      213: 6114152265022361576
+    second: FittedLegs_55
+  - first:
+      213: -3855331768307538559
+    second: FittedLegs_56
+  - first:
+      213: 3280169504559703457
+    second: FittedLegs_57
+  - first:
+      213: -2449700167468062771
+    second: FittedLegs_58
+  - first:
+      213: -7991657662054668336
+    second: FittedLegs_59
+  - first:
+      213: 1258813791575696706
+    second: FittedLegs_60
+  - first:
+      213: -2455514895700484946
+    second: FittedLegs_61
+  - first:
+      213: 816631516829157386
+    second: FittedLegs_62
+  - first:
+      213: 1969610377126490659
+    second: FittedLegs_63
+  - first:
+      213: 7288943998658196845
+    second: FittedLegs_64
+  - first:
+      213: -8786583450026750336
+    second: FittedLegs_65
+  - first:
+      213: -4370886991740833994
+    second: FittedLegs_66
+  - first:
+      213: -912113814440900630
+    second: FittedLegs_67
+  - first:
+      213: -9117157368858112730
+    second: FittedLegs_68
+  - first:
+      213: -8918619001161410767
+    second: FittedLegs_69
+  - first:
+      213: -3199456403675589854
+    second: FittedLegs_70
+  - first:
+      213: -8414988883268509048
+    second: FittedLegs_71
+  - first:
+      213: -1409782387549177466
+    second: FittedLegs_72
+  - first:
+      213: 6155332381099018723
+    second: FittedLegs_73
+  - first:
+      213: -6974186859909282674
+    second: FittedLegs_74
+  - first:
+      213: -4069370505616713163
+    second: FittedLegs_75
+  - first:
+      213: 6592191945876595159
+    second: FittedLegs_76
+  - first:
+      213: -912921359381520152
+    second: FittedLegs_77
+  - first:
+      213: 7982453034060011634
+    second: FittedLegs_78
+  - first:
+      213: 5731599291525109269
+    second: FittedLegs_79
+  - first:
+      213: -7177846480092506112
+    second: FittedLegs_80
+  - first:
+      213: 8326834577885780190
+    second: FittedLegs_81
+  - first:
+      213: 8512294366204675870
+    second: FittedLegs_82
+  - first:
+      213: 2293656606058666562
+    second: FittedLegs_83
+  - first:
+      213: -7139383799794835479
+    second: FittedLegs_84
+  - first:
+      213: -4632126878810980206
+    second: FittedLegs_85
+  - first:
+      213: -5442447655693626546
+    second: FittedLegs_86
+  - first:
+      213: 7933300166217519490
+    second: FittedLegs_87
+  - first:
+      213: -1826393138858167934
+    second: FittedLegs_88
+  - first:
+      213: -2954298523001565975
+    second: FittedLegs_89
+  - first:
+      213: -1806001500464599620
+    second: FittedLegs_90
+  - first:
+      213: -424149971048302716
+    second: FittedLegs_91
+  - first:
+      213: -4218847812352581071
+    second: FittedLegs_92
+  - first:
+      213: 484571231061453461
+    second: FittedLegs_93
+  - first:
+      213: -3062151413128714418
+    second: FittedLegs_94
+  - first:
+      213: 3676162487274995912
+    second: FittedLegs_95
+  - first:
+      213: -2673350220208440497
+    second: FittedLegs_96
+  - first:
+      213: -4199242166495041911
+    second: FittedLegs_97
+  - first:
+      213: -4207837379975730837
+    second: FittedLegs_98
+  - first:
+      213: -8205363040132985367
+    second: FittedLegs_99
+  - first:
+      213: -385671934728104569
+    second: FittedLegs_100
+  - first:
+      213: -5045910352089876015
+    second: FittedLegs_101
+  - first:
+      213: 4490129684997967845
+    second: FittedLegs_102
+  - first:
+      213: 1510747029367235436
+    second: FittedLegs_103
+  - first:
+      213: 6639633294134629130
+    second: FittedLegs_104
+  - first:
+      213: -4829646253382931860
+    second: FittedLegs_105
+  - first:
+      213: -17920820839246318
+    second: FittedLegs_106
+  - first:
+      213: 1244641099598531405
+    second: FittedLegs_107
+  - first:
+      213: -2775915031518444515
+    second: FittedLegs_108
+  - first:
+      213: -6163706507516877862
+    second: FittedLegs_109
+  - first:
+      213: -8523870687216725363
+    second: FittedLegs_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FittedLegs_0_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1313
+        width: 266
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc38452cda3a96940b8cb7183f0866e2
+      internalID: -103682598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_0_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1001
+        width: 214
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20fd3274562e4e418010bf9e4f1e1cf
+      internalID: -1137364852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_0_2
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 693
+        width: 206
+        height: 251
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e740b47f9bd9c43adf36c78c5cdc66
+      internalID: -1501600880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_0_3
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 397
+        width: 282
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab120a808f07476459a3a9338de8b039
+      internalID: 1244542451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_0_4
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 65
+        width: 206
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f59ecdd406dcc40bb25b9292c9ccbd
+      internalID: 498466905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_1_0
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1313
+        width: 243
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9691f32038168f4c9822ac8c5799b36
+      internalID: 321064876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_1_1
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 999
+        width: 214
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b5746685e8d1743945b89154b6a165
+      internalID: 916321338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_1_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 696
+        width: 214
+        height: 247
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab6560253d7d4c4c9555e421e49dccd
+      internalID: 984329709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_1_3
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 388
+        width: 234
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff4d00ed63168c24483c9f56e697179b
+      internalID: 1900712239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_1_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 75
+        width: 212
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf4ba5eef6d17fd428d6dfcdfa5f3bb5
+      internalID: -1776027474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_2_0
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1311
+        width: 141
+        height: 237
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12c198c60f9b17c469063fc1251b12ef
+      internalID: 1039904177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_2_1
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 997
+        width: 254
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763c53c310ba1554da5f0a433cfe9a10
+      internalID: 909945360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_2_2
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 688
+        width: 271
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c037c29ac7709c740a6bba364c8e27ee
+      internalID: 359312388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_2_3
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 394
+        width: 299
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2a09cfb3ff26148bf60e6608d2b635
+      internalID: 617536100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FittedLegs_2_4
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 65
+        width: 254
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 651324163888cde42b26643b97af6630
+      internalID: 1261599094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 05ec8c7194e57b240b189cb1358e9193
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FittedLegs_0_0: -103682598
+      FittedLegs_0_1: -1137364852
+      FittedLegs_0_2: -1501600880
+      FittedLegs_0_3: 1244542451
+      FittedLegs_0_4: 498466905
+      FittedLegs_1_0: 321064876
+      FittedLegs_1_1: 916321338
+      FittedLegs_1_2: 984329709
+      FittedLegs_1_3: 1900712239
+      FittedLegs_1_4: -1776027474
+      FittedLegs_2_0: 1039904177
+      FittedLegs_2_1: 909945360
+      FittedLegs_2_2: 359312388
+      FittedLegs_2_3: 617536100
+      FittedLegs_2_4: 1261599094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

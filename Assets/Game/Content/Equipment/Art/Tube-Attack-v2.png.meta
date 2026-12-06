@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 5472bd9014406b74e8247945f7918a18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2555101595401769582
+    second: Tube-Attack-v2_0
+  - first:
+      213: 7995612629819635060
+    second: Tube-Attack-v2_1
+  - first:
+      213: 2729349947299787359
+    second: Tube-Attack-v2_2
+  - first:
+      213: -3100039635426550032
+    second: Tube-Attack-v2_3
+  - first:
+      213: -4345521076212300167
+    second: Tube-Attack-v2_4
+  - first:
+      213: 951611488660945567
+    second: Tube-Attack-v2_5
+  - first:
+      213: 6627915302225112606
+    second: Tube-Attack-v2_6
+  - first:
+      213: 2496255279192380098
+    second: Tube-Attack-v2_7
+  - first:
+      213: 4415087182379748846
+    second: Tube-Attack-v2_8
+  - first:
+      213: -60399384080911186
+    second: Tube-Attack-v2_9
+  - first:
+      213: 7778809665597931980
+    second: Tube-Attack-v2_10
+  - first:
+      213: -1974784255921327135
+    second: Tube-Attack-v2_11
+  - first:
+      213: -5642415208528525310
+    second: Tube-Attack-v2_12
+  - first:
+      213: -5916748737253826616
+    second: Tube-Attack-v2_13
+  - first:
+      213: 8390856312729721248
+    second: Tube-Attack-v2_14
+  - first:
+      213: 5124272016093190468
+    second: Tube-Attack-v2_15
+  - first:
+      213: -7326594494287273843
+    second: Tube-Attack-v2_16
+  - first:
+      213: 8323764921393448877
+    second: Tube-Attack-v2_17
+  - first:
+      213: -6254075837884694912
+    second: Tube-Attack-v2_18
+  - first:
+      213: -2302760012040062957
+    second: Tube-Attack-v2_19
+  - first:
+      213: 6599373730312694044
+    second: Tube-Attack-v2_20
+  - first:
+      213: -7886368601797326516
+    second: Tube-Attack-v2_21
+  - first:
+      213: -5834012397448553083
+    second: Tube-Attack-v2_22
+  - first:
+      213: 560885856686877571
+    second: Tube-Attack-v2_23
+  - first:
+      213: -6999818076722248601
+    second: Tube-Attack-v2_24
+  - first:
+      213: 3483145083363563414
+    second: Tube-Attack-v2_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tube-Attack-v2_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 686
+        width: 327
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d2b01f2a47a8cd0800000000000000
+      internalID: -2555101595401769582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1019
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475b602035f16fe60800000000000000
+      internalID: 7995612629819635060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_2
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1019
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f88cf05990e520800000000000000
+      internalID: 2729349947299787359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_3
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 673
+        width: 347
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fed4c450627af4d0800000000000000
+      internalID: -3100039635426550032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_4
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 736
+        width: 303
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9768460da9b91b3c0800000000000000
+      internalID: -4345521076212300167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_5
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1019
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9af0d96b9dc43d00800000000000000
+      internalID: 951611488660945567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_6
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1028
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ee086e9d51bfb50800000000000000
+      internalID: 6627915302225112606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_7
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 688
+        width: 319
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c294f063fa74a220800000000000000
+      internalID: 2496255279192380098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_8
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1006
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed0026766a854d30800000000000000
+      internalID: 4415087182379748846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_9
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 890
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea47437841b692ff0800000000000000
+      internalID: -60399384080911186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_10
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 729
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1075d4d22e3fb60800000000000000
+      internalID: 7778809665597931980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 295
+        width: 323
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e376cd9e282894e0800000000000000
+      internalID: -1974784255921327135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_12
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 678
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208456c334d12b1b0800000000000000
+      internalID: -5642415208528525310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_13
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 684
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf9eba2f5c73eda0800000000000000
+      internalID: -5916748737253826616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_14
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 266
+        width: 341
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a959991c5f427470800000000000000
+      internalID: 8390856312729721248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 672
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44995b3cf321d1740800000000000000
+      internalID: 5124272016093190468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_16
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 357
+        width: 343
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80acaa1025b25a90800000000000000
+      internalID: -7326594494287273843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_17
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 380
+        width: 303
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da783854814f38370800000000000000
+      internalID: 8323764921393448877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_18
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 422
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e7784392f0539a0800000000000000
+      internalID: -6254075837884694912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_19
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 23
+        width: 321
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318b06738f3fa00e0800000000000000
+      internalID: -2302760012040062957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_20
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 325
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c192557517fa59b50800000000000000
+      internalID: 6599373730312694044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_21
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 21
+        width: 303
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49831a5a8dfd8290800000000000000
+      internalID: -7886368601797326516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_22
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 295
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d9ada62ac690fa0800000000000000
+      internalID: -5834012397448553083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_23
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 0
+        width: 381
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bac5707baa8c700800000000000000
+      internalID: 560885856686877571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_24
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 82
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764cc9cbb86abde90800000000000000
+      internalID: -6999818076722248601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tube-Attack-v2_25
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 84
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6979803bffd965030800000000000000
+      internalID: 3483145083363563414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tube-Attack-v2_0: -2555101595401769582
+      Tube-Attack-v2_1: 7995612629819635060
+      Tube-Attack-v2_10: 7778809665597931980
+      Tube-Attack-v2_11: -1974784255921327135
+      Tube-Attack-v2_12: -5642415208528525310
+      Tube-Attack-v2_13: -5916748737253826616
+      Tube-Attack-v2_14: 8390856312729721248
+      Tube-Attack-v2_15: 5124272016093190468
+      Tube-Attack-v2_16: -7326594494287273843
+      Tube-Attack-v2_17: 8323764921393448877
+      Tube-Attack-v2_18: -6254075837884694912
+      Tube-Attack-v2_19: -2302760012040062957
+      Tube-Attack-v2_2: 2729349947299787359
+      Tube-Attack-v2_20: 6599373730312694044
+      Tube-Attack-v2_21: -7886368601797326516
+      Tube-Attack-v2_22: -5834012397448553083
+      Tube-Attack-v2_23: 560885856686877571
+      Tube-Attack-v2_24: -6999818076722248601
+      Tube-Attack-v2_25: 3483145083363563414
+      Tube-Attack-v2_3: -3100039635426550032
+      Tube-Attack-v2_4: -4345521076212300167
+      Tube-Attack-v2_5: 951611488660945567
+      Tube-Attack-v2_6: 6627915302225112606
+      Tube-Attack-v2_7: 2496255279192380098
+      Tube-Attack-v2_8: 4415087182379748846
+      Tube-Attack-v2_9: -60399384080911186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

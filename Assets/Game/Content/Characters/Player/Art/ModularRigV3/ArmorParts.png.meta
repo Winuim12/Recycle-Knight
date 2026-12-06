@@ -1,0 +1,664 @@
+fileFormatVersion: 2
+guid: 0b23d1bf81f90d44e91615caae4f78f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -63390464284359037
+    second: ArmorParts_0
+  - first:
+      213: -8621222226319264557
+    second: ArmorParts_1
+  - first:
+      213: -6148135670079844014
+    second: ArmorParts_2
+  - first:
+      213: 1254032031738065911
+    second: ArmorParts_3
+  - first:
+      213: 5142020643778429357
+    second: ArmorParts_4
+  - first:
+      213: -7449031131874305452
+    second: ArmorParts_5
+  - first:
+      213: 6567020524144742097
+    second: ArmorParts_6
+  - first:
+      213: -6203233286819827368
+    second: ArmorParts_7
+  - first:
+      213: 3604330927773627371
+    second: ArmorParts_8
+  - first:
+      213: -4716158244600515429
+    second: ArmorParts_9
+  - first:
+      213: 2333258890493312280
+    second: ArmorParts_10
+  - first:
+      213: 2119527226459707276
+    second: ArmorParts_11
+  - first:
+      213: 130367862692710338
+    second: ArmorParts_12
+  - first:
+      213: -3817567288634053333
+    second: ArmorParts_13
+  - first:
+      213: 1596981171753642639
+    second: ArmorParts_14
+  - first:
+      213: -3893659354398514292
+    second: ArmorParts_15
+  - first:
+      213: -2346847374045156978
+    second: ArmorParts_16
+  - first:
+      213: 3698190008786726871
+    second: ArmorParts_17
+  - first:
+      213: -5365650088400596151
+    second: ArmorParts_18
+  - first:
+      213: 8421733503373191634
+    second: ArmorParts_19
+  - first:
+      213: -8444441329317795019
+    second: ArmorParts_20
+  - first:
+      213: -3029467919509846497
+    second: ArmorParts_21
+  - first:
+      213: 610234479112278877
+    second: ArmorParts_22
+  - first:
+      213: -7562003567971467959
+    second: ArmorParts_23
+  - first:
+      213: -4217767594419488133
+    second: ArmorParts_24
+  - first:
+      213: -5035087417168629007
+    second: ArmorParts_25
+  - first:
+      213: -7237579090630609201
+    second: ArmorParts_26
+  - first:
+      213: 4432972010311606713
+    second: ArmorParts_27
+  - first:
+      213: -7215721622128195778
+    second: ArmorParts_28
+  - first:
+      213: -7053216638844928783
+    second: ArmorParts_29
+  - first:
+      213: -8286621617685376903
+    second: ArmorParts_30
+  - first:
+      213: -4912014706727593147
+    second: ArmorParts_31
+  - first:
+      213: 3292316851167648133
+    second: ArmorParts_32
+  - first:
+      213: -4992522964438543673
+    second: ArmorParts_33
+  - first:
+      213: -2560832849575843331
+    second: ArmorParts_34
+  - first:
+      213: 8884604182691059168
+    second: ArmorParts_35
+  - first:
+      213: 4973177375443284501
+    second: ArmorParts_36
+  - first:
+      213: -8905578989699569130
+    second: ArmorParts_37
+  - first:
+      213: -3315587631408683571
+    second: ArmorParts_38
+  - first:
+      213: 6671719364896002955
+    second: ArmorParts_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Armor_0_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1283
+        width: 257
+        height: 233
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bddb55f7c2aff74eb4421839f14e011
+      internalID: 1621506371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_0_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1026
+        width: 242
+        height: 228
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83cfaf8132febb048af54e9f90fcd2c0
+      internalID: 2093492258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_0_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 790
+        width: 246
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11a736ee1d89df4aac97448ffd942a3
+      internalID: 347803679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_0_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 526
+        width: 247
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7330160c1e93ad548b5733931fa1f3f7
+      internalID: -1483891805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_0_4
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 315
+        width: 284
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9723414b4e7d6f846add580987892181
+      internalID: 61310103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_0_5
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 35
+        width: 259
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af26b3bcbb2496b44962bb56673b32ea
+      internalID: -1293551845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_0
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1280
+        width: 243
+        height: 237
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261a6c5cae85458458dd487ac3fed7dd
+      internalID: 473720813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1026
+        width: 233
+        height: 228
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8138f0e6b3113e478693740c0a89661
+      internalID: -186344745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_2
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 790
+        width: 240
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdef9e8f47b97e04b8ef5252839bf7a2
+      internalID: -1649647444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 526
+        width: 239
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999b278a4e67dc64db8993ca1c6231db
+      internalID: 2050969361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_4
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 319
+        width: 260
+        height: 207
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da093ce41c7528d41afa892de388cdc7
+      internalID: 1109913355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_1_5
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 40
+        width: 249
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4754533635ca824cb4e343583d33ce9
+      internalID: -371800323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_0
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1269
+        width: 244
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94d5efaa9732d834a8bccdc7741d3f13
+      internalID: -1547345127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_1
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1027
+        width: 193
+        height: 226
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58fe007d57a259544854e68ba42193e5
+      internalID: -2144648726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 783
+        width: 230
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b2904def864e647a73a17fe6bc360b
+      internalID: 885235702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_3
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 526
+        width: 197
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f963429c9557c43b70d7c59316d304
+      internalID: 179109396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_4
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 311
+        width: 235
+        height: 215
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9648eb169683c4545b364a74249b6134
+      internalID: 504550183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Armor_2_5
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 37
+        width: 227
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 267f89b883225aa419924f895414ffe2
+      internalID: -1179585526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 12e4e2adb72174d4a8efdbe8a089b15c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Armor_0_0: 1621506371
+      Armor_0_1: 2093492258
+      Armor_0_2: 347803679
+      Armor_0_3: -1483891805
+      Armor_0_4: 61310103
+      Armor_0_5: -1293551845
+      Armor_1_0: 473720813
+      Armor_1_1: -186344745
+      Armor_1_2: -1649647444
+      Armor_1_3: 2050969361
+      Armor_1_4: 1109913355
+      Armor_1_5: -371800323
+      Armor_2_0: -1547345127
+      Armor_2_1: -2144648726
+      Armor_2_2: 885235702
+      Armor_2_3: 179109396
+      Armor_2_4: 504550183
+      Armor_2_5: -1179585526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

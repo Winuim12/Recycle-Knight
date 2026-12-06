@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: f1a162f5d9b074d4997dd8abcc71a497
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6886739137460246094
+    second: Campus-shelter-v1_0
+  - first:
+      213: -9134096088385531686
+    second: Campus-shelter-v1_1
+  - first:
+      213: 511999822671505883
+    second: Campus-shelter-v1_2
+  - first:
+      213: 5302971476649349360
+    second: Campus-shelter-v1_3
+  - first:
+      213: -760470248028076902
+    second: Campus-shelter-v1_4
+  - first:
+      213: -2796493693247918212
+    second: Campus-shelter-v1_5
+  - first:
+      213: -1772494717035153739
+    second: Campus-shelter-v1_6
+  - first:
+      213: 7336794224664439220
+    second: Campus-shelter-v1_7
+  - first:
+      213: 6535275215218942925
+    second: Campus-shelter-v1_8
+  - first:
+      213: 2517809785344842023
+    second: Campus-shelter-v1_9
+  - first:
+      213: 2542796470396455506
+    second: Campus-shelter-v1_10
+  - first:
+      213: 1452639895279612752
+    second: Campus-shelter-v1_11
+  - first:
+      213: -8712953334092041164
+    second: Campus-shelter-v1_12
+  - first:
+      213: 3492274524912049237
+    second: Campus-shelter-v1_13
+  - first:
+      213: -5359323403047077505
+    second: Campus-shelter-v1_14
+  - first:
+      213: -4210528200488106184
+    second: Campus-shelter-v1_15
+  - first:
+      213: -6985618219162963443
+    second: Campus-shelter-v1_16
+  - first:
+      213: 662534361844954736
+    second: Campus-shelter-v1_17
+  - first:
+      213: 826666595078489093
+    second: Campus-shelter-v1_18
+  - first:
+      213: 3771676479107220655
+    second: Campus-shelter-v1_19
+  - first:
+      213: 8386288775765846030
+    second: Campus-shelter-v1_20
+  - first:
+      213: 3236725436966967392
+    second: Campus-shelter-v1_21
+  - first:
+      213: -825527171438841237
+    second: Campus-shelter-v1_22
+  - first:
+      213: -7510225498202875370
+    second: Campus-shelter-v1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.51972944, y: 0.06651635}
+  spritePixelsToUnits: 667.55554
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Campus-shelter-v1_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 806
+        height: 1742
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9e6e2fd336d60a0800000000000000
+      internalID: -6886739137460246094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1733
+        width: 163
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0de7b800c2d3180800000000000000
+      internalID: -9134096088385531686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_2
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1636
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9e563402dfa1700800000000000000
+      internalID: 511999822671505883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1386
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f096bf2670f79940800000000000000
+      internalID: 5302971476649349360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_4
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1362
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94880ca6544275f0800000000000000
+      internalID: -760470248028076902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_5
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1239
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f665d6dcbd039d0800000000000000
+      internalID: -2796493693247918212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_6
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1015
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6fcd82275d667e0800000000000000
+      internalID: -1772494717035153739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_7
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 932
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9e24fa97781d560800000000000000
+      internalID: 7336794224664439220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_8
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 936
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc32a80de26f1ba50800000000000000
+      internalID: 6535275215218942925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_9
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 790
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7295b7be8ae01f220800000000000000
+      internalID: 2517809785344842023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_10
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 761
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a0912eae3d94320800000000000000
+      internalID: 2542796470396455506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_11
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 754
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053b3b0d940d82410800000000000000
+      internalID: 1452639895279612752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_12
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 689
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43473e81b1f551780800000000000000
+      internalID: -8712953334092041164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_13
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 609
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c57837d2d077030800000000000000
+      internalID: 3492274524912049237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_14
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 532
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79f0f482cbdf95b0800000000000000
+      internalID: -5359323403047077505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 495
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8374425f8e23195c0800000000000000
+      internalID: -4210528200488106184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_16
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 259
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d027b46bd391e0f90800000000000000
+      internalID: -6985618219162963443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_17
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 227
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0763249ed7bc13900800000000000000
+      internalID: 662534361844954736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_18
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 183
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504c55b63e8e87b00800000000000000
+      internalID: 826666595078489093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 182
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4c1e846cfa75430800000000000000
+      internalID: 3771676479107220655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 120
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e086e578535126470800000000000000
+      internalID: 8386288775765846030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_21
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 88
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06813e1d2a82bec20800000000000000
+      internalID: 3236725436966967392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 21
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6274f159632b84f0800000000000000
+      internalID: -825527171438841237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campus-shelter-v1_23
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 17
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a598443b156c790800000000000000
+      internalID: -7510225498202875370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Campus-shelter-v1_0: -6886739137460246094
+      Campus-shelter-v1_1: -9134096088385531686
+      Campus-shelter-v1_10: 2542796470396455506
+      Campus-shelter-v1_11: 1452639895279612752
+      Campus-shelter-v1_12: -8712953334092041164
+      Campus-shelter-v1_13: 3492274524912049237
+      Campus-shelter-v1_14: -5359323403047077505
+      Campus-shelter-v1_15: -4210528200488106184
+      Campus-shelter-v1_16: -6985618219162963443
+      Campus-shelter-v1_17: 662534361844954736
+      Campus-shelter-v1_18: 826666595078489093
+      Campus-shelter-v1_19: 3771676479107220655
+      Campus-shelter-v1_2: 511999822671505883
+      Campus-shelter-v1_20: 8386288775765846030
+      Campus-shelter-v1_21: 3236725436966967392
+      Campus-shelter-v1_22: -825527171438841237
+      Campus-shelter-v1_23: -7510225498202875370
+      Campus-shelter-v1_3: 5302971476649349360
+      Campus-shelter-v1_4: -760470248028076902
+      Campus-shelter-v1_5: -2796493693247918212
+      Campus-shelter-v1_6: -1772494717035153739
+      Campus-shelter-v1_7: 7336794224664439220
+      Campus-shelter-v1_8: 6535275215218942925
+      Campus-shelter-v1_9: 2517809785344842023
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

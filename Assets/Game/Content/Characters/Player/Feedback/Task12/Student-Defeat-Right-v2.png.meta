@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: 4ec5f5bc05d61284f9c43a1de49c838a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8265109744495308946
+    second: Student-Defeat-Right-v2_0
+  - first:
+      213: 7295587908099899412
+    second: Student-Defeat-Right-v2_1
+  - first:
+      213: -6116454275685805932
+    second: Student-Defeat-Right-v2_2
+  - first:
+      213: -3200835084189456886
+    second: Student-Defeat-Right-v2_3
+  - first:
+      213: -447578452662719756
+    second: Student-Defeat-Right-v2_4
+  - first:
+      213: -3108308117930045168
+    second: Student-Defeat-Right-v2_5
+  - first:
+      213: 4950715768775241967
+    second: Student-Defeat-Right-v2_6
+  - first:
+      213: -5624143969286520510
+    second: Student-Defeat-Right-v2_7
+  - first:
+      213: -6274940890444755380
+    second: Student-Defeat-Right-v2_8
+  - first:
+      213: -7748957060396632157
+    second: Student-Defeat-Right-v2_9
+  - first:
+      213: 5212690065456696462
+    second: Student-Defeat-Right-v2_10
+  - first:
+      213: -1250303695117685610
+    second: Student-Defeat-Right-v2_11
+  - first:
+      213: -4680486570506038323
+    second: Student-Defeat-Right-v2_12
+  - first:
+      213: 392038849717593585
+    second: Student-Defeat-Right-v2_13
+  - first:
+      213: 6509936834102570160
+    second: Student-Defeat-Right-v2_14
+  - first:
+      213: 7567874603813079373
+    second: Student-Defeat-Right-v2_15
+  - first:
+      213: 1117553277239116719
+    second: Student-Defeat-Right-v2_16
+  - first:
+      213: 3812217727880662821
+    second: Student-Defeat-Right-v2_17
+  - first:
+      213: 3764985685440949234
+    second: Student-Defeat-Right-v2_18
+  - first:
+      213: 6575882643270405770
+    second: Student-Defeat-Right-v2_19
+  - first:
+      213: -135354015226627240
+    second: Student-Defeat-Right-v2_20
+  - first:
+      213: 8674066404075506155
+    second: Student-Defeat-Right-v2_21
+  - first:
+      213: 5926103838928953411
+    second: Student-Defeat-Right-v2_22
+  - first:
+      213: -5657579202196648321
+    second: Student-Defeat-Right-v2_23
+  - first:
+      213: -5140738745937954735
+    second: Student-Defeat-Right-v2_24
+  - first:
+      213: -7925768118409970754
+    second: Student-Defeat-Right-v2_25
+  - first:
+      213: 605255095027986994
+    second: Student-Defeat-Right-v2_26
+  - first:
+      213: -9151989321073459263
+    second: Student-Defeat-Right-v2_27
+  - first:
+      213: -4991028441597616388
+    second: Student-Defeat-Right-v2_28
+  - first:
+      213: 6156969360425633115
+    second: Student-Defeat-Right-v2_29
+  - first:
+      213: 1441510938596939202
+    second: Student-Defeat-Right-v2_30
+  - first:
+      213: 3339280908334712347
+    second: Student-Defeat-Right-v2_31
+  - first:
+      213: 4280868661702458212
+    second: Student-Defeat-Right-v2_32
+  - first:
+      213: 4695778223557098689
+    second: Student-Defeat-Right-v2_33
+  - first:
+      213: 3493575522856545987
+    second: Student-Defeat-Right-v2_34
+  - first:
+      213: 462257187530304359
+    second: Student-Defeat-Right-v2_35
+  - first:
+      213: -7404519183698106260
+    second: Student-Defeat-Right-v2_36
+  - first:
+      213: -5731415517055855115
+    second: Student-Defeat-Right-v2_37
+  - first:
+      213: -6084286138507957632
+    second: Student-Defeat-Right-v2_38
+  - first:
+      213: 4169395906484485576
+    second: Student-Defeat-Right-v2_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 255
+        width: 487
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fccb15a7e6c4d80800000000000000
+      internalID: -8265109744495308946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 929
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4100ee97c822f3560800000000000000
+      internalID: 7295587908099899412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_2
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 930
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49014dc1e3dfd1ba0800000000000000
+      internalID: -6116454275685805932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_3
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 953
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06a74e13795493d0800000000000000
+      internalID: -3200835084189456886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_4
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 221
+        width: 703
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa6be7c4c1e9c9f0800000000000000
+      internalID: -447578452662719756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_5
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 939
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011115a3c321dd4d0800000000000000
+      internalID: -3108308117930045168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_6
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 742
+        width: 163
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0f5cdf2c974b440800000000000000
+      internalID: 4950715768775241967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_7
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 926
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2418501abd603f1b0800000000000000
+      internalID: -5624143969286520510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_8
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 911
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e8776918eeae8a0800000000000000
+      internalID: -6274940890444755380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_9
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 863
+        width: 65
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7bd4bfb9c267490800000000000000
+      internalID: -7748957060396632157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_10
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 863
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c01cb1ff1375840800000000000000
+      internalID: 5212690065456696462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_11
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 257
+        width: 301
+        height: 579
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ce627e96706aee0800000000000000
+      internalID: -1250303695117685610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_12
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 833
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3500d23429b0fb0800000000000000
+      internalID: -4680486570506038323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5e197b14dc07500800000000000000
+      internalID: 392038849717593585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_14
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 502
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc2aea3f01f75a50800000000000000
+      internalID: 6509936834102570160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_15
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 513
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d498af81bdd760960800000000000000
+      internalID: 7567874603813079373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_16
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 576
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3496bd8c8528f00800000000000000
+      internalID: 1117553277239116719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_17
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 453
+        width: 99
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f06c453d7b7e430800000000000000
+      internalID: 3812217727880662821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_18
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 399
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb632d788aef3430800000000000000
+      internalID: 3764985685440949234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_19
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 385
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e0acc6c6a324b50800000000000000
+      internalID: 6575882643270405770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_20
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 407
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b7e738d302f1ef0800000000000000
+      internalID: -135354015226627240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_21
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 374
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be90215ff69706870800000000000000
+      internalID: 8674066404075506155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_22
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 365
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340607d2b00cd3250800000000000000
+      internalID: 5926103838928953411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_23
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 381
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e4e64d0bd3c71b0800000000000000
+      internalID: -5657579202196648321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_24
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 383
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158f74de85d68a8b0800000000000000
+      internalID: -5140738745937954735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_25
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 307
+        width: 43
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbbe0a83e3020290800000000000000
+      internalID: -7925768118409970754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 335
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23273a95d4c466800800000000000000
+      internalID: 605255095027986994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_27
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 341
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf7f39a33a9df080800000000000000
+      internalID: -9151989321073459263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_28
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 321
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfed3b2731e4cbab0800000000000000
+      internalID: -4991028441597616388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_29
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 347
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5542252303f17550800000000000000
+      internalID: 6156969360425633115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_30
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 335
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c519eaaf86410410800000000000000
+      internalID: 1441510938596939202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_31
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 337
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16c88a3b42875e20800000000000000
+      internalID: 3339280908334712347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_32
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 334
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b70e6ed53b86b30800000000000000
+      internalID: 4280868661702458212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 57
+        width: 362
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccb22f3a61ca2140800000000000000
+      internalID: 4695778223557098689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_34
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 272
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce2dd3ad6cab7030800000000000000
+      internalID: 3493575522856545987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_35
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 287
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b6d9186744a6600800000000000000
+      internalID: 462257187530304359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_36
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 301
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68eb13880ddd3990800000000000000
+      internalID: -7404519183698106260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_37
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 55
+        width: 471
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f559bd14fbe570b0800000000000000
+      internalID: -5731415517055855115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_38
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 193
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a66623ef5409ba0800000000000000
+      internalID: -6084286138507957632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Student-Defeat-Right-v2_39
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 33
+        width: 458
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdb9fd8c7bacd930800000000000000
+      internalID: 4169395906484485576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Student-Defeat-Right-v2_0: -8265109744495308946
+      Student-Defeat-Right-v2_1: 7295587908099899412
+      Student-Defeat-Right-v2_10: 5212690065456696462
+      Student-Defeat-Right-v2_11: -1250303695117685610
+      Student-Defeat-Right-v2_12: -4680486570506038323
+      Student-Defeat-Right-v2_13: 392038849717593585
+      Student-Defeat-Right-v2_14: 6509936834102570160
+      Student-Defeat-Right-v2_15: 7567874603813079373
+      Student-Defeat-Right-v2_16: 1117553277239116719
+      Student-Defeat-Right-v2_17: 3812217727880662821
+      Student-Defeat-Right-v2_18: 3764985685440949234
+      Student-Defeat-Right-v2_19: 6575882643270405770
+      Student-Defeat-Right-v2_2: -6116454275685805932
+      Student-Defeat-Right-v2_20: -135354015226627240
+      Student-Defeat-Right-v2_21: 8674066404075506155
+      Student-Defeat-Right-v2_22: 5926103838928953411
+      Student-Defeat-Right-v2_23: -5657579202196648321
+      Student-Defeat-Right-v2_24: -5140738745937954735
+      Student-Defeat-Right-v2_25: -7925768118409970754
+      Student-Defeat-Right-v2_26: 605255095027986994
+      Student-Defeat-Right-v2_27: -9151989321073459263
+      Student-Defeat-Right-v2_28: -4991028441597616388
+      Student-Defeat-Right-v2_29: 6156969360425633115
+      Student-Defeat-Right-v2_3: -3200835084189456886
+      Student-Defeat-Right-v2_30: 1441510938596939202
+      Student-Defeat-Right-v2_31: 3339280908334712347
+      Student-Defeat-Right-v2_32: 4280868661702458212
+      Student-Defeat-Right-v2_33: 4695778223557098689
+      Student-Defeat-Right-v2_34: 3493575522856545987
+      Student-Defeat-Right-v2_35: 462257187530304359
+      Student-Defeat-Right-v2_36: -7404519183698106260
+      Student-Defeat-Right-v2_37: -5731415517055855115
+      Student-Defeat-Right-v2_38: -6084286138507957632
+      Student-Defeat-Right-v2_39: 4169395906484485576
+      Student-Defeat-Right-v2_4: -447578452662719756
+      Student-Defeat-Right-v2_5: -3108308117930045168
+      Student-Defeat-Right-v2_6: 4950715768775241967
+      Student-Defeat-Right-v2_7: -5624143969286520510
+      Student-Defeat-Right-v2_8: -6274940890444755380
+      Student-Defeat-Right-v2_9: -7748957060396632157
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 89d4657835b61be48a6008af2c503e3d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9130462272772198130
+    second: Scooter-Ride-v1_0
+  - first:
+      213: -7923045661015863112
+    second: Scooter-Ride-v1_1
+  - first:
+      213: -173193891891037149
+    second: Scooter-Ride-v1_2
+  - first:
+      213: 2855495692618419205
+    second: Scooter-Ride-v1_3
+  - first:
+      213: -3358645375694876386
+    second: Scooter-Ride-v1_4
+  - first:
+      213: 4923158028129008602
+    second: Scooter-Ride-v1_5
+  - first:
+      213: 4430173845958845926
+    second: Scooter-Ride-v1_6
+  - first:
+      213: -9087858260446013828
+    second: Scooter-Ride-v1_7
+  - first:
+      213: -699749161253822074
+    second: Scooter-Ride-v1_8
+  - first:
+      213: -6311765140621413009
+    second: Scooter-Ride-v1_9
+  - first:
+      213: -7658571248175291082
+    second: Scooter-Ride-v1_10
+  - first:
+      213: -4723584107686842290
+    second: Scooter-Ride-v1_11
+  - first:
+      213: 4069553358067527158
+    second: Scooter-Ride-v1_12
+  - first:
+      213: 2547798372192523572
+    second: Scooter-Ride-v1_13
+  - first:
+      213: 1543418398326451521
+    second: Scooter-Ride-v1_14
+  - first:
+      213: -4992230008093935871
+    second: Scooter-Ride-v1_15
+  - first:
+      213: -8585831374836339657
+    second: Scooter-Ride-v1_16
+  - first:
+      213: 7225120088555190137
+    second: Scooter-Ride-v1_17
+  - first:
+      213: -1639787873739398022
+    second: Scooter-Ride-v1_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 700
+        width: 309
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe41b3df0be5be70800000000000000
+      internalID: 9130462272772198130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 704
+        width: 311
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b013fb03ffab0290800000000000000
+      internalID: -7923045661015863112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 704
+        width: 393
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c319ca211b89df0800000000000000
+      internalID: -173193891891037149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 803
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ccd201432c0a720800000000000000
+      internalID: 2855495692618419205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 699
+        width: 313
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11d23f53d1b361d0800000000000000
+      internalID: -3358645375694876386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 359
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbfdbf7422925440800000000000000
+      internalID: 4923158028129008602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_6
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 686
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e56a9d04a32b7d30800000000000000
+      internalID: 4430173845958845926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 696
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c761409cf0171e180800000000000000
+      internalID: -9087858260446013828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_8
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 347
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681a69368ddf946f0800000000000000
+      internalID: -699749161253822074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 696
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f653197bb0b1868a0800000000000000
+      internalID: -6311765140621413009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_10
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 702
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635ed71d60a47b590800000000000000
+      internalID: -7658571248175291082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 702
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4035aad745727eb0800000000000000
+      internalID: -4723584107686842290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdec1eb735f97830800000000000000
+      internalID: 4069553358067527158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_13
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 0
+        width: 387
+        height: 701
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4359ad5ee199b5320800000000000000
+      internalID: 2547798372192523572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_14
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 262
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dec0c1bd25b6510800000000000000
+      internalID: 1543418398326451521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 208
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107f382f14908bab0800000000000000
+      internalID: -4992230008093935871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_16
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 175
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ce971badff8d880800000000000000
+      internalID: -8585831374836339657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_17
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977fed1b078c44460800000000000000
+      internalID: 7225120088555190137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scooter-Ride-v1_18
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 21
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7425c6ed9d4e39e0800000000000000
+      internalID: -1639787873739398022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Scooter-Ride-v1_0: 9130462272772198130
+      Scooter-Ride-v1_1: -7923045661015863112
+      Scooter-Ride-v1_10: -7658571248175291082
+      Scooter-Ride-v1_11: -4723584107686842290
+      Scooter-Ride-v1_12: 4069553358067527158
+      Scooter-Ride-v1_13: 2547798372192523572
+      Scooter-Ride-v1_14: 1543418398326451521
+      Scooter-Ride-v1_15: -4992230008093935871
+      Scooter-Ride-v1_16: -8585831374836339657
+      Scooter-Ride-v1_17: 7225120088555190137
+      Scooter-Ride-v1_18: -1639787873739398022
+      Scooter-Ride-v1_2: -173193891891037149
+      Scooter-Ride-v1_3: 2855495692618419205
+      Scooter-Ride-v1_4: -3358645375694876386
+      Scooter-Ride-v1_5: 4923158028129008602
+      Scooter-Ride-v1_6: 4430173845958845926
+      Scooter-Ride-v1_7: -9087858260446013828
+      Scooter-Ride-v1_8: -699749161253822074
+      Scooter-Ride-v1_9: -6311765140621413009
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

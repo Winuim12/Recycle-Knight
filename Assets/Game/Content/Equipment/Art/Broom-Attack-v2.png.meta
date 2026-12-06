@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: e520f3da494964e40baad25b7a68ff03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6950471523363114847
+    second: Broom-Attack-v2_0
+  - first:
+      213: 6437318130549452273
+    second: Broom-Attack-v2_1
+  - first:
+      213: -5925648094944312674
+    second: Broom-Attack-v2_2
+  - first:
+      213: -3900297246800099052
+    second: Broom-Attack-v2_3
+  - first:
+      213: 6892562370466392086
+    second: Broom-Attack-v2_4
+  - first:
+      213: 7251009297139701167
+    second: Broom-Attack-v2_5
+  - first:
+      213: -4866220664839331493
+    second: Broom-Attack-v2_6
+  - first:
+      213: 881709314784962690
+    second: Broom-Attack-v2_7
+  - first:
+      213: 1998033932920841399
+    second: Broom-Attack-v2_8
+  - first:
+      213: 1435857117929449839
+    second: Broom-Attack-v2_9
+  - first:
+      213: -5233781583097890366
+    second: Broom-Attack-v2_10
+  - first:
+      213: -2343677931726548702
+    second: Broom-Attack-v2_11
+  - first:
+      213: -8003608667813423558
+    second: Broom-Attack-v2_12
+  - first:
+      213: -3330851697948628209
+    second: Broom-Attack-v2_13
+  - first:
+      213: 6306697876246990431
+    second: Broom-Attack-v2_14
+  - first:
+      213: 1758535129256601406
+    second: Broom-Attack-v2_15
+  - first:
+      213: -8863396951580413528
+    second: Broom-Attack-v2_16
+  - first:
+      213: -5094802491971827241
+    second: Broom-Attack-v2_17
+  - first:
+      213: -3964993965753324043
+    second: Broom-Attack-v2_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Broom-Attack-v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 685
+        width: 375
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0397489f6fa8f90800000000000000
+      internalID: -6950471523363114847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 700
+        width: 356
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fde49dbbb2f55950800000000000000
+      internalID: 6437318130549452273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_2
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 685
+        width: 367
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92cfdcf37ed3cda0800000000000000
+      internalID: -5925648094944312674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_3
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 831
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419cb06915c5fd9c0800000000000000
+      internalID: -3900297246800099052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_4
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 833
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618afd325fc47af50800000000000000
+      internalID: 6892562370466392086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_5
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 679
+        width: 373
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5111bc982c0a460800000000000000
+      internalID: 7251009297139701167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_6
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 813
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5126917616b77cb0800000000000000
+      internalID: -4866220664839331493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 343
+        width: 373
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28829e643f57c3c00800000000000000
+      internalID: 881709314784962690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_8
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 349
+        width: 363
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b46ce4a6417abb10800000000000000
+      internalID: 1998033932920841399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 281
+        width: 359
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69a666f0703de310800000000000000
+      internalID: 1435857117929449839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_10
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 638
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9f773416fdd57b0800000000000000
+      internalID: -5233781583097890366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_11
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 639
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2215483a655997fd0800000000000000
+      internalID: -2343677931726548702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_12
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 343
+        width: 373
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a365eb152587de090800000000000000
+      internalID: -8003608667813423558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_13
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 591
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0be340470076c1d0800000000000000
+      internalID: -3330851697948628209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 387
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e896bdd44e58750800000000000000
+      internalID: 6306697876246990431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_15
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 27
+        width: 334
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37a2680262976810800000000000000
+      internalID: 1758535129256601406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_16
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 15
+        width: 361
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1f4cdce63eef480800000000000000
+      internalID: -8863396951580413528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_17
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 271
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d98e318020ab49b0800000000000000
+      internalID: -5094802491971827241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broom-Attack-v2_18
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 63
+        width: 362
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fda4bedef289f8c0800000000000000
+      internalID: -3964993965753324043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Broom-Attack-v2_0: -6950471523363114847
+      Broom-Attack-v2_1: 6437318130549452273
+      Broom-Attack-v2_10: -5233781583097890366
+      Broom-Attack-v2_11: -2343677931726548702
+      Broom-Attack-v2_12: -8003608667813423558
+      Broom-Attack-v2_13: -3330851697948628209
+      Broom-Attack-v2_14: 6306697876246990431
+      Broom-Attack-v2_15: 1758535129256601406
+      Broom-Attack-v2_16: -8863396951580413528
+      Broom-Attack-v2_17: -5094802491971827241
+      Broom-Attack-v2_18: -3964993965753324043
+      Broom-Attack-v2_2: -5925648094944312674
+      Broom-Attack-v2_3: -3900297246800099052
+      Broom-Attack-v2_4: 6892562370466392086
+      Broom-Attack-v2_5: 7251009297139701167
+      Broom-Attack-v2_6: -4866220664839331493
+      Broom-Attack-v2_7: 881709314784962690
+      Broom-Attack-v2_8: 1998033932920841399
+      Broom-Attack-v2_9: 1435857117929449839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

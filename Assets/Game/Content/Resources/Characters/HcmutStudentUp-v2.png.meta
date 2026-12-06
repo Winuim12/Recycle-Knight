@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 77771304369b68642938e63bc2be2ee6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2376347908815198948
+    second: HcmutStudentUp-v2_0
+  - first:
+      213: -47306675884134086
+    second: HcmutStudentUp-v2_1
+  - first:
+      213: -1354500418944003746
+    second: HcmutStudentUp-v2_2
+  - first:
+      213: -4075383015718283565
+    second: HcmutStudentUp-v2_3
+  - first:
+      213: -4972078339445606024
+    second: HcmutStudentUp-v2_4
+  - first:
+      213: 8250283425674629476
+    second: HcmutStudentUp-v2_5
+  - first:
+      213: 1964634993795418019
+    second: HcmutStudentUp-v2_6
+  - first:
+      213: -2393821331163785317
+    second: HcmutStudentUp-v2_7
+  - first:
+      213: 8349710782647919188
+    second: HcmutStudentUp-v2_8
+  - first:
+      213: -2761772824398236240
+    second: HcmutStudentUp-v2_9
+  - first:
+      213: -4746634636332065448
+    second: HcmutStudentUp-v2_10
+  - first:
+      213: -5456250710807415166
+    second: HcmutStudentUp-v2_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1036
+        width: 6
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15e358da24850fd0800000000000000
+      internalID: -2376347908815198948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 672
+        width: 293
+        height: 401
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31fb6434dee75ff0800000000000000
+      internalID: -47306675884134086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 672
+        width: 323
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5199b0ab09d33de0800000000000000
+      internalID: -1354500418944003746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_3
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 15
+        width: 473
+        height: 1058
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d693705db45177c0800000000000000
+      internalID: -4075383015718283565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_4
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1051
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8793eede711affab0800000000000000
+      internalID: -4972078339445606024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_5
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 718
+        width: 251
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46111a35015ee7270800000000000000
+      internalID: 8250283425674629476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_6
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1006
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a74a762e19c34b10800000000000000
+      internalID: 1964634993795418019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 339
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97da3cae2077ced0800000000000000
+      internalID: -2393821331163785317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_8
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 14
+        width: 341
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4526af8d7b120e370800000000000000
+      internalID: 8349710782647919188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_9
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 663
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b57a6baf363ca9d0800000000000000
+      internalID: -2761772824398236240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_10
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 15
+        width: 255
+        height: 691
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d9cde62f0902eb0800000000000000
+      internalID: -4746634636332065448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HcmutStudentUp-v2_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 378
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286f9d013e08744b0800000000000000
+      internalID: -5456250710807415166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HcmutStudentUp-v2_0: -2376347908815198948
+      HcmutStudentUp-v2_1: -47306675884134086
+      HcmutStudentUp-v2_10: -4746634636332065448
+      HcmutStudentUp-v2_11: -5456250710807415166
+      HcmutStudentUp-v2_2: -1354500418944003746
+      HcmutStudentUp-v2_3: -4075383015718283565
+      HcmutStudentUp-v2_4: -4972078339445606024
+      HcmutStudentUp-v2_5: 8250283425674629476
+      HcmutStudentUp-v2_6: 1964634993795418019
+      HcmutStudentUp-v2_7: -2393821331163785317
+      HcmutStudentUp-v2_8: 8349710782647919188
+      HcmutStudentUp-v2_9: -2761772824398236240
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

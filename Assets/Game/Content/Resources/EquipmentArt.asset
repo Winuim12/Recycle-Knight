@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e91dac03cce7eb42b49744ce9c53870, type: 3}
+  m_Name: EquipmentArt
+  m_EditorClassIdentifier: Assembly-CSharp::RecycleKnight.Prototype.EquipmentArt
+  tube: {fileID: 2800000, guid: 7a5a78c5e0057174fbe4f5f4a5715d5c, type: 3}
+  weapons: {fileID: 2800000, guid: 937a56e2d261a3846ae6a68aabcbb8c4, type: 3}
+  plasticArmor: {fileID: 2800000, guid: 9d392b78f2998ce4a87f36b97010dde9, type: 3}
+  metalArmor: {fileID: 2800000, guid: c90d15112c3ff41489584d0adf86c237, type: 3}
+  energyArmor: {fileID: 2800000, guid: fe346d917e6ef1145abfb01e90768500, type: 3}
+  meleeBody: {fileID: 2800000, guid: 7e54e8f045c1a9d449f7bf67f800abf7, type: 3}
+  gunBody: {fileID: 2800000, guid: 522c1568c028c5447b6eab7039d0628e, type: 3}
+  tubeFrames: {fileID: 2800000, guid: 5472bd9014406b74e8247945f7918a18, type: 3}
+  broomFrames: {fileID: 2800000, guid: e520f3da494964e40baad25b7a68ff03, type: 3}
+  swordFrames: {fileID: 2800000, guid: d9a513c1a3a588345ac64308204a3a69, type: 3}
+  gunFrames: {fileID: 2800000, guid: bf01116bca0a4f24f82c8a4986a8fcfa, type: 3}
+  overlayMaterial: {fileID: 2100000, guid: 3979e84e29dfb18489a4000405021116, type: 2}

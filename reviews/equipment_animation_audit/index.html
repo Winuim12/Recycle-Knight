@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recycle Knight · Kiểm tra trang bị người chơi</title>
+<style>
+:root{color-scheme:dark;--bg:#111923;--panel:#1b2733;--line:#395063;--text:#eaf2f8;--quiet:#b6c7d6;--accent:#83e3bf}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1360px;margin:auto;padding:34px clamp(16px,4vw,54px) 72px}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.03;margin:.2em 0 .3em;max-width:20ch}h2{font-size:1.65rem;line-height:1.2;margin:0 0 14px}h3{margin:.25em 0}
+header p{color:var(--quiet);max-width:68ch}.brand{color:var(--accent);font-weight:750;letter-spacing:.045em}
+nav{display:flex;gap:.75rem 1.3rem;flex-wrap:wrap;border-block:1px solid var(--line);padding:.8rem 0;margin:26px 0}
+a{color:var(--accent);text-underline-offset:.22em}section{margin-top:35px;scroll-margin:18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(12px,2vw,24px)}
+.filters,.pair,.grid{display:grid;gap:14px}.filters{grid-template-columns:2fr 1.3fr 1fr}.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+label{display:grid;gap:4px;font-weight:650}select,button{font:inherit;color:var(--text);background:#293949;border:1px solid #62819a;border-radius:6px;padding:.35rem .55rem}select{width:100%}input[type=range]{width:100%;accent-color:var(--accent)}
+button{cursor:pointer}button[aria-current=true]{outline:2px solid var(--accent);outline-offset:1px}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+figure{margin:0}img{display:block;max-width:100%;height:auto;image-rendering:pixelated}figure img{margin:auto}.previews figure{background:#18232e;padding:12px;border-radius:9px}.previews img{width:min(100%,265px)}.previews figcaption{margin-bottom:8px;font-weight:700}
+small,.quiet{color:var(--quiet)}.actions,.timeline{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}.timeline{flex-wrap:nowrap;overflow:auto;padding:5px 4px 10px}.timeline button{flex:0 0 96px;font-size:.78rem;padding:3px}.timeline img{width:88px}
+details{margin-top:12px;padding:10px 12px;background:#17222e;border-radius:7px;border:1px solid var(--line)}summary{cursor:pointer;font-weight:650}
+.sheet{display:block;overflow:auto;margin-top:12px}.sheet img{max-width:none;max-height:370px;width:auto}.grid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.asset-card img{width:120px;height:116px;object-fit:contain;margin:6px auto}.asset-card{padding:12px;border:1px solid var(--line);border-radius:8px}
+.frame-table{overflow:auto}table{border-collapse:collapse;font-size:.8rem;width:100%}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+code{font-size:.88em}.issue{border-left:3px solid #e6a155;padding:4px 14px;margin:14px 0}.issue p{margin:.35em 0}
+@media(max-width:620px){.filters{grid-template-columns:1fr}.pair{gap:7px}.previews figure{padding:6px}.asset-card img{height:90px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">Recycle Knight</div>
+<h1>Kiểm tra hình ảnh trang bị</h1>
+<p>So sánh hai nhân vật chơi được ở cùng trang bị, hướng và thời điểm. Ảnh nhân vật được xuất từ bộ rig trong Unity. Báo cáo mở trực tiếp trên máy và dùng các tài sản hiện có.</p>
+<p id="counts" class="quiet"></p>
+</header>
+<nav aria-label="Mục báo cáo"><a href="#compare">So sánh theo khung</a><a href="#tiers">Các bậc trang bị</a><a href="#assets">Sprite gốc</a><a href="#findings">Nhận xét hình ảnh</a><a href="#notes">Tài liệu</a></nav>
+<section id="compare" class="panel">
+<h2>So sánh hai nhân vật</h2>
+<div class="filters">
+<label>Tổ hợp<select id="combo"></select></label>
+<label>Trạng thái<select id="state"></select></label>
+<label>Hướng<select id="face"><option value="down">Trước</option><option value="up">Sau</option><option value="right">Phải</option><option value="left">Trái</option></select></label>
+</div>
+<div class="pair previews">
+<figure><figcaption>Nam</figcaption><a id="male-link"><img id="male" width="224" height="224" alt="Khung hình nhân vật nam"></a></figure>
+<figure><figcaption>Nữ</figcaption><a id="female-link"><img id="female" width="224" height="224" alt="Khung hình nhân vật nữ"></a></figure>
+</div>
+<div class="actions">
+<button id="play" type="button">Chạy GIF</button><span id="frame-label" aria-live="polite"></span>
+<a id="male-gif">GIF nam</a><a id="female-gif">GIF nữ</a>
+</div>
+<label for="frame">Khung hình<input id="frame" type="range" min="0" value="0"></label>
+<div id="timeline" class="timeline" aria-label="Danh sách khung"></div>
+<details><summary>Contact sheet cạnh nhau</summary><a id="pair-sheet" class="sheet"><img id="sheet" loading="lazy" alt="Contact sheet nam và nữ"></a><div class="actions"><a id="male-sheet">Sheet nam</a><a id="female-sheet">Sheet nữ</a></div></details>
+<details><summary>Điểm gắn và lớp vẽ của khung đang chọn</summary><div id="layers" class="frame-table"></div></details>
+</section>
+<section id="tiers" class="panel">
+<h2>Các bậc trang bị</h2>
+<label>Hướng trong bảng<select id="tier-face"><option value="down">Trước</option><option value="up">Sau</option><option value="right">Phải</option><option value="left">Trái</option></select></label>
+<div id="tier-sheets"></div>
+</section>
+<section id="assets" class="panel">
+<h2>Sprite gốc và biểu tượng</h2>
+<p>Sprite rời giữ nền trong suốt. Mỗi mục có PNG gốc, bản phóng to theo nearest-neighbor và đường dẫn tới cả sheet.</p>
+<div id="item-list" class="grid"></div>
+<details id="shared"><summary>Grabber, túi, tay bón phân, hiệu ứng đấm và bộ phận nhân vật</summary><div id="shared-assets"></div></details>
+</section>
+<section id="findings" class="panel">
+<h2>Nhận xét hình ảnh</h2>
+<article class="issue"><h3>Air gun · dấu luồng khí xuất hiện sau nòng</h3><p><strong>Ưu tiên cao.</strong> Hướng phải, khung 03 (120 ms), trên cả hai mẫu. Vệt trắng xanh phủ qua eo trong khi mô hình nòng súng đã ở phía trước.</p><p><a href="#compare" data-view="air-gun-energy,fire,right,3">Xem hai khung</a> · <a href="VISUAL_REVIEW.md">Nguyên nhân và đề xuất</a></p></article>
+<article class="issue"><h3>Mighty sword + Energy armor · lưỡi kiếm khó đọc ở tư thế giương</h3><p><strong>Ưu tiên vừa.</strong> Hướng phải, khung 02 (75 ms). Tay và kiếm đi sát đường viền mũ, khiến lưỡi kiếm trông như một phần của mũ.</p><p><a href="#compare" data-view="sword-energy,swing,right,2">Xem hai khung</a></p></article>
+<article class="issue"><h3>Mũ giáp · hai nhân vật khó phân biệt ở góc sau</h3><p><strong>Ưu tiên vừa.</strong> Energy armor, đứng hướng sau, khung 00. Hai nhân vật dùng cùng mũ và thân giáp. Mũ thay tóc búi của mẫu nữ và mặt không xuất hiện từ phía sau.</p><p><a href="#compare" data-view="energy-armor,idle,up,0">Xem hai khung</a></p></article>
+<article class="issue"><h3>Recycle broom và Plastic tube · đọc bậc vũ khí trong chuyển động</h3><p><strong>Ưu tiên thấp.</strong> Chi tiết đầu chổi dễ lẫn với tay khi nhìn sau. Khi đứng, vũ khí nằm thấp cạnh người và đôi lúc bị thân che một phần.</p><p><a href="#compare" data-view="broom-metal,swing,up,4">Xem tư thế hồi của chổi</a> · <a href="#compare" data-view="tube,idle,up,0">Xem ống nhựa khi đứng</a></p></article>
+</section>
+<section id="notes" class="panel">
+<h2>Tài liệu và dữ liệu gốc</h2>
+<ul><li><a href="README.md">Cách đọc gói review</a></li><li><a href="EQUIPMENT_INVENTORY.md">Danh mục trang bị, PPU và đường dẫn nguồn</a></li><li><a href="ANIMATION_INVENTORY.md">Danh mục animation và phương pháp chụp</a></li><li><a href="VISUAL_REVIEW.md">Nhận xét đầy đủ và đề xuất theo mức ưu tiên</a></li><li><a href="runtime_captures/source-sprites.json">Manifest sprite gốc</a></li></ul>
+</section>
+<noscript>Cần JavaScript để chuyển tổ hợp trong báo cáo. Các PNG và GIF vẫn mở trực tiếp được từ thư mục.</noscript>
+</main>
+<script src="audit-data.js"></script>
+<script src="report.js"></script>
+</body>
+</html>

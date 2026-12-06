@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: bf16834dd867b614d921bd5dd409f8d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3827196498923632455
+    second: Turquoise-Taxi-v1_0
+  - first:
+      213: 6478545517590733143
+    second: Turquoise-Taxi-v1_1
+  - first:
+      213: -1471041869075082660
+    second: Turquoise-Taxi-v1_2
+  - first:
+      213: 4765946170275349569
+    second: Turquoise-Taxi-v1_3
+  - first:
+      213: 332905141513448746
+    second: Turquoise-Taxi-v1_4
+  - first:
+      213: 2950996411848925279
+    second: Turquoise-Taxi-v1_5
+  - first:
+      213: -4390213493748413659
+    second: Turquoise-Taxi-v1_6
+  - first:
+      213: -7084450271527126156
+    second: Turquoise-Taxi-v1_7
+  - first:
+      213: 2536666428219663399
+    second: Turquoise-Taxi-v1_8
+  - first:
+      213: 3750628532003502847
+    second: Turquoise-Taxi-v1_9
+  - first:
+      213: 4927302993186806511
+    second: Turquoise-Taxi-v1_10
+  - first:
+      213: -8147309013612997471
+    second: Turquoise-Taxi-v1_11
+  - first:
+      213: 724842233322006023
+    second: Turquoise-Taxi-v1_12
+  - first:
+      213: -8954965674925052334
+    second: Turquoise-Taxi-v1_13
+  - first:
+      213: 3082711364753299627
+    second: Turquoise-Taxi-v1_14
+  - first:
+      213: -7495485067849578986
+    second: Turquoise-Taxi-v1_15
+  - first:
+      213: 5720786396415727294
+    second: Turquoise-Taxi-v1_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 607
+        width: 353
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8c904cf0113eac0800000000000000
+      internalID: -3827196498923632455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 617
+        width: 345
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751e13dc2da68e950800000000000000
+      internalID: 6478545517590733143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_2
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 629
+        width: 339
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c529d08c63fc59be0800000000000000
+      internalID: -1471041869075082660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 631
+        width: 345
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14445e17aca042240800000000000000
+      internalID: 4765946170275349569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 305
+        width: 359
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d6fcf5677be9400800000000000000
+      internalID: 332905141513448746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_5
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 615
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5025bdf99b04f820800000000000000
+      internalID: 2950996411848925279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_6
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 270
+        width: 349
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bcff87614d213c0800000000000000
+      internalID: -4390213493748413659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 291
+        width: 344
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bb4b8530afead90800000000000000
+      internalID: -7084450271527126156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 274
+        width: 353
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72421b73dac043320800000000000000
+      internalID: 2536666428219663399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 572
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa738637c8ec0430800000000000000
+      internalID: 3750628532003502847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 572
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea5e9167fb416440800000000000000
+      internalID: 4927302993186806511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_11
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 437
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a452405e91feee80800000000000000
+      internalID: -8147309013612997471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1448
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706eb5bbb282f0a00800000000000000
+      internalID: 724842233322006023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 265
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ea6420a2299b380800000000000000
+      internalID: -8954965674925052334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_14
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba81e2147adf7ca20800000000000000
+      internalID: 3082711364753299627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_15
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 31
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616c4972b00baf790800000000000000
+      internalID: -7495485067849578986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turquoise-Taxi-v1_16
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 31
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb61f32eae0546f40800000000000000
+      internalID: 5720786396415727294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Turquoise-Taxi-v1_0: -3827196498923632455
+      Turquoise-Taxi-v1_1: 6478545517590733143
+      Turquoise-Taxi-v1_10: 4927302993186806511
+      Turquoise-Taxi-v1_11: -8147309013612997471
+      Turquoise-Taxi-v1_12: 724842233322006023
+      Turquoise-Taxi-v1_13: -8954965674925052334
+      Turquoise-Taxi-v1_14: 3082711364753299627
+      Turquoise-Taxi-v1_15: -7495485067849578986
+      Turquoise-Taxi-v1_16: 5720786396415727294
+      Turquoise-Taxi-v1_2: -1471041869075082660
+      Turquoise-Taxi-v1_3: 4765946170275349569
+      Turquoise-Taxi-v1_4: 332905141513448746
+      Turquoise-Taxi-v1_5: 2950996411848925279
+      Turquoise-Taxi-v1_6: -4390213493748413659
+      Turquoise-Taxi-v1_7: -7084450271527126156
+      Turquoise-Taxi-v1_8: 2536666428219663399
+      Turquoise-Taxi-v1_9: 3750628532003502847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
