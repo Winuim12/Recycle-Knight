@@ -2,6 +2,7 @@ using System;
 using System.IO;
 using System.Linq;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
@@ -17,6 +18,8 @@ namespace RecycleKnight.BuildTools
     public static class WindowsReleaseBuilder
     {
         const string DefaultOutput = "Builds/Windows/RecycleKnight.exe";
+        // Application icon (exe, taskbar and window). Replace this PNG to change the icon.
+        const string IconPath = "Assets/Game/Content/UI/AppIcon/app-icon.png";
 
         public static void Build()
         {
@@ -34,6 +37,7 @@ namespace RecycleKnight.BuildTools
             }
 
             Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output)));
+            ApplyIcon();
 
             var options = new BuildPlayerOptions
             {
@@ -51,6 +55,16 @@ namespace RecycleKnight.BuildTools
                       $"{summary.totalTime.TotalMinutes:F1} min | {summary.outputPath}");
 
             EditorApplication.Exit(summary.result == BuildResult.Succeeded ? 0 : 1);
+        }
+
+        static void ApplyIcon()
+        {
+            var icon = AssetDatabase.LoadAssetAtPath<Texture2D>(IconPath);
+            if (icon == null) { Debug.LogWarning("[Build] App icon not found at " + IconPath + "; keeping the current icon."); return; }
+            // The "Unknown" target is Unity's Default Icon, used by every platform without its own override.
+            PlayerSettings.SetIcons(NamedBuildTarget.Unknown, new[] { icon }, IconKind.Any);
+            AssetDatabase.SaveAssets();
+            Debug.Log("[Build] App icon: " + IconPath);
         }
 
         static string ReadArg(string name)
