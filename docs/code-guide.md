@@ -23,7 +23,6 @@ No Library folder is required in source control; Unity rebuilds it. Commit `Pack
 | `Assets/Game/Scenes` | Five production scenes |
 | `Assets/Game/Settings` | Render/input configuration |
 | `Tools/Validation` | External CLI entry files for maintained checks/builds |
-| `Tools/Build/build.bat` | Windows release launcher for `WindowsReleaseBuilder` |
 | `docs` | Current guides plus historical plans/reviews/reports awaiting archive review |
 | `ReviewForDeletion` (historical local archive) | Described in refactor reports but absent from this workspace; if restored, keep outside Assets and review before deletion |
 | `Backups`, `Builds`, `tmp` | Local recovery/export/temporary output; excluded from Git |

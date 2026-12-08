@@ -128,8 +128,16 @@ namespace RecycleKnight.Prototype
                     selectedButtonStyle.focused.background=selectedButtonStyle.active.background=ButtonBackground(true,false,true);
             }
             var style=selected?selectedButtonStyle:buttonStyle;
-            style.fontSize = size;
-            return GUI.Button(rect, GameLocalization.Resolve(label), style);
+            // Keep labels on one line: shrink the font (down to 70%) before allowing a wrap.
+            // Vietnamese labels such as "Tắt tiếng" are longer than their English source.
+            var content = new GUIContent(GameLocalization.Resolve(label));
+            float room = rect.width - style.padding.horizontal;
+            int fit = size, minimum = Mathf.Max(10, Mathf.RoundToInt(size * .7f));
+            style.wordWrap = false;
+            style.fontSize = fit;
+            while (fit > minimum && style.CalcSize(content).x > room) style.fontSize = --fit;
+            style.wordWrap = style.CalcSize(content).x > room;
+            return GUI.Button(rect, content, style);
         }
     }
 }

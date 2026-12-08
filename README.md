@@ -54,7 +54,6 @@ Assets/Game/
 Packages/            # Package manifest and lock file
 ProjectSettings/     # Unity project configuration
 Tools/Validation/    # Maintained CLI verification/build entry files
-Tools/Build/         # Windows release build launcher
 docs/                # Game guides and implementation roadmap
 GDD/                 # Coursework document and its reference material
 reviews/             # Asset approvals and animation audit
